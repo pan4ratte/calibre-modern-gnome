@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- plugin_upgrade_invalid: calibre plugin status, a green piece, red badge. Built like Yaru's app icon templates: a two-shade gradient, two soft shadows, white and black rims; the badge a flat emblem with soft shadows and a white sign. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="fill" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="30"><stop offset="0" stop-color="#46a926"/><stop offset="1" stop-color="#76c22b"/></linearGradient>
+    <filter id="s1" x="-0.1" y="-0.1" width="1.2" height="1.2" style="color-interpolation-filters:sRGB"><feGaussianBlur stdDeviation="0.1600"/></filter>
+    <filter id="s2" x="-0.2" y="-0.2" width="1.4" height="1.4" style="color-interpolation-filters:sRGB"><feGaussianBlur stdDeviation="0.6400"/></filter>
+    <mask id="top" maskUnits="userSpaceOnUse" x="-4" y="-4" width="40" height="40"><path d="m14 1c-1.662 0-3 1.338-3 3v3h-7c-1.108 0-2 0.892-2 2v6h3c1.662 0 3 1.338 3 3s-1.338 3-3 3h-3v7c0 1.108 0.892 2 2 2h7v-2c0-1.662 1.338-3 3-3s3 1.338 3 3v2h6c1.108 0 2-0.892 2-2v-7h3c1.662 0 3-1.338 3-3s-1.338-3-3-3h-3v-6c0-1.108-0.892-2-2-2h-6v-3c0-1.662-1.338-3-3-3z" fill="#fff"/><path d="m14 1c-1.662 0-3 1.338-3 3v3h-7c-1.108 0-2 0.892-2 2v6h3c1.662 0 3 1.338 3 3s-1.338 3-3 3h-3v7c0 1.108 0.892 2 2 2h7v-2c0-1.662 1.338-3 3-3s3 1.338 3 3v2h6c1.108 0 2-0.892 2-2v-7h3c1.662 0 3-1.338 3-3s-1.338-3-3-3h-3v-6c0-1.108-0.892-2-2-2h-6v-3c0-1.662-1.338-3-3-3z" transform="translate(0 0.2857)" fill="#000"/></mask>
+    <mask id="bottom" maskUnits="userSpaceOnUse" x="-4" y="-4" width="40" height="40"><path d="m14 1c-1.662 0-3 1.338-3 3v3h-7c-1.108 0-2 0.892-2 2v6h3c1.662 0 3 1.338 3 3s-1.338 3-3 3h-3v7c0 1.108 0.892 2 2 2h7v-2c0-1.662 1.338-3 3-3s3 1.338 3 3v2h6c1.108 0 2-0.892 2-2v-7h3c1.662 0 3-1.338 3-3s-1.338-3-3-3h-3v-6c0-1.108-0.892-2-2-2h-6v-3c0-1.662-1.338-3-3-3z" fill="#fff"/><path d="m14 1c-1.662 0-3 1.338-3 3v3h-7c-1.108 0-2 0.892-2 2v6h3c1.662 0 3 1.338 3 3s-1.338 3-3 3h-3v7c0 1.108 0.892 2 2 2h7v-2c0-1.662 1.338-3 3-3s3 1.338 3 3v2h6c1.108 0 2-0.892 2-2v-7h3c1.662 0 3-1.338 3-3s-1.338-3-3-3h-3v-6c0-1.108-0.892-2-2-2h-6v-3c0-1.662-1.338-3-3-3z" transform="translate(0 -0.2857)" fill="#000"/></mask>
+  </defs>
+  <g transform="translate(9 16) scale(7)">
+    <path d="m14 1c-1.662 0-3 1.338-3 3v3h-7c-1.108 0-2 0.892-2 2v6h3c1.662 0 3 1.338 3 3s-1.338 3-3 3h-3v7c0 1.108 0.892 2 2 2h7v-2c0-1.662 1.338-3 3-3s3 1.338 3 3v2h6c1.108 0 2-0.892 2-2v-7h3c1.662 0 3-1.338 3-3s-1.338-3-3-3h-3v-6c0-1.108-0.892-2-2-2h-6v-3c0-1.662-1.338-3-3-3z" transform="translate(0 0.1429)" fill="#000" opacity="0.1" filter="url(#s1)"/>
+    <path d="m14 1c-1.662 0-3 1.338-3 3v3h-7c-1.108 0-2 0.892-2 2v6h3c1.662 0 3 1.338 3 3s-1.338 3-3 3h-3v7c0 1.108 0.892 2 2 2h7v-2c0-1.662 1.338-3 3-3s3 1.338 3 3v2h6c1.108 0 2-0.892 2-2v-7h3c1.662 0 3-1.338 3-3s-1.338-3-3-3h-3v-6c0-1.108-0.892-2-2-2h-6v-3c0-1.662-1.338-3-3-3z" transform="translate(0 0.1429)" fill="#000" opacity="0.2" filter="url(#s2)"/>
+    <path id="piece" d="m14 1c-1.662 0-3 1.338-3 3v3h-7c-1.108 0-2 0.892-2 2v6h3c1.662 0 3 1.338 3 3s-1.338 3-3 3h-3v7c0 1.108 0.892 2 2 2h7v-2c0-1.662 1.338-3 3-3s3 1.338 3 3v2h6c1.108 0 2-0.892 2-2v-7h3c1.662 0 3-1.338 3-3s-1.338-3-3-3h-3v-6c0-1.108-0.892-2-2-2h-6v-3c0-1.662-1.338-3-3-3z" fill="url(#fill)"/>
+    <path d="m14 1c-1.662 0-3 1.338-3 3v3h-7c-1.108 0-2 0.892-2 2v6h3c1.662 0 3 1.338 3 3s-1.338 3-3 3h-3v7c0 1.108 0.892 2 2 2h7v-2c0-1.662 1.338-3 3-3s3 1.338 3 3v2h6c1.108 0 2-0.892 2-2v-7h3c1.662 0 3-1.338 3-3s-1.338-3-3-3h-3v-6c0-1.108-0.892-2-2-2h-6v-3c0-1.662-1.338-3-3-3z" fill="#fff" opacity="0.3" mask="url(#top)"/>
+    <path d="m14 1c-1.662 0-3 1.338-3 3v3h-7c-1.108 0-2 0.892-2 2v6h3c1.662 0 3 1.338 3 3s-1.338 3-3 3h-3v7c0 1.108 0.892 2 2 2h7v-2c0-1.662 1.338-3 3-3s3 1.338 3 3v2h6c1.108 0 2-0.892 2-2v-7h3c1.662 0 3-1.338 3-3s-1.338-3-3-3h-3v-6c0-1.108-0.892-2-2-2h-6v-3c0-1.662-1.338-3-3-3z" fill="#000" opacity="0.2" mask="url(#bottom)"/>
+    <circle cx="24" cy="23.1429" r="8" fill="#000" opacity="0.1" filter="url(#s1)"/>
+    <circle cx="24" cy="23.1429" r="8" fill="#000" opacity="0.2" filter="url(#s2)"/>
+    <circle id="badge" cx="24" cy="23" r="8" fill="#c7162b"/>
+    <g id="sign" fill="#fff"><path d="M 23,18 V 24 H 25 V 18 Z M 23,26 V 28 H 25 V 26 Z"/></g>
+  </g>
+</svg>

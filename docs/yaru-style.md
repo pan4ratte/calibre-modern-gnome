@@ -116,12 +116,23 @@ The single book (`book`) and icons built on it (`similar`, `add_book`). Working 
 
 Mimetype icons for e-book formats, in `images/mimetypes/`. Working examples: `src/mimetypes/`.
 
-- **Yaru's own icon first.** MOBI is Yaru's `application-x-mobipocket-ebook` PNG as it is; EPUB is Yaru's `application-epub+zip`.
+- **Yaru's own icon first.** EPUB is Yaru's `application-epub+zip`. The one exception is MOBI, which the user chose to draw with the other Amazon formats.
+- **Amazon formats** (AZW2, AZW3, KFX, MOBI, TPZ) share one design in Amazon's colors, agreed with the user: Yaru's PDF page in Jet → Inkstone (#111111 → #3b3b3b; its folded corner 35% toward white, as for the colored pages), the format name in white Ubuntu Bold capitals 34 px tall centered at 152, 164, and under it an orange curved underline (Orange 03 → 04 from left to right, a crescent tapered at both ends from 102, 192 to 202, 192, 10 px thick in the middle). It evokes Amazon's smile without copying its logo: no arrowhead.
 - **Variants of a Yaru format** keep its icon and change its color: KEPUB (Kobo's EPUB) is Yaru's EPUB recolored from Green 03 → 04 to Deep Blue 03 → 04 (#5884f4 → #80a3fa), with the same white e.
+- **Formats Yaru has under another name** use Yaru's PNG: ODT is Yaru's `libreoffice-oasis-text`.
+- **Document formats with a page idea** keep calibre's idea on Yaru's white `x-office-document` page, in its document blues (lines Blue 03, 4 px high, every 16 px; letters Blue 01): LIT has a Blue 02 → 03 header band, punched holes (Jet at 25%) down the left edge, a DejaVu Serif drop cap L and a small photo with Yaru's hills and sun. Parts of the drawing under the fold are cut by its edge, since the fold turns the page's corner over.
 - **Comic book archives** are Yaru's archive icons with a comic speech bubble (an ellipse with a tail to the lower left, one shape) in place of the lettering, in the lettering's 50% white: CBR is `application-x-rar`, CBZ is `application-x-zip`.
 - **Formats Yaru doesn't have** are built like Yaru's colored document icons (`application-pdf`, `application-vnd.ms-word`, `application-epub+zip`): Yaru's PDF page with its folds and folded corner, in a palette family of its own, with one large white pictogram that shows what the format is, not a copy of another icon. Cut-outs in the pictogram are filled with the page's own gradient, so the page shows through.
-- **Page colors**: shade 02 → 03 of one family, as PDF is Red 02 → 03; the folded corner is the same two shades 35% toward white, as PDF's is. Each format has its own family: AZW2 Aubergine, AZW3 Orange, DjVu Purple, FB2 Blue. Red is PDF's, green EPUB's, turquoise ZIP's.
-- **Pictograms**, about 84..136 px, centered on x 152 below the folded corner (y 108..240 in Yaru's coordinates): AZW2, AZW3 and FB2 their names in white Ubuntu Bold capitals 34 px tall, centered at 152, 176, as Yaru writes RAR and ZIP on their pages; DjVu a page being scanned (viewfinder corners, a scan beam, the lines above it already white). Lines are 6 px high, white at 70% or less where they sit behind the main shape.
+- **Page colors**: shade 02 → 03 of one family, as PDF is Red 02 → 03; the folded corner is the same two shades 35% toward white, as PDF's is. Each format outside the Amazon group has its own family: DjVu Purple, FB2 Blue. Red is PDF's, green EPUB's, turquoise ZIP's, deep blue KEPUB's.
+- **Pictograms**, about 84..136 px, centered on x 152 below the folded corner (y 108..240 in Yaru's coordinates): FB2 its name in white Ubuntu Bold capitals 34 px tall, centered at 152, 176, as Yaru writes RAR and ZIP on their pages; DjVu a page being scanned (viewfinder corners, a scan beam, the lines above it already white). Lines are 6 px high, white at 70% or less where they sit behind the main shape.
+
+### Plugin icons
+
+The plugin updater's status icons and the plugin buttons, in `images/plugins/`: a puzzle piece, with a badge for some states. Working examples: `src/plugins/`.
+
+- **The shapes are the theme's own** puzzle piece, badge circle and signs, scaled to 256 px; drawn like Yaru's colorful icons (above): the piece in a gradient between two neighboring shades, darker at the top, two soft shadows, white and black rims; badges flat with two soft shadows and a white sign.
+- **One meaning per color and sign**, agreed with the user so the status column reads at a glance. Pieces: Orange 03 → 04 not installed, Green 02 → 03 installed (as Yaru's add-on piece; up to date is the plain green piece), Graphite → Ash disabled, Red 02 → 03 deprecated (it should be uninstalled). Badges: the download arrow on Blue 02 for "you can install or update it" (the plugin updater's own sign), "!" on Ubuntu red #c7162b for "it can't be installed", "!" on Orange 02 for "updates are waiting". No check marks: a check reads as "done", the opposite of an available update.
+- **MobileRead** is the MobileRead mascot, as in calibre's icon: a reading device (Blue 02 → 03, a pale screen with a face, a Slate antenna with an orange ball) on an Ash spring on the orange "o" of the wordmark (Orange 03 → 04), each part with its own shadows and rims. No wordmark.
 
 ### Image file types
 

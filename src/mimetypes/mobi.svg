@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MOBI e-book. Built like Yaru's application-pdf: the page in Yaru Jet-Inkstone neutrals (Amazon's dark ink) with a lighter folded corner, and a pictogram: the format name in white Ubuntu Bold, as Yaru writes RAR and ZIP, over an orange curved underline, Amazon's colors. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter style="color-interpolation-filters:sRGB" id="p-filter4346" x="-0.013249796" width="1.0264996" y="-0.010965657" height="1.0219313">
+      <feGaussianBlur stdDeviation="2.120027" id="p-feGaussianBlur4348" />
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="p-filter4380" x="-0.052999184" width="1.1059984" y="-0.043862626" height="1.0877253">
+      <feGaussianBlur stdDeviation="8.4801079" id="p-feGaussianBlur4382" />
+    </filter>
+    <linearGradient id="p-linearGradient4246">
+      <stop style="stop-color:#111111;stop-opacity:1" offset="0" id="p-stop4248" />
+      <stop style="stop-color:#3b3b3b;stop-opacity:1" offset="1" id="p-stop4250" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" y2="386.30795" x2="-2.2068965" y1="169.68051" x1="494.34482" id="p-linearGradient4226" xlink:href="#p-linearGradient4246" gradientTransform="matrix(0,-0.453125,0.45311204,0,26.0376,268)" />
+    <linearGradient id="p-linearGradient1750">
+      <stop style="stop-color:#000000;stop-opacity:1" offset="0" id="p-stop1746" />
+      <stop style="stop-color:#000000;stop-opacity:0" offset="1" id="p-stop1748" />
+    </linearGradient>
+    <radialGradient xlink:href="#p-linearGradient1750" id="p-radialGradient1752" cx="179.99261" cy="103.2822" fx="179.99261" fy="103.2822" r="35.068906" gradientTransform="matrix(1.3687341,-2.0954866e-7,2.0316901e-7,1.3528551,-66.362046,-35.725806)" gradientUnits="userSpaceOnUse" />
+    <filter style="color-interpolation-filters:sRGB" id="p-filter2553" x="-0.072" width="1.144" y="-0.072" height="1.144">
+      <feGaussianBlur stdDeviation="1.98" id="p-feGaussianBlur2555" />
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="p-filter8603" x="-0.036" width="1.072" y="-0.036" height="1.072">
+      <feGaussianBlur stdDeviation="0.99" id="p-feGaussianBlur8605" />
+    </filter>
+    <linearGradient id="p-linearGradient5913">
+      <stop id="p-stop5909" offset="0" style="stop-color:#646464;stop-opacity:1" />
+      <stop id="p-stop5911" offset="1" style="stop-color:#808080;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient gradientTransform="translate(0,-4e-6)" xlink:href="#p-linearGradient5913" id="p-linearGradient12719-7" x1="208" y1="76" x2="182.59512" y2="101.92042" gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g transform="translate(-24 -28)">
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;filter:url(#p-filter4346)" d="M 189.84323,74 C 119.24979,74 111.65402,81.250835 112,151.98706 V 298 444.01294 C 111.65402,514.74917 119.24979,522 189.84323,522 H 386.15677 C 456.75021,522 462.16345,514.72616 464,444.01294 V 298 200 L 336,74 Z" id="p-rect4158-9" transform="matrix(0.5,0,0,0.5,8,8)" />
+    <path id="p-path4350" d="M 189.84323,74 C 119.24979,74 111.65402,81.250835 112,151.98706 V 298 444.01294 C 111.65402,514.74917 119.24979,522 189.84323,522 H 386.15677 C 456.75021,522 464,514.75001 464,444.01294 V 298 202 L 336,74 Z" style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;filter:url(#p-filter4380)" transform="matrix(0.5,0,0,0.5,8,8)" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:url(#p-linearGradient4226);fill-opacity:1.0;fill-rule:nonzero;stroke:none;stroke-width:1" d="M 102.92162,44 C 67.624897,44 63.82701,47.625418 64,82.99353 V 156 229.00647 C 63.82701,264.37459 67.624897,268 102.92162,268 h 98.15676 C 236.3751,268 240,264.375 240,229.00647 V 156 108 L 176,44 Z" id="p-rect4158" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.4;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" d="M 102.92188,44 C 67.625152,44 63.82701,47.626029 64,82.994141 v 2 C 63.82701,49.626029 67.625152,46 102.92188,46 H 176 v -2 z" id="p-path931" />
+    <g id="pictogram"><path d="M99.82 147.05Q100.71 148.67 101.86 151.05Q103.01 153.43 104.26 156.2Q105.51 158.97 106.74 161.87Q107.97 164.76 109.05 167.31Q110.13 164.76 111.35 161.87Q112.58 158.97 113.83 156.2Q115.08 153.43 116.23 151.05Q117.39 148.67 118.27 147.05H125.24Q125.73 150.43 126.14 154.63Q126.56 158.82 126.88 163.36Q127.2 167.9 127.47 172.46Q127.74 177.03 127.94 181.05H120.48Q120.33 176.09 120.09 170.26Q119.84 164.42 119.35 158.48Q118.47 160.54 117.39 163.04Q116.31 165.55 115.25 168.05Q114.2 170.55 113.22 172.83Q112.24 175.11 111.55 176.73H106.2Q105.51 175.11 104.53 172.83Q103.55 170.55 102.5 168.05Q101.44 165.55 100.36 163.04Q99.28 160.54 98.4 158.48Q97.91 164.42 97.66 170.26Q97.42 176.09 97.27 181.05H89.81Q90.01 177.03 90.28 172.46Q90.55 167.9 90.87 163.36Q91.19 158.82 91.6 154.63Q92.02 150.43 92.51 147.05ZM141.23 164.02Q141.23 166.53 141.84 168.54Q142.46 170.55 143.61 172Q144.76 173.44 146.43 174.23Q148.1 175.01 150.26 175.01Q152.37 175.01 154.06 174.23Q155.75 173.44 156.91 172Q158.06 170.55 158.67 168.54Q159.29 166.53 159.29 164.02Q159.29 161.52 158.67 159.49Q158.06 157.45 156.91 156Q155.75 154.56 154.06 153.77Q152.37 152.99 150.26 152.99Q148.1 152.99 146.43 153.8Q144.76 154.6 143.61 156.05Q142.46 157.5 141.84 159.54Q141.23 161.57 141.23 164.02ZM167.18 164.02Q167.18 168.39 165.88 171.7Q164.58 175.01 162.33 177.25Q160.07 179.48 156.96 180.61Q153.84 181.74 150.26 181.74Q146.77 181.74 143.68 180.61Q140.59 179.48 138.29 177.25Q135.98 175.01 134.66 171.7Q133.33 168.39 133.33 164.02Q133.33 159.66 134.71 156.35Q136.08 153.03 138.41 150.78Q140.74 148.52 143.81 147.39Q146.87 146.26 150.26 146.26Q153.74 146.26 156.83 147.39Q159.92 148.52 162.23 150.78Q164.54 153.03 165.86 156.35Q167.18 159.66 167.18 164.02ZM184.9 181.49Q182.1 181.49 179.33 181.32Q176.56 181.15 173.56 180.51V147.54Q175.92 147.1 178.71 146.88Q181.51 146.66 183.91 146.66Q187.15 146.66 189.88 147.12Q192.6 147.59 194.56 148.72Q196.52 149.85 197.63 151.69Q198.73 153.53 198.73 156.22Q198.73 160.3 194.81 162.65Q198.04 163.88 199.22 165.99Q200.4 168.1 200.4 170.75Q200.4 176.09 196.5 178.79Q192.6 181.49 184.9 181.49ZM181.02 166.23V175.01Q181.85 175.11 182.84 175.16Q183.82 175.21 184.99 175.21Q188.43 175.21 190.54 174.23Q192.65 173.25 192.65 170.6Q192.65 168.24 190.88 167.24Q189.12 166.23 185.83 166.23ZM181.02 160.39H184.75Q188.28 160.39 189.8 159.49Q191.32 158.58 191.32 156.57Q191.32 154.51 189.75 153.67Q188.18 152.84 185.14 152.84Q184.16 152.84 183.03 152.86Q181.9 152.89 181.02 152.99ZM206.53 147.05H214.19V181.05H206.53Z" fill="#fff"/><linearGradient id="smile" gradientUnits="userSpaceOnUse" x1="102" y1="0" x2="202" y2="0"><stop offset="0" stop-color="#fb7c38"/><stop offset="1" stop-color="#fda463"/></linearGradient><path d="M102,192 Q152,232 202,192 Q152,212 102,192 Z" fill="url(#smile)"/></g>
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.075;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" d="m 152,44 v 224 h 49.07812 C 236.37484,268 239.08173,264.36345 240,229.00683 V 156 108 L 176,44 Z" id="p-path4231" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.075;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" d="m 64,156 v 73.00683 C 63.82701,264.37495 67.625155,268 102.92188,268 h 98.15624 C 236.37484,268 239.08173,264.36345 240,229.00683 V 156 Z" id="p-path4255" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.075;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:7.99999952;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" d="m 180,268 60,-60 v 22.48388 C 239.94765,264.47969 236.19732,268 201.8259,268 Z" id="p-path4254" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.1;fill:url(#p-radialGradient1752);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1;filter:url(#p-filter2553)" d="m 240,110 -64,-66 0.003,24.99857 v 1 0.53711 c 0,35.29429 1.62603,39.63197 36.99414,39.45899 z" id="p-rect4158-0-3-6" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1;filter:url(#p-filter8603)" d="m 240,110 v -2 L 176,44 v 0 24.999094 1 0.53711 C 176,105 180,110 212.99414,109.9952 Z" id="p-rect4158-0-3-2" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:url(#p-linearGradient12719-7);fill-opacity:1.0;fill-rule:nonzero;stroke:none;stroke-width:1" d="M 239.99707,107.99467 176.00293,44.00052 v 22.99805 1 0.53711 c 0,35.29429 3.62603,39.63197 38.99414,39.45899 z" id="p-rect4158-0-3-27" />
+  </g>
+</svg>
