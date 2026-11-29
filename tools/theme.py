@@ -103,8 +103,8 @@ def check():
         if name not in ours:
             errors.append(f'README: {name} is listed in "{table}" but the file does not exist')
     # calibre itself ships a few tmp*.png files in its images folder, they are not real icons
-    top_level = sorted(n for n in ours if '/' not in n and not n.startswith('tmp'))
-    not_in_readme = [n for n in top_level if n not in seen]
+    icons = sorted(n for n in ours if not n.split('/')[-1].startswith('tmp'))
+    not_in_readme = [n for n in icons if n not in seen]
 
     from calibre.constants import __version__
     print(f'Icons in images/: {len(ours)} files, calibre {__version__} uses {len(builtin)} icons')

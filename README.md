@@ -59,6 +59,8 @@ The tables below represent the current update status of each icon in the collect
 
 "Updated" has two tables: icons without a dark mode version, and glyph icons that have one. In the second one, the "Light theme" column shows the icon calibre uses in light mode, and the "Dark theme" column the version it uses in dark mode.
 
+Icons in the subfolders of `images/` (devices, file types, plugins and cover grid textures) are listed in one more table at the end, "Icons in subfolders", which shows the status of each icon in its own column.
+
 ### Updated
 
 #### Icons without dark mode versions
@@ -265,3 +267,75 @@ The tables below represent the current update status of each icon in the collect
 | swap.png                     | <img src="images/swap.png" width="96">                     | Calibre original icon |
 | toc.png                      | <img src="images/toc.png" width="96">                      | Calibre original icon |
 | unpack-book.png              | <img src="images/unpack-book.png" width="96">              | Calibre original icon |
+
+### Icons in subfolders
+
+Icons in the `devices`, `mimetypes`, `plugins` and `textures` folders of `images/`, with the status of each in the "Status" column.
+
+| File name                           | Icon                                                              | Status          | Source                 |
+|-------------------------------------|:-----------------------------------------------------------------:|-----------------|------------------------|
+| devices/bambook.png                 | <img src="images/devices/bambook.png" width="96">                 | Updated         | Mark Ingrem            |
+| devices/boox.png                    | <img src="images/devices/boox.png" width="96">                    | Updated         | Mark Ingrem            |
+| devices/folder.png                  | <img src="images/devices/folder.png" width="96">                  | Updated         | Yaru-Blue              |
+| devices/ipad.png                    | <img src="images/devices/ipad.png" width="96">                    | Updated         | Yaru-Blue              |
+| devices/italica.png                 | <img src="images/devices/italica.png" width="96">                 | Updated         | Mark Ingrem            |
+| devices/itunes.png                  | <img src="images/devices/itunes.png" width="96">                  | Updated         | Yaru-Blue              |
+| devices/kindle.png                  | <img src="images/devices/kindle.png" width="96">                  | Updated         | Mark Ingrem            |
+| devices/nook.png                    | <img src="images/devices/nook.png" width="96">                    | Updated         | Mark Ingrem            |
+| devices/tablet.png                  | <img src="images/devices/tablet.png" width="96">                  | Updated         | Yaru-Blue              |
+| mimetypes/azw2.png                  | <img src="images/mimetypes/azw2.png" width="96">                  | Updated         | Yaru-Blue (customized) |
+| mimetypes/azw3.png                  | <img src="images/mimetypes/azw3.png" width="96">                  | Updated         | Yaru-Blue (customized) |
+| mimetypes/bmp.png                   | <img src="images/mimetypes/bmp.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/cbr.png                   | <img src="images/mimetypes/cbr.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/cbz.png                   | <img src="images/mimetypes/cbz.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/computer.png              | <img src="images/mimetypes/computer.png" width="96">              | Updated         | Yaru-Blue              |
+| mimetypes/dir.png                   | <img src="images/mimetypes/dir.png" width="96">                   | Needs an update | ???                    |
+| mimetypes/djvu.png                  | <img src="images/mimetypes/djvu.png" width="96">                  | Updated         | Yaru-Blue (customized) |
+| mimetypes/doc.png                   | <img src="images/mimetypes/doc.png" width="96">                   | Updated         | Yaru-Blue              |
+| mimetypes/docx.png                  | <img src="images/mimetypes/docx.png" width="96">                  | Updated         | Yaru-Blue              |
+| mimetypes/epub.png                  | <img src="images/mimetypes/epub.png" width="96">                  | Updated         | Yaru-Blue              |
+| mimetypes/fb2.png                   | <img src="images/mimetypes/fb2.png" width="96">                   | Updated         | Yaru-Blue (customized) |
+| mimetypes/gif.png                   | <img src="images/mimetypes/gif.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/html.png                  | <img src="images/mimetypes/html.png" width="96">                  | Updated         | Yaru-Blue              |
+| mimetypes/jpeg.png                  | <img src="images/mimetypes/jpeg.png" width="96">                  | Needs an update | Calibre original icon  |
+| mimetypes/kepub.png                 | <img src="images/mimetypes/kepub.png" width="96">                 | Needs an update | Calibre original icon  |
+| mimetypes/kfx.png                   | <img src="images/mimetypes/kfx.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/lit.png                   | <img src="images/mimetypes/lit.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/lrf.png                   | <img src="images/mimetypes/lrf.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/lrx.png                   | <img src="images/mimetypes/lrx.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/md.png                    | <img src="images/mimetypes/md.png" width="96">                    | Updated         | Yaru-Blue              |
+| mimetypes/mobi.png                  | <img src="images/mimetypes/mobi.png" width="96">                  | Updated         | Yaru-Blue              |
+| mimetypes/odt.png                   | <img src="images/mimetypes/odt.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/opml.png                  | <img src="images/mimetypes/opml.png" width="96">                  | Needs an update | Calibre original icon  |
+| mimetypes/pdf.png                   | <img src="images/mimetypes/pdf.png" width="96">                   | Updated         | Yaru-Blue              |
+| mimetypes/png.png                   | <img src="images/mimetypes/png.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/ppt.png                   | <img src="images/mimetypes/ppt.png" width="96">                   | Updated         | Yaru-Blue              |
+| mimetypes/pptx.png                  | <img src="images/mimetypes/pptx.png" width="96">                  | Updated         | Yaru-Blue              |
+| mimetypes/rar.png                   | <img src="images/mimetypes/rar.png" width="96">                   | Updated         | Yaru-Blue              |
+| mimetypes/rtf.png                   | <img src="images/mimetypes/rtf.png" width="96">                   | Updated         | Yaru-Blue              |
+| mimetypes/snb.png                   | <img src="images/mimetypes/snb.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/svg.png                   | <img src="images/mimetypes/svg.png" width="96">                   | Updated         | Yaru-Blue              |
+| mimetypes/tpz.png                   | <img src="images/mimetypes/tpz.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/txt.png                   | <img src="images/mimetypes/txt.png" width="96">                   | Updated         | Yaru-Blue              |
+| mimetypes/unknown.png               | <img src="images/mimetypes/unknown.png" width="96">               | Updated         | Yaru-Blue              |
+| mimetypes/xps.png                   | <img src="images/mimetypes/xps.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/zero.png                  | <img src="images/mimetypes/zero.png" width="96">                  | Updated         | Yaru-Blue              |
+| mimetypes/zip.png                   | <img src="images/mimetypes/zip.png" width="96">                   | Updated         | Yaru-Blue              |
+| plugins/mobileread.png              | <img src="images/plugins/mobileread.png" width="96">              | Needs an update | Calibre original icon  |
+| plugins/plugin_deprecated.svg       | <img src="images/plugins/plugin_deprecated.svg" width="96">       | Needs an update | ???                    |
+| plugins/plugin_disabled_invalid.svg | <img src="images/plugins/plugin_disabled_invalid.svg" width="96"> | Needs an update | ???                    |
+| plugins/plugin_disabled_ok.svg      | <img src="images/plugins/plugin_disabled_ok.svg" width="96">      | Needs an update | ???                    |
+| plugins/plugin_disabled_valid.svg   | <img src="images/plugins/plugin_disabled_valid.svg" width="96">   | Needs an update | ???                    |
+| plugins/plugin_new.svg              | <img src="images/plugins/plugin_new.svg" width="96">              | Needs an update | ???                    |
+| plugins/plugin_new_invalid.svg      | <img src="images/plugins/plugin_new_invalid.svg" width="96">      | Needs an update | ???                    |
+| plugins/plugin_new_valid.svg        | <img src="images/plugins/plugin_new_valid.svg" width="96">        | Needs an update | ???                    |
+| plugins/plugin_updater.svg          | <img src="images/plugins/plugin_updater.svg" width="96">          | Needs an update | ???                    |
+| plugins/plugin_updater_updates.svg  | <img src="images/plugins/plugin_updater_updates.svg" width="96">  | Needs an update | ???                    |
+| plugins/plugin_upgrade_invalid.svg  | <img src="images/plugins/plugin_upgrade_invalid.svg" width="96">  | Needs an update | ???                    |
+| plugins/plugin_upgrade_ok.svg       | <img src="images/plugins/plugin_upgrade_ok.svg" width="96">       | Needs an update | ???                    |
+| plugins/plugin_upgrade_valid.svg    | <img src="images/plugins/plugin_upgrade_valid.svg" width="96">    | Needs an update | ???                    |
+| textures/dark_cloth.png             | <img src="images/textures/dark_cloth.png" width="96">             | Needs an update | Calibre original icon  |
+| textures/dark_wood.png              | <img src="images/textures/dark_wood.png" width="96">              | Needs an update | Calibre original icon  |
+| textures/grey_wash_wall.png         | <img src="images/textures/grey_wash_wall.png" width="96">         | Needs an update | Calibre original icon  |
+| textures/light_wood.png             | <img src="images/textures/light_wood.png" width="96">             | Needs an update | Calibre original icon  |
+| textures/subtle_wood.png            | <img src="images/textures/subtle_wood.png" width="96">            | Needs an update | Calibre original icon  |

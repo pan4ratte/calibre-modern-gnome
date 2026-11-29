@@ -7,7 +7,7 @@
 - Book: Yaru's dictionary icon in Yaru blue, with the serif "A" of Yaru's e-book reader icon. It replaces calibre's original book icon.
 - Similar books: the same book in Yaru's white, replacing calibre's original orange book.
 - Add books: the blue book, instead of Yaru's page with a plus.
-- AZW3, DjVu and FB2 files: colored pages built like Yaru's PDF and Word icons, in a color of their own: "AZW3" (orange) and "FB2" (blue) in white letters, and a page being scanned for DjVu (purple). They replace the Amazon, DjVu and FictionBook logos.
+- AZW2, AZW3, DjVu and FB2 files: colored pages built like Yaru's PDF and Word icons, in a color of their own: "AZW2" (aubergine), "AZW3" (orange) and "FB2" (blue) in white letters, and a page being scanned for DjVu (purple). They replace the Amazon, DjVu and FictionBook logos.
 
 ### Yaru icons
 
@@ -16,6 +16,7 @@
 ### New icons drawn in Yaru style
 
 - Debug (a bug), merge (also used for merging books), resize, smarten punctuation (block quotes), snippets, sort (A to Z), spell check, split and width, as neutral glyphs with light versions for dark mode. They replace eight of calibre's original icons, Yaru's colored spell check icon and the debug icon of unknown origin.
+- Bambook, Boox, Italica, Kindle and Nook e-readers, drawn like Yaru's phone and media player: each in its own color and with its own controls, with an e-ink page on the screen. They replace calibre's photos of the devices.
 
 ## 1.1.0 (2026-11-04)
 

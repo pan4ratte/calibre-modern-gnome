@@ -17,7 +17,7 @@ Use one of these values in the README "Source" column for replaced icons:
 
 ## Drawing icons
 
-- Every icon drawn for this project has its source in `src/<icon-name>.svg`. `tools\theme.cmd render` turns it into `images/<icon-name>.png` (256×256); file type icons go in `src/mimetypes/` and render to `images/mimetypes/`. Never edit those PNG files by hand. `src/archive/` keeps drafts set aside for later use; they aren't rendered and have no README row.
+- Every icon drawn for this project has its source in `src/<icon-name>.svg`. `tools\theme.cmd render` turns it into `images/<icon-name>.png` (256×256); file type icons go in `src/mimetypes/` and render to `images/mimetypes/`, device icons in `src/devices/` and render to `images/devices/`. Never edit those PNG files by hand. `src/archive/` keeps drafts set aside for later use; they aren't rendered and have no README row.
 - Read `docs/yaru-style.md` before drawing. Yaru's general design drives every icon: match the closest Yaru icons of the same kind, build from Yaru's sources and templates, use Yaru's palette. If Yaru already has the icon, use Yaru's PNG. The guide's rules for a family of icons (such as text formatting) apply only to that family.
 - When it isn't clear which approach fits an icon (which Yaru icons to match, Yaru's symbol or calibre's idea, color or neutral, code or Illustrator), ask the user before drawing and show the options.
 - Add to the guide when a new rule is agreed with the user.
@@ -26,7 +26,7 @@ Use one of these values in the README "Source" column for replaced icons:
 
 ## Icon status tables in README.md
 
-The "Icons Update Status and Source" section of `README.md` has one section per status: "Updated" and "Needs an update". "Updated" has two tables: "Icons without dark mode versions" (with one "Icon" column), then "Glyph icons with dark mode versions" (with "Light theme" and "Dark theme" columns). `blank.png`, an empty transparent image, is the one exception: it stays in "Updated" with the source "Calibre original icon".
+The "Icons Update Status and Source" section of `README.md` has one section per status: "Updated" and "Needs an update". "Updated" has two tables: "Icons without dark mode versions" (with one "Icon" column), then "Glyph icons with dark mode versions" (with "Light theme" and "Dark theme" columns). `blank.png`, an empty transparent image, is the one exception: it stays in "Updated" with the source "Calibre original icon". Icons in subfolders of `images/` (`devices/`, `mimetypes/`, `plugins/`, `textures/`) are all in one more table at the end, "Icons in subfolders", with columns "File name" (the path, such as `mimetypes/pdf.png`), "Icon", "Status" ("Updated" or "Needs an update", by the same rules) and "Source"; when their status changes, change the "Status" column instead of moving the row.
 
 - When an icon's status changes, move its row from its current table to the table of the new status. Never keep the same icon in two tables.
 - An updated icon goes into "Glyph icons with dark mode versions" if it has a `-for-dark-theme` version, and into "Icons without dark mode versions" if not. Move its row when it gets or loses one.

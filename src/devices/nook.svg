@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Nook e-reader. Yaru's phone body in a light grey, a black glass panel with an e-ink screen and the color touch strip below it showing book covers in Yaru's colors, page buttons on both sides. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="52" y1="8" x2="204" y2="248"><stop offset="0" stop-color="#e9e9e9" stop-opacity="1"/><stop offset="1" stop-color="#f7f7f7" stop-opacity="1"/></linearGradient>
+    <filter id="f2" x="-0.1" y="-0.1" width="1.2" height="1.2" style="color-interpolation-filters:sRGB"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="f3" x="-0.1" y="-0.1" width="1.2" height="1.2" style="color-interpolation-filters:sRGB"><feGaussianBlur stdDeviation="1"/></filter>
+    <mask id="m4" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M179,8 c25,0 24.708,9.783 25,35 V213 c-0.292,25.217 0,35 -25,35 H77 c-25,0 -24.708,-9.783 -25,-35 V43 c0.292,-25.217 0,-35 25,-35 Z" fill="#fff"/></mask>
+    <linearGradient id="g5" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="248"><stop offset="0" stop-color="#fff"/><stop offset="0.125" stop-color="#fff" stop-opacity="0.098"/><stop offset="0.925" stop-color="#000" stop-opacity="0.098"/><stop offset="1" stop-color="#000" stop-opacity="0.498"/></linearGradient>
+    <mask id="m6" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M72,22 h112 a8,8 0 0 1 8,8 v192 a8,8 0 0 1 -8,8 h-112 a8,8 0 0 1 -8,-8 v-192 a8,8 0 0 1 8,-8 Z" fill="#fff"/></mask>
+    <linearGradient id="g7" gradientUnits="userSpaceOnUse" x1="70" y1="28" x2="186" y2="174"><stop offset="0" stop-color="#d9d6cc" stop-opacity="1"/><stop offset="1" stop-color="#efede6" stop-opacity="1"/></linearGradient>
+    <mask id="m8" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M73,28 h110 a3,3 0 0 1 3,3 v140 a3,3 0 0 1 -3,3 h-110 a3,3 0 0 1 -3,-3 v-140 a3,3 0 0 1 3,-3 Z" fill="#fff"/></mask>
+    <linearGradient id="g9" gradientUnits="userSpaceOnUse" x1="72" y1="184" x2="184" y2="222"><stop offset="0" stop-color="#111111" stop-opacity="1"/><stop offset="1" stop-color="#3b3b3b" stop-opacity="1"/></linearGradient>
+    <linearGradient id="g10" gradientUnits="userSpaceOnUse" x1="78.0" y1="184" x2="96.0" y2="222"><stop offset="0" stop-color="#1a7fd4" stop-opacity="1"/><stop offset="1" stop-color="#37a6e6" stop-opacity="1"/></linearGradient>
+    <linearGradient id="g11" gradientUnits="userSpaceOnUse" x1="100.5" y1="184" x2="118.5" y2="222"><stop offset="0" stop-color="#f34f17" stop-opacity="1"/><stop offset="1" stop-color="#fb7c38" stop-opacity="1"/></linearGradient>
+    <linearGradient id="g12" gradientUnits="userSpaceOnUse" x1="123.0" y1="184" x2="141.0" y2="222"><stop offset="0" stop-color="#46a926" stop-opacity="1"/><stop offset="1" stop-color="#76c22b" stop-opacity="1"/></linearGradient>
+    <linearGradient id="g13" gradientUnits="userSpaceOnUse" x1="145.5" y1="184" x2="163.5" y2="222"><stop offset="0" stop-color="#da1636" stop-opacity="1"/><stop offset="1" stop-color="#f22c42" stop-opacity="1"/></linearGradient>
+    <linearGradient id="g14" gradientUnits="userSpaceOnUse" x1="168.0" y1="184" x2="186.0" y2="222"><stop offset="0" stop-color="#fdc92b" stop-opacity="1"/><stop offset="1" stop-color="#ffda64" stop-opacity="1"/></linearGradient>
+  </defs>
+  <path d="M179,8 c25,0 24.708,9.783 25,35 V213 c-0.292,25.217 0,35 -25,35 H77 c-25,0 -24.708,-9.783 -25,-35 V43 c0.292,-25.217 0,-35 25,-35 Z" transform="translate(0 2)" fill="#000" opacity="0.2" filter="url(#f2)"/>
+  <path d="M179,8 c25,0 24.708,9.783 25,35 V213 c-0.292,25.217 0,35 -25,35 H77 c-25,0 -24.708,-9.783 -25,-35 V43 c0.292,-25.217 0,-35 25,-35 Z" fill="#000" opacity="0.1" filter="url(#f3)"/>
+  <path d="M179,8 c25,0 24.708,9.783 25,35 V213 c-0.292,25.217 0,35 -25,35 H77 c-25,0 -24.708,-9.783 -25,-35 V43 c0.292,-25.217 0,-35 25,-35 Z" fill="url(#g1)"/>
+  <rect x="128.0" y="8" width="76.0" height="240" fill="#fff" opacity="0.05" mask="url(#m4)"/>
+  <path d="M179,8 c25,0 24.708,9.783 25,35 V213 c-0.292,25.217 0,35 -25,35 H77 c-25,0 -24.708,-9.783 -25,-35 V43 c0.292,-25.217 0,-35 25,-35 Z" fill="none" stroke="url(#g5)" stroke-width="4" opacity="0.3" mask="url(#m4)"/>
+  <path d="M72,22 h112 a8,8 0 0 1 8,8 v194 a8,8 0 0 1 -8,8 h-112 a8,8 0 0 1 -8,-8 v-194 a8,8 0 0 1 8,-8 Z" fill="#fff" opacity="0.5"/>
+  <path d="M72,22 h112 a8,8 0 0 1 8,8 v192 a8,8 0 0 1 -8,8 h-112 a8,8 0 0 1 -8,-8 v-192 a8,8 0 0 1 8,-8 Z" fill="#3b3b3b"/>
+  <path d="M72,20 h112 a8,8 0 0 1 8,8 v192 a8,8 0 0 1 -8,8 h-112 a8,8 0 0 1 -8,-8 v-192 a8,8 0 0 1 8,-8 Z" fill="none" stroke="#000" stroke-width="4" opacity="0.3" mask="url(#m6)"/>
+  <path d="M73,28 h110 a3,3 0 0 1 3,3 v142 a3,3 0 0 1 -3,3 h-110 a3,3 0 0 1 -3,-3 v-142 a3,3 0 0 1 3,-3 Z" fill="#fff" opacity="0.5"/>
+  <path d="M73,28 h110 a3,3 0 0 1 3,3 v140 a3,3 0 0 1 -3,3 h-110 a3,3 0 0 1 -3,-3 v-140 a3,3 0 0 1 3,-3 Z" fill="url(#g7)"/>
+  <path d="M73,26 h110 a3,3 0 0 1 3,3 v140 a3,3 0 0 1 -3,3 h-110 a3,3 0 0 1 -3,-3 v-140 a3,3 0 0 1 3,-3 Z" fill="none" stroke="#000" stroke-width="4" opacity="0.3" mask="url(#m8)"/>
+  <rect x="81" y="41" width="94" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="81" y="57" width="94" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="81" y="73" width="94" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="81" y="89" width="51.7" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="81" y="121" width="94" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="81" y="137" width="94" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="81" y="153" width="51.7" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <path d="M74,184 h108 a2,2 0 0 1 2,2 v34 a2,2 0 0 1 -2,2 h-108 a2,2 0 0 1 -2,-2 v-34 a2,2 0 0 1 2,-2 Z" fill="url(#g9)"/>
+  <rect x="78" y="191" width="18" height="24" rx="1" fill="url(#g10)"/>
+  <rect x="100.5" y="191" width="18" height="24" rx="1" fill="url(#g11)"/>
+  <rect x="123" y="191" width="18" height="24" rx="1" fill="url(#g12)"/>
+  <rect x="145.5" y="191" width="18" height="24" rx="1" fill="url(#g13)"/>
+  <rect x="168" y="191" width="18" height="24" rx="1" fill="url(#g14)"/>
+  <path d="M72,184 h112 L122.4,222 H72 Z" fill="#fff" opacity="0.1"/>
+  <path d="M61,97 l-5,7 l5,7" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-linejoin="miter"/>
+  <path d="M61,141 l-5,7 l5,7" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-linejoin="miter"/>
+  <path d="M195,97 l5,7 l-5,7" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-linejoin="miter"/>
+  <path d="M195,141 l5,7 l-5,7" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-linejoin="miter"/>
+</svg>

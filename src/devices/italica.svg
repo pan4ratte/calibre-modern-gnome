@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Italica e-reader. Yaru's phone body in its graphite with smaller corners, an e-ink screen with lines of text, a lighter band below it with a round pad (Yaru's multimedia-player click wheel). -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="f1" x="-0.1" y="-0.1" width="1.2" height="1.2" style="color-interpolation-filters:sRGB"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="f2" x="-0.1" y="-0.1" width="1.2" height="1.2" style="color-interpolation-filters:sRGB"><feGaussianBlur stdDeviation="1"/></filter>
+    <mask id="m3" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M188,8 c16,0 15.813,6.149 16,22 V226 c-0.187,15.851 0,22 -16,22 H68 c-16,0 -15.813,-6.149 -16,-22 V30 c0.187,-15.851 0,-22 16,-22 Z" fill="#fff"/></mask>
+    <linearGradient id="g4" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="248"><stop offset="0" stop-color="#fff"/><stop offset="0.125" stop-color="#fff" stop-opacity="0.098"/><stop offset="0.925" stop-color="#000" stop-opacity="0.098"/><stop offset="1" stop-color="#000" stop-opacity="0.498"/></linearGradient>
+    <linearGradient id="g5" gradientUnits="userSpaceOnUse" x1="66" y1="32" x2="190" y2="190"><stop offset="0" stop-color="#d9d6cc" stop-opacity="1"/><stop offset="1" stop-color="#efede6" stop-opacity="1"/></linearGradient>
+    <mask id="m6" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M72,32 h112 a6,6 0 0 1 6,6 v146 a6,6 0 0 1 -6,6 h-112 a6,6 0 0 1 -6,-6 v-146 a6,6 0 0 1 6,-6 Z" fill="#fff"/></mask>
+    <mask id="m7" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M188,8 c16,0 15.813,6.149 16,22 V226 c-0.187,15.851 0,22 -16,22 H68 c-16,0 -15.813,-6.149 -16,-22 V30 c0.187,-15.851 0,-22 16,-22 Z" fill="#fff"/></mask>
+    <filter id="f8" x="-0.1" y="-0.1" width="1.2" height="1.2" style="color-interpolation-filters:sRGB"><feGaussianBlur stdDeviation="0.7111111111111111"/></filter>
+    <linearGradient id="g9" gradientUnits="userSpaceOnUse" x1="172" y1="200" x2="172" y2="232"><stop offset="0" stop-color="#d9d9d9" stop-opacity="1"/><stop offset="1" stop-color="#cdcdcd" stop-opacity="1"/></linearGradient>
+  </defs>
+  <path d="M188,8 c16,0 15.813,6.149 16,22 V226 c-0.187,15.851 0,22 -16,22 H68 c-16,0 -15.813,-6.149 -16,-22 V30 c0.187,-15.851 0,-22 16,-22 Z" transform="translate(0 2)" fill="#000" opacity="0.2" filter="url(#f1)"/>
+  <path d="M188,8 c16,0 15.813,6.149 16,22 V226 c-0.187,15.851 0,22 -16,22 H68 c-16,0 -15.813,-6.149 -16,-22 V30 c0.187,-15.851 0,-22 16,-22 Z" fill="#000" opacity="0.1" filter="url(#f2)"/>
+  <path d="M188,8 c16,0 15.813,6.149 16,22 V226 c-0.187,15.851 0,22 -16,22 H68 c-16,0 -15.813,-6.149 -16,-22 V30 c0.187,-15.851 0,-22 16,-22 Z" fill="#4d4d4d"/>
+  <rect x="128.0" y="8" width="76.0" height="240" fill="#fff" opacity="0.05" mask="url(#m3)"/>
+  <path d="M188,8 c16,0 15.813,6.149 16,22 V226 c-0.187,15.851 0,22 -16,22 H68 c-16,0 -15.813,-6.149 -16,-22 V30 c0.187,-15.851 0,-22 16,-22 Z" fill="none" stroke="url(#g4)" stroke-width="4" opacity="0.3" mask="url(#m3)"/>
+  <path d="M65.5,19 h5.0 a1.5,1.5 0 0 1 1.5,1.5 v5.0 a1.5,1.5 0 0 1 -1.5,1.5 h-5.0 a1.5,1.5 0 0 1 -1.5,-1.5 v-5.0 a1.5,1.5 0 0 1 1.5,-1.5 Z" fill="#000" opacity="0.3"/>
+  <path d="M65.5,18 h5.0 a1.5,1.5 0 0 1 1.5,1.5 v5.0 a1.5,1.5 0 0 1 -1.5,1.5 h-5.0 a1.5,1.5 0 0 1 -1.5,-1.5 v-5.0 a1.5,1.5 0 0 1 1.5,-1.5 Z" fill="#666666"/>
+  <path d="M72,32 h112 a6,6 0 0 1 6,6 v148 a6,6 0 0 1 -6,6 h-112 a6,6 0 0 1 -6,-6 v-148 a6,6 0 0 1 6,-6 Z" fill="#fff" opacity="0.5"/>
+  <path d="M72,32 h112 a6,6 0 0 1 6,6 v146 a6,6 0 0 1 -6,6 h-112 a6,6 0 0 1 -6,-6 v-146 a6,6 0 0 1 6,-6 Z" fill="url(#g5)"/>
+  <path d="M72,30 h112 a6,6 0 0 1 6,6 v146 a6,6 0 0 1 -6,6 h-112 a6,6 0 0 1 -6,-6 v-146 a6,6 0 0 1 6,-6 Z" fill="none" stroke="#000" stroke-width="4" opacity="0.3" mask="url(#m6)"/>
+  <rect x="80" y="48" width="96" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="80" y="64" width="96" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="80" y="80" width="96" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="80" y="96" width="52.8" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="80" y="128" width="96" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="80" y="144" width="96" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="80" y="160" width="52.8" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="52" y="206" width="152" height="20" fill="#888888" mask="url(#m7)"/>
+  <rect x="52" y="206" width="152" height="1.5" fill="#000" opacity="0.2"/>
+  <rect x="52" y="224.5" width="152" height="1.5" fill="#fff" opacity="0.2"/>
+  <circle cx="172" cy="216.35555555555555" r="16" fill="#000" opacity="0.2" filter="url(#f8)"/>
+  <circle cx="172" cy="216" r="16" fill="#9a9a9a"/>
+  <circle cx="172" cy="216" r="15.11" fill="url(#g9)"/>
+  <circle cx="172" cy="216" r="6.67" fill="#9a9a9a"/>
+  <circle cx="172" cy="216" r="6.14" fill="#4d4d4d"/>
+</svg>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Boox e-reader. Yaru's phone body in a light grey, an e-ink screen with lines of text and a round button, Yaru's multimedia-player click wheel. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="46" y1="8" x2="210" y2="248"><stop offset="0" stop-color="#e9e9e9" stop-opacity="1"/><stop offset="1" stop-color="#f7f7f7" stop-opacity="1"/></linearGradient>
+    <filter id="f2" x="-0.1" y="-0.1" width="1.2" height="1.2" style="color-interpolation-filters:sRGB"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="f3" x="-0.1" y="-0.1" width="1.2" height="1.2" style="color-interpolation-filters:sRGB"><feGaussianBlur stdDeviation="1"/></filter>
+    <mask id="m4" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M185,8 c25,0 24.708,9.783 25,35 V213 c-0.292,25.217 0,35 -25,35 H71 c-25,0 -24.708,-9.783 -25,-35 V43 c0.292,-25.217 0,-35 25,-35 Z" fill="#fff"/></mask>
+    <linearGradient id="g5" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="248"><stop offset="0" stop-color="#fff"/><stop offset="0.125" stop-color="#fff" stop-opacity="0.098"/><stop offset="0.925" stop-color="#000" stop-opacity="0.098"/><stop offset="1" stop-color="#000" stop-opacity="0.498"/></linearGradient>
+    <linearGradient id="g6" gradientUnits="userSpaceOnUse" x1="62" y1="26" x2="194" y2="194"><stop offset="0" stop-color="#d9d6cc" stop-opacity="1"/><stop offset="1" stop-color="#efede6" stop-opacity="1"/></linearGradient>
+    <mask id="m7" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M68,26 h120 a6,6 0 0 1 6,6 v156 a6,6 0 0 1 -6,6 h-120 a6,6 0 0 1 -6,-6 v-156 a6,6 0 0 1 6,-6 Z" fill="#fff"/></mask>
+    <filter id="f8" x="-0.1" y="-0.1" width="1.2" height="1.2" style="color-interpolation-filters:sRGB"><feGaussianBlur stdDeviation="0.8"/></filter>
+    <linearGradient id="g9" gradientUnits="userSpaceOnUse" x1="128" y1="201" x2="128" y2="237"><stop offset="0" stop-color="#d9d9d9" stop-opacity="1"/><stop offset="1" stop-color="#cdcdcd" stop-opacity="1"/></linearGradient>
+  </defs>
+  <path d="M185,8 c25,0 24.708,9.783 25,35 V213 c-0.292,25.217 0,35 -25,35 H71 c-25,0 -24.708,-9.783 -25,-35 V43 c0.292,-25.217 0,-35 25,-35 Z" transform="translate(0 2)" fill="#000" opacity="0.2" filter="url(#f2)"/>
+  <path d="M185,8 c25,0 24.708,9.783 25,35 V213 c-0.292,25.217 0,35 -25,35 H71 c-25,0 -24.708,-9.783 -25,-35 V43 c0.292,-25.217 0,-35 25,-35 Z" fill="#000" opacity="0.1" filter="url(#f3)"/>
+  <path d="M185,8 c25,0 24.708,9.783 25,35 V213 c-0.292,25.217 0,35 -25,35 H71 c-25,0 -24.708,-9.783 -25,-35 V43 c0.292,-25.217 0,-35 25,-35 Z" fill="url(#g1)"/>
+  <rect x="128.0" y="8" width="82.0" height="240" fill="#fff" opacity="0.05" mask="url(#m4)"/>
+  <path d="M185,8 c25,0 24.708,9.783 25,35 V213 c-0.292,25.217 0,35 -25,35 H71 c-25,0 -24.708,-9.783 -25,-35 V43 c0.292,-25.217 0,-35 25,-35 Z" fill="none" stroke="url(#g5)" stroke-width="4" opacity="0.3" mask="url(#m4)"/>
+  <path d="M68,26 h120 a6,6 0 0 1 6,6 v158 a6,6 0 0 1 -6,6 h-120 a6,6 0 0 1 -6,-6 v-158 a6,6 0 0 1 6,-6 Z" fill="#fff" opacity="0.5"/>
+  <path d="M68,26 h120 a6,6 0 0 1 6,6 v156 a6,6 0 0 1 -6,6 h-120 a6,6 0 0 1 -6,-6 v-156 a6,6 0 0 1 6,-6 Z" fill="url(#g6)"/>
+  <path d="M68,24 h120 a6,6 0 0 1 6,6 v156 a6,6 0 0 1 -6,6 h-120 a6,6 0 0 1 -6,-6 v-156 a6,6 0 0 1 6,-6 Z" fill="none" stroke="#000" stroke-width="4" opacity="0.3" mask="url(#m7)"/>
+  <rect x="76" y="42" width="104" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="76" y="58" width="104" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="76" y="74" width="104" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="76" y="90" width="57.2" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="76" y="122" width="104" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="76" y="138" width="104" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="76" y="154" width="104" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <rect x="76" y="170" width="57.2" height="6" rx="1" fill="#5d5d5d" opacity="0.7"/>
+  <circle cx="128" cy="219.4" r="18" fill="#000" opacity="0.2" filter="url(#f8)"/>
+  <circle cx="128" cy="219" r="18" fill="#9a9a9a"/>
+  <circle cx="128" cy="219" r="17.00" fill="url(#g9)"/>
+  <circle cx="128" cy="219" r="7.51" fill="#9a9a9a"/>
+  <circle cx="128" cy="219" r="6.91" fill="#4d4d4d"/>
+</svg>

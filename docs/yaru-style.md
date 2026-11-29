@@ -118,8 +118,17 @@ Mimetype icons for e-book formats, in `images/mimetypes/`. Working examples: `sr
 
 - **Yaru's own icon first.** MOBI is Yaru's `application-x-mobipocket-ebook` PNG as it is; EPUB is Yaru's `application-epub+zip`.
 - **Formats Yaru doesn't have** are built like Yaru's colored document icons (`application-pdf`, `application-vnd.ms-word`, `application-epub+zip`): Yaru's PDF page with its folds and folded corner, in a palette family of its own, with one large white pictogram that shows what the format is, not a copy of another icon. Cut-outs in the pictogram are filled with the page's own gradient, so the page shows through.
-- **Page colors**: shade 02 → 03 of one family, as PDF is Red 02 → 03; the folded corner is the same two shades 35% toward white, as PDF's is. Each format has its own family: AZW3 Orange, DjVu Purple, FB2 Blue. Red is PDF's, green EPUB's, turquoise ZIP's.
-- **Pictograms**, about 84..136 px, centered on x 152 below the folded corner (y 108..240 in Yaru's coordinates): AZW3 and FB2 their names in white Ubuntu Bold capitals 34 px tall, centered at 152, 176, as Yaru writes RAR and ZIP on their pages; DjVu a page being scanned (viewfinder corners, a scan beam, the lines above it already white). Lines are 6 px high, white at 70% or less where they sit behind the main shape.
+- **Page colors**: shade 02 → 03 of one family, as PDF is Red 02 → 03; the folded corner is the same two shades 35% toward white, as PDF's is. Each format has its own family: AZW2 Aubergine, AZW3 Orange, DjVu Purple, FB2 Blue. Red is PDF's, green EPUB's, turquoise ZIP's.
+- **Pictograms**, about 84..136 px, centered on x 152 below the folded corner (y 108..240 in Yaru's coordinates): AZW2, AZW3 and FB2 their names in white Ubuntu Bold capitals 34 px tall, centered at 152, 176, as Yaru writes RAR and ZIP on their pages; DjVu a page being scanned (viewfinder corners, a scan beam, the lines above it already white). Lines are 6 px high, white at 70% or less where they sit behind the main shape.
+
+### E-reader devices
+
+Device icons for e-readers, in `images/devices/`: Bambook, Boox, Italica, Kindle, Nook. Working examples: `src/devices/`. Devices Yaru has (phone for the iPad and tablet, multimedia player for iTunes) stay Yaru's PNGs.
+
+- **Built from Yaru's `phone`**: its body outline (corners 25 px wide and 35 px tall, smaller for a squarer device), its two soft shadows (blur 2 at 20%, 2 px lower; blur 1 at 10%), its rim (a 4 px stroke inside the body, white at the top and black at the bottom, at 30%), its lighter right half (white at 5%) and its recessed screen (a dark lip along the top, a white lip under it). The body is 240 px tall (y 8..248) and 152..164 px wide, wider than the phone's 144.
+- **Each device in its own color**: Yaru phone's graphite #4d4d4d for dark devices (Kindle, Italica), a light grey gradient #e9e9e9 → #f7f7f7 for white ones (Bambook, Boox, Nook).
+- **E-ink screens**: a matte page, Beige #d9d6cc → #efede6 with no reflection, with two paragraphs of Slate text lines (6 px high, every 16 px, at 70%), each ending in a shorter line. The page sets e-readers apart from Yaru's glass phone screen.
+- **Each device's own controls, no logos**: Kindle's keyboard and 5-way pad, Nook's black glass panel with the color touch strip (book covers in Yaru's colors) and side page buttons, Boox's round button, Bambook's round pad and number pad, Italica's lighter band with a round pad. Round pads are Yaru's `multimedia-player` click wheel, scaled; keys are rounded rectangles with a 1 px shadow, like the keys of Yaru's `input-keyboard`.
 
 ## Working in Illustrator
 
