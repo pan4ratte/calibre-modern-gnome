@@ -59,7 +59,7 @@ The tables below represent the current update status of each icon in the collect
 
 "Updated" has two tables: icons without a dark mode version, and glyph icons that have one. In the second one, the "Light theme" column shows the icon calibre uses in light mode, and the "Dark theme" column the version it uses in dark mode.
 
-Icons in the subfolders of `images/` (devices, file types, plugins and cover grid textures) are listed in one more table at the end, "Icons in subfolders", which shows the status of each icon in its own column.
+Icons in the subfolders of `images/` (devices, file types, plugins and cover grid textures) are listed in more tables at the end, one per folder, under "Icons in subfolders", which show the status of each icon in their own column.
 
 ### Updated
 
@@ -270,7 +270,7 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 
 ### Icons in subfolders
 
-Icons in the `devices`, `mimetypes`, `plugins` and `textures` folders of `images/`, with the status of each in the "Status" column.
+Icons in the `devices`, `mimetypes`, `plugins` and `textures` folders of `images/`, one table per folder, with the status of each in the "Status" column.
 
 | File name                           | Icon                                                              | Status          | Source                 |
 |-------------------------------------|:-----------------------------------------------------------------:|-----------------|------------------------|
@@ -283,6 +283,9 @@ Icons in the `devices`, `mimetypes`, `plugins` and `textures` folders of `images
 | devices/kindle.png                  | <img src="images/devices/kindle.png" width="96">                  | Updated         | Mark Ingrem            |
 | devices/nook.png                    | <img src="images/devices/nook.png" width="96">                    | Updated         | Mark Ingrem            |
 | devices/tablet.png                  | <img src="images/devices/tablet.png" width="96">                  | Updated         | Yaru-Blue              |
+
+| File name                           | Icon                                                              | Status          | Source                 |
+|-------------------------------------|:-----------------------------------------------------------------:|-----------------|------------------------|
 | mimetypes/azw2.png                  | <img src="images/mimetypes/azw2.png" width="96">                  | Updated         | Yaru-Blue (customized) |
 | mimetypes/azw3.png                  | <img src="images/mimetypes/azw3.png" width="96">                  | Updated         | Yaru-Blue (customized) |
 | mimetypes/bmp.png                   | <img src="images/mimetypes/bmp.png" width="96">                   | Updated         | Yaru-Blue (customized) |
@@ -321,6 +324,9 @@ Icons in the `devices`, `mimetypes`, `plugins` and `textures` folders of `images
 | mimetypes/xps.png                   | <img src="images/mimetypes/xps.png" width="96">                   | Needs an update | Calibre original icon  |
 | mimetypes/zero.png                  | <img src="images/mimetypes/zero.png" width="96">                  | Updated         | Yaru-Blue              |
 | mimetypes/zip.png                   | <img src="images/mimetypes/zip.png" width="96">                   | Updated         | Yaru-Blue              |
+
+| File name                           | Icon                                                              | Status          | Source                 |
+|-------------------------------------|:-----------------------------------------------------------------:|-----------------|------------------------|
 | plugins/mobileread.png              | <img src="images/plugins/mobileread.png" width="96">              | Updated         | Mark Ingrem            |
 | plugins/plugin_deprecated.png       | <img src="images/plugins/plugin_deprecated.png" width="96">       | Updated         | Mark Ingrem            |
 | plugins/plugin_disabled_invalid.png | <img src="images/plugins/plugin_disabled_invalid.png" width="96"> | Updated         | Mark Ingrem            |
@@ -334,6 +340,9 @@ Icons in the `devices`, `mimetypes`, `plugins` and `textures` folders of `images
 | plugins/plugin_upgrade_invalid.png  | <img src="images/plugins/plugin_upgrade_invalid.png" width="96">  | Updated         | Mark Ingrem            |
 | plugins/plugin_upgrade_ok.png       | <img src="images/plugins/plugin_upgrade_ok.png" width="96">       | Updated         | Mark Ingrem            |
 | plugins/plugin_upgrade_valid.png    | <img src="images/plugins/plugin_upgrade_valid.png" width="96">    | Updated         | Mark Ingrem            |
+
+| File name                           | Icon                                                              | Status          | Source                 |
+|-------------------------------------|:-----------------------------------------------------------------:|-----------------|------------------------|
 | textures/dark_cloth.png             | <img src="images/textures/dark_cloth.png" width="96">             | Needs an update | Calibre original icon  |
 | textures/dark_wood.png              | <img src="images/textures/dark_wood.png" width="96">              | Needs an update | Calibre original icon  |
 | textures/grey_wash_wall.png         | <img src="images/textures/grey_wash_wall.png" width="96">         | Needs an update | Calibre original icon  |
