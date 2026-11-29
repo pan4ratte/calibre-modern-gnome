@@ -7,12 +7,9 @@
 - Book: Yaru's dictionary icon in Yaru blue, with the serif "A" of Yaru's e-book reader icon. It replaces calibre's original book icon.
 - Similar books: the same book in Yaru's white, replacing calibre's original orange book.
 - Add books: the blue book, instead of Yaru's page with a plus.
-- Amazon e-books (AZW2, AZW3, KFX, MOBI, TPZ): one shared design in Amazon's colors, built like Yaru's PDF icon: a near-black page with the format name in white and an orange curved underline. They replace the Amazon logos and Yaru's MOBI icon.
-- DjVu and FB2 files: colored pages built like Yaru's PDF and Word icons, in a color of their own: "FB2" in white letters on blue, and a page being scanned for DjVu (purple). They replace the DjVu and FictionBook logos.
 - KEPUB files: Yaru's EPUB icon in deep blue.
+- SVG images: Yaru's SVG pictogram on a vertical page, like the other file types, instead of Yaru's landscape card.
 - CBR and CBZ comic books: Yaru's RAR and ZIP icons with a comic speech bubble in place of their lettering.
-- LIT files: calibre's Microsoft Reader page redrawn on Yaru's white document page: a blue header band, punched holes, a drop cap "L", text and a small photo, without the Microsoft Reader logo.
-- BMP, GIF, JPEG and PNG images: a photo of a hot air balloon, calibre's idea, on Yaru's white document page with its folded corner.
 
 ### Yaru icons
 
@@ -20,6 +17,12 @@
 
 ### New icons drawn in Yaru style
 
+- Amazon e-books (AZW2, AZW3, KFX, MOBI, TPZ): one shared design in Amazon's colors, built like Yaru's PDF icon: a near-black page with the format name in white and an orange curved underline. They replace the Amazon logos and Yaru's MOBI icon.
+- DjVu and FB2 files: colored pages built like Yaru's PDF and Word icons, in a color of their own: "FB2" in white letters on blue, and a page being scanned for DjVu (purple). They replace the DjVu and FictionBook logos.
+- SNB, XPS, LRF and LRX files: colored pages built like Yaru's PDF icon: bamboo for the Bambook's SNB (yellow), a paper plane for XPS (aubergine), "LRF" in white letters and a keyhole for the locked LRX (both orange). They replace the Bambook and XPS logos and calibre's book and keyhole pages.
+- OPML files: Yaru's RSS feed page with an outline of feeds, instead of the OPML logo.
+- LIT files: calibre's Microsoft Reader page redrawn on Yaru's white document page: a blue header band, punched holes, a drop cap "L", text and a small photo, without the Microsoft Reader logo.
+- BMP, GIF, JPEG and PNG images: a photo of a hot air balloon, calibre's idea, on Yaru's white document page with its folded corner.
 - Debug (a bug), merge (also used for merging books), resize, smarten punctuation (block quotes), snippets, sort (A to Z), spell check, split and width, as neutral glyphs with light versions for dark mode. They replace eight of calibre's original icons, Yaru's colored spell check icon and the debug icon of unknown origin.
 - Bambook, Boox, Italica, Kindle and Nook e-readers, drawn like Yaru's phone and media player: each in its own color and with its own controls, with an e-ink page on the screen. They replace calibre's photos of the devices.
 - Plugin icons (the plugin updater's status icons, get new plugins, plugin updates) in Yaru's palette and with Yaru's shading: soft shadows, light and dark rims, flat badges. Their statuses are clearer: a download arrow instead of a check mark marks plugins you can install or update, deprecated plugins are red, and up-to-date plugins are green like the other installed ones.

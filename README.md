@@ -286,42 +286,42 @@ Icons in the `devices`, `mimetypes`, `plugins` and `textures` folders of `images
 
 | File name                           | Icon                                                              | Status          | Source                 |
 |-------------------------------------|:-----------------------------------------------------------------:|-----------------|------------------------|
-| mimetypes/azw2.png                  | <img src="images/mimetypes/azw2.png" width="96">                  | Updated         | Yaru-Blue (customized) |
-| mimetypes/azw3.png                  | <img src="images/mimetypes/azw3.png" width="96">                  | Updated         | Yaru-Blue (customized) |
-| mimetypes/bmp.png                   | <img src="images/mimetypes/bmp.png" width="96">                   | Updated         | Yaru-Blue (customized) |
+| mimetypes/azw2.png                  | <img src="images/mimetypes/azw2.png" width="96">                  | Updated         | Mark Ingrem            |
+| mimetypes/azw3.png                  | <img src="images/mimetypes/azw3.png" width="96">                  | Updated         | Mark Ingrem            |
+| mimetypes/bmp.png                   | <img src="images/mimetypes/bmp.png" width="96">                   | Updated         | Mark Ingrem            |
 | mimetypes/cbr.png                   | <img src="images/mimetypes/cbr.png" width="96">                   | Updated         | Yaru-Blue (customized) |
 | mimetypes/cbz.png                   | <img src="images/mimetypes/cbz.png" width="96">                   | Updated         | Yaru-Blue (customized) |
 | mimetypes/computer.png              | <img src="images/mimetypes/computer.png" width="96">              | Updated         | Yaru-Blue              |
 | mimetypes/dir.png                   | <img src="images/mimetypes/dir.png" width="96">                   | Updated         | Yaru-Blue              |
-| mimetypes/djvu.png                  | <img src="images/mimetypes/djvu.png" width="96">                  | Updated         | Yaru-Blue (customized) |
+| mimetypes/djvu.png                  | <img src="images/mimetypes/djvu.png" width="96">                  | Updated         | Mark Ingrem            |
 | mimetypes/doc.png                   | <img src="images/mimetypes/doc.png" width="96">                   | Updated         | Yaru-Blue              |
 | mimetypes/docx.png                  | <img src="images/mimetypes/docx.png" width="96">                  | Updated         | Yaru-Blue              |
 | mimetypes/epub.png                  | <img src="images/mimetypes/epub.png" width="96">                  | Updated         | Yaru-Blue              |
-| mimetypes/fb2.png                   | <img src="images/mimetypes/fb2.png" width="96">                   | Updated         | Yaru-Blue (customized) |
-| mimetypes/gif.png                   | <img src="images/mimetypes/gif.png" width="96">                   | Updated         | Yaru-Blue (customized) |
+| mimetypes/fb2.png                   | <img src="images/mimetypes/fb2.png" width="96">                   | Updated         | Mark Ingrem            |
+| mimetypes/gif.png                   | <img src="images/mimetypes/gif.png" width="96">                   | Updated         | Mark Ingrem            |
 | mimetypes/html.png                  | <img src="images/mimetypes/html.png" width="96">                  | Updated         | Yaru-Blue              |
-| mimetypes/jpeg.png                  | <img src="images/mimetypes/jpeg.png" width="96">                  | Updated         | Yaru-Blue (customized) |
+| mimetypes/jpeg.png                  | <img src="images/mimetypes/jpeg.png" width="96">                  | Updated         | Mark Ingrem            |
 | mimetypes/kepub.png                 | <img src="images/mimetypes/kepub.png" width="96">                 | Updated         | Yaru-Blue (customized) |
-| mimetypes/kfx.png                   | <img src="images/mimetypes/kfx.png" width="96">                   | Updated         | Yaru-Blue (customized) |
-| mimetypes/lit.png                   | <img src="images/mimetypes/lit.png" width="96">                   | Updated         | Yaru-Blue (customized) |
-| mimetypes/lrf.png                   | <img src="images/mimetypes/lrf.png" width="96">                   | Needs an update | Calibre original icon  |
-| mimetypes/lrx.png                   | <img src="images/mimetypes/lrx.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/kfx.png                   | <img src="images/mimetypes/kfx.png" width="96">                   | Updated         | Mark Ingrem            |
+| mimetypes/lit.png                   | <img src="images/mimetypes/lit.png" width="96">                   | Updated         | Mark Ingrem            |
+| mimetypes/lrf.png                   | <img src="images/mimetypes/lrf.png" width="96">                   | Updated         | Mark Ingrem            |
+| mimetypes/lrx.png                   | <img src="images/mimetypes/lrx.png" width="96">                   | Updated         | Mark Ingrem            |
 | mimetypes/md.png                    | <img src="images/mimetypes/md.png" width="96">                    | Updated         | Yaru-Blue              |
-| mimetypes/mobi.png                  | <img src="images/mimetypes/mobi.png" width="96">                  | Updated         | Yaru-Blue (customized) |
+| mimetypes/mobi.png                  | <img src="images/mimetypes/mobi.png" width="96">                  | Updated         | Mark Ingrem            |
 | mimetypes/odt.png                   | <img src="images/mimetypes/odt.png" width="96">                   | Updated         | Yaru-Blue              |
-| mimetypes/opml.png                  | <img src="images/mimetypes/opml.png" width="96">                  | Needs an update | Calibre original icon  |
+| mimetypes/opml.png                  | <img src="images/mimetypes/opml.png" width="96">                  | Updated         | Mark Ingrem            |
 | mimetypes/pdf.png                   | <img src="images/mimetypes/pdf.png" width="96">                   | Updated         | Yaru-Blue              |
-| mimetypes/png.png                   | <img src="images/mimetypes/png.png" width="96">                   | Updated         | Yaru-Blue (customized) |
+| mimetypes/png.png                   | <img src="images/mimetypes/png.png" width="96">                   | Updated         | Mark Ingrem            |
 | mimetypes/ppt.png                   | <img src="images/mimetypes/ppt.png" width="96">                   | Updated         | Yaru-Blue              |
 | mimetypes/pptx.png                  | <img src="images/mimetypes/pptx.png" width="96">                  | Updated         | Yaru-Blue              |
 | mimetypes/rar.png                   | <img src="images/mimetypes/rar.png" width="96">                   | Updated         | Yaru-Blue              |
 | mimetypes/rtf.png                   | <img src="images/mimetypes/rtf.png" width="96">                   | Updated         | Yaru-Blue              |
-| mimetypes/snb.png                   | <img src="images/mimetypes/snb.png" width="96">                   | Needs an update | Calibre original icon  |
-| mimetypes/svg.png                   | <img src="images/mimetypes/svg.png" width="96">                   | Updated         | Yaru-Blue              |
-| mimetypes/tpz.png                   | <img src="images/mimetypes/tpz.png" width="96">                   | Updated         | Yaru-Blue (customized) |
+| mimetypes/snb.png                   | <img src="images/mimetypes/snb.png" width="96">                   | Updated         | Mark Ingrem            |
+| mimetypes/svg.png                   | <img src="images/mimetypes/svg.png" width="96">                   | Updated         | Yaru-Blue (customized) |
+| mimetypes/tpz.png                   | <img src="images/mimetypes/tpz.png" width="96">                   | Updated         | Mark Ingrem            |
 | mimetypes/txt.png                   | <img src="images/mimetypes/txt.png" width="96">                   | Updated         | Yaru-Blue              |
 | mimetypes/unknown.png               | <img src="images/mimetypes/unknown.png" width="96">               | Updated         | Yaru-Blue              |
-| mimetypes/xps.png                   | <img src="images/mimetypes/xps.png" width="96">                   | Needs an update | Calibre original icon  |
+| mimetypes/xps.png                   | <img src="images/mimetypes/xps.png" width="96">                   | Updated         | Mark Ingrem            |
 | mimetypes/zero.png                  | <img src="images/mimetypes/zero.png" width="96">                  | Updated         | Yaru-Blue              |
 | mimetypes/zip.png                   | <img src="images/mimetypes/zip.png" width="96">                   | Updated         | Yaru-Blue              |
 
