@@ -26,9 +26,10 @@ Use one of these values in the README "Source" column for replaced icons:
 
 ## Icon status tables in README.md
 
-The "Icons Update Status and Source" section of `README.md` has two tables, one per status: "Updated" and "Needs an update". `blank.png`, an empty transparent image, is the one exception: it stays in "Updated" with the source "Calibre original icon".
+The "Icons Update Status and Source" section of `README.md` has one section per status: "Updated" and "Needs an update". "Updated" has two tables: "Icons without dark mode versions" (with one "Icon" column), then "Glyph icons with dark mode versions" (with "Light theme" and "Dark theme" columns). `blank.png`, an empty transparent image, is the one exception: it stays in "Updated" with the source "Calibre original icon".
 
 - When an icon's status changes, move its row from its current table to the table of the new status. Never keep the same icon in two tables.
+- An updated icon goes into "Glyph icons with dark mode versions" if it has a `-for-dark-theme` version, and into "Icons without dark mode versions" if not. Move its row when it gets or loses one.
 - Update the row's "Source" column if the new icon comes from a different source.
 - An icon goes into "Updated" only if its source is one of the values listed above. Icons from any other source belong in "Needs an update".
 - Keep each table in alphabetical order by file name.

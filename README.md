@@ -52,85 +52,144 @@ The theme is licensed under the [Creative Commons Attribution-ShareAlike 4.0 Int
 
 ## Icons Update Status and Source
 
-The tables below represent the current update status of each icon in the collection and its source. There is one table per status, and the icons in each table are listed in alphabetical order. Status options:
+The tables below represent the current update status of each icon in the collection and its source. There is one section per status, and the icons in each table are listed in alphabetical order. Status options:
 
 1. "Updated": icon was replaced with a Yaru icon or an icon drawn in Yaru style;
 2. "Needs an update": icon should be replaced with a Yaru icon or an icon drawn in Yaru style.
 
-In the "Updated" table, the "Light theme" column shows the icon calibre uses in light mode, and the "Dark theme" column the version it uses in dark mode, for icons that have one.
+"Updated" has two tables: icons without a dark mode version, and glyph icons that have one. In the second one, the "Light theme" column shows the icon calibre uses in light mode, and the "Dark theme" column the version it uses in dark mode.
 
 ### Updated
 
+#### Icons without dark mode versions
+
+| File name                 | Icon                                                    | Source                 |
+|---------------------------|:-------------------------------------------------------:|------------------------|
+| add_book.png              | <img src="images/add_book.png" width="96">              | Yaru-Blue              |
+| ai.png                    | <img src="images/ai.png" width="96">                    | Mark Ingrem            |
+| apple-touch-icon.png      | <img src="images/apple-touch-icon.png" width="96">      | Mark Ingrem            |
+| blank.png                 | <img src="images/blank.png" width="96">                 | Calibre original icon  |
+| books_in_series.png       | <img src="images/books_in_series.png" width="96">       | Mark Ingrem            |
+| calibre.png               | <img src="images/calibre.png" width="96">               | Mark Ingrem            |
+| character-set.png         | <img src="images/character-set.png" width="96">         | Yaru-Blue              |
+| code.png                  | <img src="images/code.png" width="96">                  | Yaru-Blue              |
+| column.png                | <img src="images/column.png" width="96">                | Mark Ingrem            |
+| config.png                | <img src="images/config.png" width="96">                | Yaru-Blue              |
+| connect_share.png         | <img src="images/connect_share.png" width="96">         | Yaru-Blue (customized) |
+| connect_share_on.png      | <img src="images/connect_share_on.png" width="96">      | Yaru-Blue              |
+| context_menu.png          | <img src="images/context_menu.png" width="96">          | Yaru-Blue              |
+| convert.png               | <img src="images/convert.png" width="96">               | Yaru-Blue              |
+| dialog_error.png          | <img src="images/dialog_error.png" width="96">          | Yaru-Blue              |
+| dialog_information.png    | <img src="images/dialog_information.png" width="96">    | Yaru-Blue              |
+| dialog_question.png       | <img src="images/dialog_question.png" width="96">       | Yaru-Blue              |
+| dialog_warning.png        | <img src="images/dialog_warning.png" width="96">        | Yaru-Blue              |
+| dictionary.png            | <img src="images/dictionary.png" width="96">            | Yaru-Blue              |
+| document-encrypt.png      | <img src="images/document-encrypt.png" width="96">      | Yaru-Blue              |
+| document-import.png       | <img src="images/document-import.png" width="96">       | Yaru-Blue              |
+| document-new.png          | <img src="images/document-new.png" width="96">          | Yaru-Blue              |
+| document_open.png         | <img src="images/document_open.png" width="96">         | Yaru-Blue              |
+| donate.png                | <img src="images/donate.png" width="96">                | Mark Ingrem            |
+| dot_green.png             | <img src="images/dot_green.png" width="96">             | Yaru-Blue (customized) |
+| dot_red.png               | <img src="images/dot_red.png" width="96">               | Yaru-Blue (customized) |
+| download-metadata.png     | <img src="images/download-metadata.png" width="96">     | Yaru-Blue              |
+| drm-locked.png            | <img src="images/drm-locked.png" width="96">            | Yaru-Blue (customized) |
+| drm-unlocked.png          | <img src="images/drm-unlocked.png" width="96">          | Yaru-Blue (customized) |
+| edit-copy.png             | <img src="images/edit-copy.png" width="96">             | Yaru-Blue              |
+| edit-cut.png              | <img src="images/edit-cut.png" width="96">              | Yaru-Blue              |
+| edit-paste.png            | <img src="images/edit-paste.png" width="96">            | Yaru-Blue              |
+| edit-select-all.png       | <img src="images/edit-select-all.png" width="96">       | Yaru-Blue              |
+| edit_book.png             | <img src="images/edit_book.png" width="96">             | Yaru-Blue              |
+| edit_input.png            | <img src="images/edit_input.png" width="96">            | Yaru-Blue              |
+| eject.png                 | <img src="images/eject.png" width="96">                 | Yaru-Blue              |
+| embed-fonts.png           | <img src="images/embed-fonts.png" width="96">           | Yaru-Blue              |
+| exec.png                  | <img src="images/exec.png" width="96">                  | Yaru-Blue              |
+| external-link.png         | <img src="images/external-link.png" width="96">         | Yaru-Blue              |
+| favicon-192.png           | <img src="images/favicon-192.png" width="96">           | Mark Ingrem            |
+| favicon-512.png           | <img src="images/favicon-512.png" width="96">           | Mark Ingrem            |
+| folder_saved_search.png   | <img src="images/folder_saved_search.png" width="96">   | Yaru-Blue              |
+| font.png                  | <img src="images/font.png" width="96">                  | Yaru-Blue              |
+| format-indent-less.png    | <img src="images/format-indent-less.png" width="96">    | Yaru-Blue              |
+| format-indent-more.png    | <img src="images/format-indent-more.png" width="96">    | Yaru-Blue              |
+| format-justify-center.png | <img src="images/format-justify-center.png" width="96"> | Yaru-Blue              |
+| format-justify-fill.png   | <img src="images/format-justify-fill.png" width="96">   | Yaru-Blue              |
+| format-justify-left.png   | <img src="images/format-justify-left.png" width="96">   | Yaru-Blue              |
+| format-justify-right.png  | <img src="images/format-justify-right.png" width="96">  | Yaru-Blue              |
+| fts.png                   | <img src="images/fts.png" width="96">                   | Yaru-Blue (customized) |
+| gmail_logo.png            | <img src="images/gmail_logo.png" width="96">            | Mark Ingrem            |
+| grid.png                  | <img src="images/grid.png" width="96">                  | Yaru-Blue              |
+| h-ellipsis.png            | <img src="images/h-ellipsis.png" width="96">            | Yaru-Blue              |
+| help.png                  | <img src="images/help.png" width="96">                  | Yaru-Blue              |
+| heuristics.png            | <img src="images/heuristics.png" width="96">            | Yaru-Blue (customized) |
+| hotmail.png               | <img src="images/hotmail.png" width="96">               | Mark Ingrem            |
+| html-fix.png              | <img src="images/html-fix.png" width="96">              | Yaru-Blue (customized) |
+| icon_choose.png           | <img src="images/icon_choose.png" width="96">           | Yaru-Blue              |
+| identifiers.png           | <img src="images/identifiers.png" width="96">           | Mark Ingrem            |
+| keyboard-prefs.png        | <img src="images/keyboard-prefs.png" width="96">        | Yaru-Blue              |
+| languages.png             | <img src="images/languages.png" width="96">             | Yaru-Blue              |
+| layout.png                | <img src="images/layout.png" width="96">                | Yaru-Blue              |
+| library.png               | <img src="images/library.png" width="96">               | Mark Ingrem            |
+| lookfeel.png              | <img src="images/lookfeel.png" width="96">              | Yaru-Blue              |
+| lt.png                    | <img src="images/lt.png" width="96">                    | Mark Ingrem            |
+| mail.png                  | <img src="images/mail.png" width="96">                  | Yaru-Blue              |
+| network-server.png        | <img src="images/network-server.png" width="96">        | Yaru-Blue              |
+| news.png                  | <img src="images/news.png" width="96">                  | Yaru-Blue              |
+| plugboard.png             | <img src="images/plugboard.png" width="96">             | Yaru-Blue              |
+| plugins.png               | <img src="images/plugins.png" width="96">               | Yaru-Blue              |
+| print-preview.png         | <img src="images/print-preview.png" width="96">         | Yaru-Blue              |
+| print.png                 | <img src="images/print.png" width="96">                 | Yaru-Blue              |
+| publisher.png             | <img src="images/publisher.png" width="96">             | Mark Ingrem            |
+| reader.png                | <img src="images/reader.png" width="96">                | Yaru-Blue              |
+| remove_books.png          | <img src="images/remove_books.png" width="96">          | Yaru-Blue              |
+| reports.png               | <img src="images/reports.png" width="96">               | Yaru-Blue              |
+| restart.png               | <img src="images/restart.png" width="96">               | Yaru-Blue              |
+| save.png                  | <img src="images/save.png" width="96">                  | Yaru-Blue              |
+| scheduler.png             | <img src="images/scheduler.png" width="96">             | Yaru-Blue              |
+| sd.png                    | <img src="images/sd.png" width="96">                    | Yaru-Blue              |
+| search.png                | <img src="images/search.png" width="96">                | Yaru-Blue              |
+| search_add_saved.png      | <img src="images/search_add_saved.png" width="96">      | Yaru-Blue              |
+| search_delete_saved.png   | <img src="images/search_delete_saved.png" width="96">   | Yaru-Blue              |
+| series.png                | <img src="images/series.png" width="96">                | Mark Ingrem            |
+| store.png                 | <img src="images/store.png" width="96">                 | Yaru-Blue              |
+| sync.png                  | <img src="images/sync.png" width="96">                  | Yaru-Blue              |
+| tags.png                  | <img src="images/tags.png" width="96">                  | Mark Ingrem            |
+| tb_folder.png             | <img src="images/tb_folder.png" width="96">             | Yaru-Blue              |
+| template_funcs.png        | <img src="images/template_funcs.png" width="96">        | Yaru-Blue              |
+| trash.png                 | <img src="images/trash.png" width="96">                 | Yaru-Blue              |
+| trim.png                  | <img src="images/trim.png" width="96">                  | Yaru-Blue              |
+| tweak.png                 | <img src="images/tweak.png" width="96">                 | Yaru-Blue              |
+| tweaks.png                | <img src="images/tweaks.png" width="96">                | Yaru-Blue              |
+| user_profile.png          | <img src="images/user_profile.png" width="96">          | Yaru-Blue              |
+| v-ellipsis.png            | <img src="images/v-ellipsis.png" width="96">            | Yaru-Blue              |
+| view-image.png            | <img src="images/view-image.png" width="96">            | Yaru-Blue              |
+| view.png                  | <img src="images/view.png" width="96">                  | Yaru-Blue              |
+| viewer.png                | <img src="images/viewer.png" width="96">                | Yaru-Blue              |
+| vl.png                    | <img src="images/vl.png" width="96">                    | Mark Ingrem            |
+| window-close.png          | <img src="images/window-close.png" width="96">          | Yaru-Blue              |
+| wizard.png                | <img src="images/wizard.png" width="96">                | Yaru-Blue              |
+
+#### Glyph icons with dark mode versions
+
 | File name                      | Light theme                                                  | Dark theme                                                                 | Source                 |
 |--------------------------------|:------------------------------------------------------------:|:--------------------------------------------------------------------------:|------------------------|
-| add_book.png                   | <img src="images/add_book.png" width="96">                   |                                                                            | Yaru-Blue              |
-| ai.png                         | <img src="images/ai.png" width="96">                         |                                                                            | Mark Ingrem            |
-| apple-touch-icon.png           | <img src="images/apple-touch-icon.png" width="96">           |                                                                            | Mark Ingrem            |
 | arrow-down.png                 | <img src="images/arrow-down.png" width="96">                 | <img src="images/arrow-down-for-dark-theme.png" width="96">                | Mark Ingrem            |
 | arrow-up.png                   | <img src="images/arrow-up.png" width="96">                   | <img src="images/arrow-up-for-dark-theme.png" width="96">                  | Mark Ingrem            |
 | auto-reload.png                | <img src="images/auto-reload.png" width="96">                | <img src="images/auto-reload-for-dark-theme.png" width="96">               | Mark Ingrem            |
 | auto-scroll.png                | <img src="images/auto-scroll.png" width="96">                | <img src="images/auto-scroll-for-dark-theme.png" width="96">               | Mark Ingrem            |
 | auto_author_sort.png           | <img src="images/auto_author_sort.png" width="96">           | <img src="images/auto_author_sort-for-dark-theme.png" width="96">          | Mark Ingrem            |
 | back.png                       | <img src="images/back.png" width="96">                       | <img src="images/back-for-dark-theme.png" width="96">                      | Mark Ingrem            |
-| blank.png                      | <img src="images/blank.png" width="96">                      |                                                                            | Calibre original icon  |
-| books_in_series.png            | <img src="images/books_in_series.png" width="96">            |                                                                            | Mark Ingrem            |
 | bullhorn.png                   | <img src="images/bullhorn.png" width="96">                   | <img src="images/bullhorn-for-dark-theme.png" width="96">                  | Mark Ingrem            |
-| calibre.png                    | <img src="images/calibre.png" width="96">                    |                                                                            | Mark Ingrem            |
 | chapters.png                   | <img src="images/chapters.png" width="96">                   | <img src="images/chapters-for-dark-theme.png" width="96">                  | Mark Ingrem            |
-| character-set.png              | <img src="images/character-set.png" width="96">              |                                                                            | Yaru-Blue              |
 | clear_left-for-light-theme.png | <img src="images/clear_left-for-light-theme.png" width="96"> | <img src="images/clear_left-for-dark-theme.png" width="96">                | Mark Ingrem            |
 | close-for-light-theme.png      | <img src="images/close-for-light-theme.png" width="96">      | <img src="images/close-for-dark-theme.png" width="96">                     | Mark Ingrem            |
-| code.png                       | <img src="images/code.png" width="96">                       |                                                                            | Yaru-Blue              |
-| column.png                     | <img src="images/column.png" width="96">                     |                                                                            | Mark Ingrem            |
-| config.png                     | <img src="images/config.png" width="96">                     |                                                                            | Yaru-Blue              |
-| connect_share.png              | <img src="images/connect_share.png" width="96">              |                                                                            | Yaru-Blue (customized) |
-| connect_share_on.png           | <img src="images/connect_share_on.png" width="96">           |                                                                            | Yaru-Blue              |
-| context_menu.png               | <img src="images/context_menu.png" width="96">               |                                                                            | Yaru-Blue              |
-| convert.png                    | <img src="images/convert.png" width="96">                    |                                                                            | Yaru-Blue              |
-| dialog_error.png               | <img src="images/dialog_error.png" width="96">               |                                                                            | Yaru-Blue              |
-| dialog_information.png         | <img src="images/dialog_information.png" width="96">         |                                                                            | Yaru-Blue              |
-| dialog_question.png            | <img src="images/dialog_question.png" width="96">            |                                                                            | Yaru-Blue              |
-| dialog_warning.png             | <img src="images/dialog_warning.png" width="96">             |                                                                            | Yaru-Blue              |
-| dictionary.png                 | <img src="images/dictionary.png" width="96">                 |                                                                            | Yaru-Blue              |
 | diff.png                       | <img src="images/diff.png" width="96">                       | <img src="images/diff-for-dark-theme.png" width="96">                      | Mark Ingrem            |
-| document-encrypt.png           | <img src="images/document-encrypt.png" width="96">           |                                                                            | Yaru-Blue              |
-| document-import.png            | <img src="images/document-import.png" width="96">            |                                                                            | Yaru-Blue              |
-| document-new.png               | <img src="images/document-new.png" width="96">               |                                                                            | Yaru-Blue              |
 | document-split.png             | <img src="images/document-split.png" width="96">             | <img src="images/document-split-for-dark-theme.png" width="96">            | Mark Ingrem            |
-| document_open.png              | <img src="images/document_open.png" width="96">              |                                                                            | Yaru-Blue              |
-| donate.png                     | <img src="images/donate.png" width="96">                     |                                                                            | Mark Ingrem            |
-| dot_green.png                  | <img src="images/dot_green.png" width="96">                  |                                                                            | Yaru-Blue (customized) |
-| dot_red.png                    | <img src="images/dot_red.png" width="96">                    |                                                                            | Yaru-Blue (customized) |
-| download-metadata.png          | <img src="images/download-metadata.png" width="96">          |                                                                            | Yaru-Blue              |
-| drm-locked.png                 | <img src="images/drm-locked.png" width="96">                 |                                                                            | Yaru-Blue (customized) |
-| drm-unlocked.png               | <img src="images/drm-unlocked.png" width="96">               |                                                                            | Yaru-Blue (customized) |
 | edit-clear.png                 | <img src="images/edit-clear.png" width="96">                 | <img src="images/edit-clear-for-dark-theme.png" width="96">                | Mark Ingrem            |
-| edit-copy.png                  | <img src="images/edit-copy.png" width="96">                  |                                                                            | Yaru-Blue              |
-| edit-cut.png                   | <img src="images/edit-cut.png" width="96">                   |                                                                            | Yaru-Blue              |
-| edit-paste.png                 | <img src="images/edit-paste.png" width="96">                 |                                                                            | Yaru-Blue              |
 | edit-redo.png                  | <img src="images/edit-redo.png" width="96">                  | <img src="images/edit-redo-for-dark-theme.png" width="96">                 | Mark Ingrem            |
-| edit-select-all.png            | <img src="images/edit-select-all.png" width="96">            |                                                                            | Yaru-Blue              |
 | edit-undo.png                  | <img src="images/edit-undo.png" width="96">                  | <img src="images/edit-undo-for-dark-theme.png" width="96">                 | Mark Ingrem            |
-| edit_book.png                  | <img src="images/edit_book.png" width="96">                  |                                                                            | Yaru-Blue              |
-| edit_input.png                 | <img src="images/edit_input.png" width="96">                 |                                                                            | Yaru-Blue              |
-| eject.png                      | <img src="images/eject.png" width="96">                      |                                                                            | Yaru-Blue              |
-| embed-fonts.png                | <img src="images/embed-fonts.png" width="96">                |                                                                            | Yaru-Blue              |
-| exec.png                       | <img src="images/exec.png" width="96">                       |                                                                            | Yaru-Blue              |
-| external-link.png              | <img src="images/external-link.png" width="96">              |                                                                            | Yaru-Blue              |
-| favicon-192.png                | <img src="images/favicon-192.png" width="96">                |                                                                            | Mark Ingrem            |
-| favicon-512.png                | <img src="images/favicon-512.png" width="96">                |                                                                            | Mark Ingrem            |
 | filter.png                     | <img src="images/filter.png" width="96">                     | <img src="images/filter-for-dark-theme.png" width="96">                    | Mark Ingrem            |
-| folder_saved_search.png        | <img src="images/folder_saved_search.png" width="96">        |                                                                            | Yaru-Blue              |
-| font.png                       | <img src="images/font.png" width="96">                       |                                                                            | Yaru-Blue              |
 | font_size_larger.png           | <img src="images/font_size_larger.png" width="96">           | <img src="images/font_size_larger-for-dark-theme.png" width="96">          | Mark Ingrem            |
 | font_size_smaller.png          | <img src="images/font_size_smaller.png" width="96">          | <img src="images/font_size_smaller-for-dark-theme.png" width="96">         | Mark Ingrem            |
 | format-fill-color.png          | <img src="images/format-fill-color.png" width="96">          | <img src="images/format-fill-color-for-dark-theme.png" width="96">         | Mark Ingrem            |
-| format-indent-less.png         | <img src="images/format-indent-less.png" width="96">         |                                                                            | Yaru-Blue              |
-| format-indent-more.png         | <img src="images/format-indent-more.png" width="96">         |                                                                            | Yaru-Blue              |
-| format-justify-center.png      | <img src="images/format-justify-center.png" width="96">      |                                                                            | Yaru-Blue              |
-| format-justify-fill.png        | <img src="images/format-justify-fill.png" width="96">        |                                                                            | Yaru-Blue              |
-| format-justify-left.png        | <img src="images/format-justify-left.png" width="96">        |                                                                            | Yaru-Blue              |
-| format-justify-right.png       | <img src="images/format-justify-right.png" width="96">       |                                                                            | Yaru-Blue              |
 | format-list-ordered.png        | <img src="images/format-list-ordered.png" width="96">        | <img src="images/format-list-ordered-for-dark-theme.png" width="96">       | Mark Ingrem            |
 | format-list-unordered.png      | <img src="images/format-list-unordered.png" width="96">      | <img src="images/format-list-unordered-for-dark-theme.png" width="96">     | Mark Ingrem            |
 | format-text-bold.png           | <img src="images/format-text-bold.png" width="96">           | <img src="images/format-text-bold-for-dark-theme.png" width="96">          | Yaru-Blue (customized) |
@@ -143,79 +202,27 @@ In the "Updated" table, the "Light theme" column shows the icon calibre uses in 
 | format-text-superscript.png    | <img src="images/format-text-superscript.png" width="96">    | <img src="images/format-text-superscript-for-dark-theme.png" width="96">   | Mark Ingrem            |
 | format-text-underline.png      | <img src="images/format-text-underline.png" width="96">      | <img src="images/format-text-underline-for-dark-theme.png" width="96">     | Yaru-Blue (customized) |
 | forward.png                    | <img src="images/forward.png" width="96">                    | <img src="images/forward-for-dark-theme.png" width="96">                   | Mark Ingrem            |
-| fts.png                        | <img src="images/fts.png" width="96">                        |                                                                            | Yaru-Blue (customized) |
 | gear.png                       | <img src="images/gear.png" width="96">                       | <img src="images/gear-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | generic-library.png            | <img src="images/generic-library.png" width="96">            | <img src="images/generic-library-for-dark-theme.png" width="96">           | Mark Ingrem            |
-| gmail_logo.png                 | <img src="images/gmail_logo.png" width="96">                 |                                                                            | Mark Ingrem            |
-| grid.png                       | <img src="images/grid.png" width="96">                       |                                                                            | Yaru-Blue              |
-| h-ellipsis.png                 | <img src="images/h-ellipsis.png" width="96">                 |                                                                            | Yaru-Blue              |
-| help.png                       | <img src="images/help.png" width="96">                       |                                                                            | Yaru-Blue              |
-| heuristics.png                 | <img src="images/heuristics.png" width="96">                 |                                                                            | Yaru-Blue (customized) |
 | highlight.png                  | <img src="images/highlight.png" width="96">                  | <img src="images/highlight-for-dark-theme.png" width="96">                 | Mark Ingrem            |
 | highlight_only_off.png         | <img src="images/highlight_only_off.png" width="96">         | <img src="images/highlight_only_off-for-dark-theme.png" width="96">        | Mark Ingrem            |
 | highlight_only_on.png          | <img src="images/highlight_only_on.png" width="96">          | <img src="images/highlight_only_on-for-dark-theme.png" width="96">         | Mark Ingrem            |
-| hotmail.png                    | <img src="images/hotmail.png" width="96">                    |                                                                            | Mark Ingrem            |
-| html-fix.png                   | <img src="images/html-fix.png" width="96">                   |                                                                            | Yaru-Blue (customized) |
-| icon_choose.png                | <img src="images/icon_choose.png" width="96">                |                                                                            | Yaru-Blue              |
-| identifiers.png                | <img src="images/identifiers.png" width="96">                |                                                                            | Mark Ingrem            |
 | insert-link.png                | <img src="images/insert-link.png" width="96">                | <img src="images/insert-link-for-dark-theme.png" width="96">               | Mark Ingrem            |
 | jobs.png                       | <img src="images/jobs.png" width="96">                       | <img src="images/jobs-for-dark-theme.png" width="96">                      | Mark Ingrem            |
-| keyboard-prefs.png             | <img src="images/keyboard-prefs.png" width="96">             |                                                                            | Yaru-Blue              |
-| languages.png                  | <img src="images/languages.png" width="96">                  |                                                                            | Yaru-Blue              |
-| layout.png                     | <img src="images/layout.png" width="96">                     |                                                                            | Yaru-Blue              |
-| library.png                    | <img src="images/library.png" width="96">                    |                                                                            | Mark Ingrem            |
 | list_remove.png                | <img src="images/list_remove.png" width="96">                | <img src="images/list_remove-for-dark-theme.png" width="96">               | Mark Ingrem            |
-| lookfeel.png                   | <img src="images/lookfeel.png" width="96">                   |                                                                            | Yaru-Blue              |
-| lt.png                         | <img src="images/lt.png" width="96">                         |                                                                            | Mark Ingrem            |
-| mail.png                       | <img src="images/mail.png" width="96">                       |                                                                            | Yaru-Blue              |
 | marked.png                     | <img src="images/marked.png" width="96">                     | <img src="images/marked-for-dark-theme.png" width="96">                    | Mark Ingrem            |
 | minus.png                      | <img src="images/minus.png" width="96">                      | <img src="images/minus-for-dark-theme.png" width="96">                     | Mark Ingrem            |
 | minusminus.png                 | <img src="images/minusminus.png" width="96">                 | <img src="images/minusminus-for-dark-theme.png" width="96">                | Mark Ingrem            |
-| network-server.png             | <img src="images/network-server.png" width="96">             |                                                                            | Yaru-Blue              |
-| news.png                       | <img src="images/news.png" width="96">                       |                                                                            | Yaru-Blue              |
 | next.png                       | <img src="images/next.png" width="96">                       | <img src="images/next-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | notes.png                      | <img src="images/notes.png" width="96">                      | <img src="images/notes-for-dark-theme.png" width="96">                     | Mark Ingrem            |
 | ok.png                         | <img src="images/ok.png" width="96">                         | <img src="images/ok-for-dark-theme.png" width="96">                        | Mark Ingrem            |
-| plugboard.png                  | <img src="images/plugboard.png" width="96">                  |                                                                            | Yaru-Blue              |
-| plugins.png                    | <img src="images/plugins.png" width="96">                    |                                                                            | Yaru-Blue              |
 | plus.png                       | <img src="images/plus.png" width="96">                       | <img src="images/plus-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | plusplus.png                   | <img src="images/plusplus.png" width="96">                   | <img src="images/plusplus-for-dark-theme.png" width="96">                  | Mark Ingrem            |
 | previous.png                   | <img src="images/previous.png" width="96">                   | <img src="images/previous-for-dark-theme.png" width="96">                  | Mark Ingrem            |
-| print-preview.png              | <img src="images/print-preview.png" width="96">              |                                                                            | Yaru-Blue              |
-| print.png                      | <img src="images/print.png" width="96">                      |                                                                            | Yaru-Blue              |
-| publisher.png                  | <img src="images/publisher.png" width="96">                  |                                                                            | Mark Ingrem            |
 | quickview.png                  | <img src="images/quickview.png" width="96">                  | <img src="images/quickview-for-dark-theme.png" width="96">                 | Mark Ingrem            |
-| reader.png                     | <img src="images/reader.png" width="96">                     |                                                                            | Yaru-Blue              |
-| remove_books.png               | <img src="images/remove_books.png" width="96">               |                                                                            | Yaru-Blue              |
-| reports.png                    | <img src="images/reports.png" width="96">                    |                                                                            | Yaru-Blue              |
-| restart.png                    | <img src="images/restart.png" width="96">                    |                                                                            | Yaru-Blue              |
 | rotate-right.png               | <img src="images/rotate-right.png" width="96">               | <img src="images/rotate-right-for-dark-theme.png" width="96">              | Mark Ingrem            |
-| save.png                       | <img src="images/save.png" width="96">                       |                                                                            | Yaru-Blue              |
-| scheduler.png                  | <img src="images/scheduler.png" width="96">                  |                                                                            | Yaru-Blue              |
-| sd.png                         | <img src="images/sd.png" width="96">                         |                                                                            | Yaru-Blue              |
-| search.png                     | <img src="images/search.png" width="96">                     |                                                                            | Yaru-Blue              |
-| search_add_saved.png           | <img src="images/search_add_saved.png" width="96">           |                                                                            | Yaru-Blue              |
-| search_delete_saved.png        | <img src="images/search_delete_saved.png" width="96">        |                                                                            | Yaru-Blue              |
-| series.png                     | <img src="images/series.png" width="96">                     |                                                                            | Mark Ingrem            |
-| store.png                      | <img src="images/store.png" width="96">                      |                                                                            | Yaru-Blue              |
 | sync-right.png                 | <img src="images/sync-right.png" width="96">                 | <img src="images/sync-right-for-dark-theme.png" width="96">                | Mark Ingrem            |
-| sync.png                       | <img src="images/sync.png" width="96">                       |                                                                            | Yaru-Blue              |
-| tags.png                       | <img src="images/tags.png" width="96">                       |                                                                            | Mark Ingrem            |
-| tb_folder.png                  | <img src="images/tb_folder.png" width="96">                  |                                                                            | Yaru-Blue              |
-| template_funcs.png             | <img src="images/template_funcs.png" width="96">             |                                                                            | Yaru-Blue              |
-| trash.png                      | <img src="images/trash.png" width="96">                      |                                                                            | Yaru-Blue              |
-| trim.png                       | <img src="images/trim.png" width="96">                       |                                                                            | Yaru-Blue              |
-| tweak.png                      | <img src="images/tweak.png" width="96">                      |                                                                            | Yaru-Blue              |
-| tweaks.png                     | <img src="images/tweaks.png" width="96">                     |                                                                            | Yaru-Blue              |
-| user_profile.png               | <img src="images/user_profile.png" width="96">               |                                                                            | Yaru-Blue              |
-| v-ellipsis.png                 | <img src="images/v-ellipsis.png" width="96">                 |                                                                            | Yaru-Blue              |
-| view-image.png                 | <img src="images/view-image.png" width="96">                 |                                                                            | Yaru-Blue              |
 | view-refresh.png               | <img src="images/view-refresh.png" width="96">               | <img src="images/view-refresh-for-dark-theme.png" width="96">              | Mark Ingrem            |
-| view.png                       | <img src="images/view.png" width="96">                       |                                                                            | Yaru-Blue              |
-| viewer.png                     | <img src="images/viewer.png" width="96">                     |                                                                            | Yaru-Blue              |
-| vl.png                         | <img src="images/vl.png" width="96">                         |                                                                            | Mark Ingrem            |
-| window-close.png               | <img src="images/window-close.png" width="96">               |                                                                            | Yaru-Blue              |
-| wizard.png                     | <img src="images/wizard.png" width="96">                     |                                                                            | Yaru-Blue              |
 
 ### Needs an update
 
