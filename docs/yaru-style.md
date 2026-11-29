@@ -117,9 +117,19 @@ The single book (`book`) and icons built on it (`similar`, `add_book`). Working 
 Mimetype icons for e-book formats, in `images/mimetypes/`. Working examples: `src/mimetypes/`.
 
 - **Yaru's own icon first.** MOBI is Yaru's `application-x-mobipocket-ebook` PNG as it is; EPUB is Yaru's `application-epub+zip`.
+- **Variants of a Yaru format** keep its icon and change its color: KEPUB (Kobo's EPUB) is Yaru's EPUB recolored from Green 03 → 04 to Deep Blue 03 → 04 (#5884f4 → #80a3fa), with the same white e.
+- **Comic book archives** are Yaru's archive icons with a comic speech bubble (an ellipse with a tail to the lower left, one shape) in place of the lettering, in the lettering's 50% white: CBR is `application-x-rar`, CBZ is `application-x-zip`.
 - **Formats Yaru doesn't have** are built like Yaru's colored document icons (`application-pdf`, `application-vnd.ms-word`, `application-epub+zip`): Yaru's PDF page with its folds and folded corner, in a palette family of its own, with one large white pictogram that shows what the format is, not a copy of another icon. Cut-outs in the pictogram are filled with the page's own gradient, so the page shows through.
 - **Page colors**: shade 02 → 03 of one family, as PDF is Red 02 → 03; the folded corner is the same two shades 35% toward white, as PDF's is. Each format has its own family: AZW2 Aubergine, AZW3 Orange, DjVu Purple, FB2 Blue. Red is PDF's, green EPUB's, turquoise ZIP's.
 - **Pictograms**, about 84..136 px, centered on x 152 below the folded corner (y 108..240 in Yaru's coordinates): AZW2, AZW3 and FB2 their names in white Ubuntu Bold capitals 34 px tall, centered at 152, 176, as Yaru writes RAR and ZIP on their pages; DjVu a page being scanned (viewfinder corners, a scan beam, the lines above it already white). Lines are 6 px high, white at 70% or less where they sit behind the main shape.
+
+### Image file types
+
+BMP, GIF, JPEG and PNG, in `images/mimetypes/`, share one icon (a source for each in `src/mimetypes/`, all the same).
+
+- **Yaru's white document page** (`x-office-document`: Yaru's outline for white icons, the fold at the top right, the half-tone bands over everything) holding a photo, calibre's idea: a hot air balloon in the sky.
+- **The photo** fills the page inside a 14 px white margin with 14 px corners, and is cut by the fold's edge, since the fold turns the photo's corner over. The sky is Blue 02 → 04 from top to bottom; a 2 px black edge at 15% runs round it.
+- **The balloon**: an envelope round at the top that tapers convexly to the throat, its gores in the 02 shades of Aubergine, Red, Orange, Yellow, Green, Turquoise and Purple (no Blue, against the sky), narrowing toward its sides; light from the upper left, shade at the lower right. Slate ropes and rim, a Beige 01 basket. A small second balloon far away.
 
 ### E-reader devices
 

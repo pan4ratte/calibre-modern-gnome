@@ -8,6 +8,9 @@
 - Similar books: the same book in Yaru's white, replacing calibre's original orange book.
 - Add books: the blue book, instead of Yaru's page with a plus.
 - AZW2, AZW3, DjVu and FB2 files: colored pages built like Yaru's PDF and Word icons, in a color of their own: "AZW2" (aubergine), "AZW3" (orange) and "FB2" (blue) in white letters, and a page being scanned for DjVu (purple). They replace the Amazon, DjVu and FictionBook logos.
+- KEPUB files: Yaru's EPUB icon in deep blue.
+- CBR and CBZ comic books: Yaru's RAR and ZIP icons with a comic speech bubble in place of their lettering.
+- BMP, GIF, JPEG and PNG images: a photo of a hot air balloon, calibre's idea, on Yaru's white document page with its folded corner.
 
 ### Yaru icons
 
