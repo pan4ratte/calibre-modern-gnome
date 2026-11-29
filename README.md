@@ -22,7 +22,7 @@ Icons in that folder are used instead of any icon theme chosen in calibre. To go
 This repository is meant to be cloned as calibre's `resources` folder, so calibre uses the icons in `images/` directly. Icons drawn for this project follow the [Yaru style guide](docs/yaru-style.md). `tools\theme.cmd` runs calibre's own icon theme tools on them (it needs calibre installed):
 
 - `tools\theme.cmd check` lists calibre icons the theme does not have, icons calibre no longer uses, broken images and README tables that do not match the `images` folder.
-- `tools\theme.cmd render` turns the icons drawn for this project, kept as SVG files in `src/`, into the 256×256 PNG files in `images/` that calibre uses. Edit the SVG, never the PNG.
+- `tools\theme.cmd render` turns the icons drawn for this project, kept as SVG files in `src/`, into the 256×256 PNG files in `images/` that calibre uses. Edit the SVG, never the PNG. `src/archive/` keeps drafts that the theme doesn't use but might later; `render` skips them.
 - `tools\theme.cmd preview` closes calibre, builds the theme, installs it in calibre and starts calibre again, so you see exactly what a release would look like. Close calibre jobs first, the restart stops them.
 - `tools\theme.cmd build` saves the theme as a calibre icon theme `.zip` in `dist/`, named after the newest version in [CHANGELOG.md](CHANGELOG.md). This is the file to send for inclusion in calibre's icon theme list.
 
@@ -65,10 +65,11 @@ The tables below represent the current update status of each icon in the collect
 
 | File name                 | Icon                                                    | Source                 |
 |---------------------------|:-------------------------------------------------------:|------------------------|
-| add_book.png              | <img src="images/add_book.png" width="96">              | Yaru-Blue              |
+| add_book.png              | <img src="images/add_book.png" width="96">              | Yaru-Blue (customized) |
 | ai.png                    | <img src="images/ai.png" width="96">                    | Mark Ingrem            |
 | apple-touch-icon.png      | <img src="images/apple-touch-icon.png" width="96">      | Mark Ingrem            |
 | blank.png                 | <img src="images/blank.png" width="96">                 | Calibre original icon  |
+| book.png                  | <img src="images/book.png" width="96">                  | Yaru-Blue (customized) |
 | books_in_series.png       | <img src="images/books_in_series.png" width="96">       | Mark Ingrem            |
 | calibre.png               | <img src="images/calibre.png" width="96">               | Mark Ingrem            |
 | character-set.png         | <img src="images/character-set.png" width="96">         | Yaru-Blue              |
@@ -149,6 +150,7 @@ The tables below represent the current update status of each icon in the collect
 | search_add_saved.png      | <img src="images/search_add_saved.png" width="96">      | Yaru-Blue              |
 | search_delete_saved.png   | <img src="images/search_delete_saved.png" width="96">   | Yaru-Blue              |
 | series.png                | <img src="images/series.png" width="96">                | Mark Ingrem            |
+| similar.png               | <img src="images/similar.png" width="96">               | Yaru-Blue (customized) |
 | store.png                 | <img src="images/store.png" width="96">                 | Yaru-Blue              |
 | sync.png                  | <img src="images/sync.png" width="96">                  | Yaru-Blue              |
 | tags.png                  | <img src="images/tags.png" width="96">                  | Mark Ingrem            |
@@ -239,7 +241,6 @@ The tables below represent the current update status of each icon in the collect
 | File name                    | Icon                                                       | Source                |
 |------------------------------|:----------------------------------------------------------:|-----------------------|
 | beautify.png                 | <img src="images/beautify.png" width="96">                 | Calibre original icon |
-| book.png                     | <img src="images/book.png" width="96">                     | Calibre original icon |
 | bookmarks.svg                | <img src="images/bookmarks.svg" width="96">                | Yaru-Blue             |
 | bookshelf.png                | <img src="images/bookshelf.png" width="96">                | Calibre original icon |
 | catalog.png                  | <img src="images/catalog.png" width="96">                  | Calibre original icon |
@@ -260,7 +261,6 @@ The tables below represent the current update status of each icon in the collect
 | scroll.png                   | <img src="images/scroll.png" width="96">                   | Calibre original icon |
 | search_copy_saved.png        | <img src="images/search_copy_saved.png" width="96">        | Calibre original icon |
 | send.png                     | <img src="images/send.png" width="96">                     | Calibre original icon |
-| similar.png                  | <img src="images/similar.png" width="96">                  | Calibre original icon |
 | subset-fonts.png             | <img src="images/subset-fonts.png" width="96">             | Calibre original icon |
 | swap.png                     | <img src="images/swap.png" width="96">                     | Calibre original icon |
 | toc.png                      | <img src="images/toc.png" width="96">                      | Calibre original icon |

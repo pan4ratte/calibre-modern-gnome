@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Customized Yaru icons
+
+- Book: Yaru's dictionary icon in Yaru blue, with the serif "A" of Yaru's e-book reader icon. It replaces calibre's original book icon.
+- Similar books: the same book in Yaru's white, replacing calibre's original orange book.
+- Add books: the blue book, instead of Yaru's page with a plus.
+
 ### New icons drawn in Yaru style
 
 - Debug (a bug), merge (also used for merging books), resize, smarten punctuation (block quotes), snippets, sort (A to Z), spell check, split and width, as neutral glyphs with light versions for dark mode. They replace eight of calibre's original icons, Yaru's colored spell check icon and the debug icon of unknown origin.

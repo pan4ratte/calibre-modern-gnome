@@ -103,6 +103,15 @@ Icons that keep their colors (service logos, status dots, padlocks, a heart, obj
 - **Pictograms on emblems** stay flat, as on Yaru's emblems: the dots are the emblem circle (two soft shadows, flat fill) without the symbol.
 - calibre's SVG renderer draws masks but not clip paths, so rims and cut-outs are made with `<mask>`.
 
+### Book
+
+The single book (`book`) and icons built on it (`similar`, `add_book`). Working examples: the matching files in `src/`.
+
+- **The book is Yaru's `accessories-dictionary`**: its 256 px drawing with the shadows, panels and spine as they are, only recolored.
+- **Two covers.** Blue: Yaru's red gradient (Red 01 → 02) becomes Blue 01 → 02 (#1463a5 → #1a7fd4), the family nearest to Yaru-Blue's accent and folders; Deep Blue leans to indigo. White: Yaru's white page (#f2f2f2 → #f9f9f9, as in `text-x-generic` and `document-new`) with Yaru's outline for white icons (`document-new`'s 4 px black stroke at 20%), which keeps it apart from white backgrounds.
+- **The letter is Yaru's serif A** from `ebook-reader-app` (DejaVu Serif), Yaru's sign for text to read, in place of the dictionary's "a": scaled to the "a"'s height (67 px), right edge at x 217 and baseline at y 245 in Yaru's coordinates. Shade 05 of the cover's family on blue, Slate on white. Not a B: it reads as bold and stands for "book" only in English. B versions are kept in `src/archive/` (`book-b.svg`, `book-b-white.svg`).
+- **Badges** (such as `document-new`'s green plus) go at the bottom right as in Yaru, over the A. The A stays in its place. Add books is the plain blue book, without a badge.
+
 ## Working in Illustrator
 
 Simple icons (letters, lines, badges, basic shapes) are written as SVG code directly. Icons with detailed artwork are made together with the user in Adobe Illustrator 2025, which is installed and can be driven by scripts through its COM interface (`Illustrator.Application`):
