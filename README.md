@@ -181,6 +181,7 @@ The tables below represent the current update status of each icon in the collect
 | chapters.png                   | <img src="images/chapters.png" width="96">                   | <img src="images/chapters-for-dark-theme.png" width="96">                  | Mark Ingrem            |
 | clear_left-for-light-theme.png | <img src="images/clear_left-for-light-theme.png" width="96"> | <img src="images/clear_left-for-dark-theme.png" width="96">                | Mark Ingrem            |
 | close-for-light-theme.png      | <img src="images/close-for-light-theme.png" width="96">      | <img src="images/close-for-dark-theme.png" width="96">                     | Mark Ingrem            |
+| debug.png                      | <img src="images/debug.png" width="96">                      | <img src="images/debug-for-dark-theme.png" width="96">                     | Mark Ingrem            |
 | diff.png                       | <img src="images/diff.png" width="96">                       | <img src="images/diff-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | document-split.png             | <img src="images/document-split.png" width="96">             | <img src="images/document-split-for-dark-theme.png" width="96">            | Mark Ingrem            |
 | edit-clear.png                 | <img src="images/edit-clear.png" width="96">                 | <img src="images/edit-clear-for-dark-theme.png" width="96">                | Mark Ingrem            |
@@ -211,6 +212,8 @@ The tables below represent the current update status of each icon in the collect
 | jobs.png                       | <img src="images/jobs.png" width="96">                       | <img src="images/jobs-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | list_remove.png                | <img src="images/list_remove.png" width="96">                | <img src="images/list_remove-for-dark-theme.png" width="96">               | Mark Ingrem            |
 | marked.png                     | <img src="images/marked.png" width="96">                     | <img src="images/marked-for-dark-theme.png" width="96">                    | Mark Ingrem            |
+| merge.png                      | <img src="images/merge.png" width="96">                      | <img src="images/merge-for-dark-theme.png" width="96">                     | Mark Ingrem            |
+| merge_books.png                | <img src="images/merge_books.png" width="96">                | <img src="images/merge_books-for-dark-theme.png" width="96">               | Mark Ingrem            |
 | minus.png                      | <img src="images/minus.png" width="96">                      | <img src="images/minus-for-dark-theme.png" width="96">                     | Mark Ingrem            |
 | minusminus.png                 | <img src="images/minusminus.png" width="96">                 | <img src="images/minusminus-for-dark-theme.png" width="96">                | Mark Ingrem            |
 | next.png                       | <img src="images/next.png" width="96">                       | <img src="images/next-for-dark-theme.png" width="96">                      | Mark Ingrem            |
@@ -220,9 +223,16 @@ The tables below represent the current update status of each icon in the collect
 | plusplus.png                   | <img src="images/plusplus.png" width="96">                   | <img src="images/plusplus-for-dark-theme.png" width="96">                  | Mark Ingrem            |
 | previous.png                   | <img src="images/previous.png" width="96">                   | <img src="images/previous-for-dark-theme.png" width="96">                  | Mark Ingrem            |
 | quickview.png                  | <img src="images/quickview.png" width="96">                  | <img src="images/quickview-for-dark-theme.png" width="96">                 | Mark Ingrem            |
+| resize.png                     | <img src="images/resize.png" width="96">                     | <img src="images/resize-for-dark-theme.png" width="96">                    | Mark Ingrem            |
 | rotate-right.png               | <img src="images/rotate-right.png" width="96">               | <img src="images/rotate-right-for-dark-theme.png" width="96">              | Mark Ingrem            |
+| smarten-punctuation.png        | <img src="images/smarten-punctuation.png" width="96">        | <img src="images/smarten-punctuation-for-dark-theme.png" width="96">       | Mark Ingrem            |
+| snippets.png                   | <img src="images/snippets.png" width="96">                   | <img src="images/snippets-for-dark-theme.png" width="96">                  | Mark Ingrem            |
+| sort.png                       | <img src="images/sort.png" width="96">                       | <img src="images/sort-for-dark-theme.png" width="96">                      | Mark Ingrem            |
+| spell-check.png                | <img src="images/spell-check.png" width="96">                | <img src="images/spell-check-for-dark-theme.png" width="96">               | Mark Ingrem            |
+| split.png                      | <img src="images/split.png" width="96">                      | <img src="images/split-for-dark-theme.png" width="96">                     | Mark Ingrem            |
 | sync-right.png                 | <img src="images/sync-right.png" width="96">                 | <img src="images/sync-right-for-dark-theme.png" width="96">                | Mark Ingrem            |
 | view-refresh.png               | <img src="images/view-refresh.png" width="96">               | <img src="images/view-refresh-for-dark-theme.png" width="96">              | Mark Ingrem            |
+| width.png                      | <img src="images/width.png" width="96">                      | <img src="images/width-for-dark-theme.png" width="96">                     | Mark Ingrem            |
 
 ### Needs an update
 
@@ -237,10 +247,7 @@ The tables below represent the current update status of each icon in the collect
 | copy-to-library.png          | <img src="images/copy-to-library.png" width="96">          | Calibre original icon |
 | cover_flow.png               | <img src="images/cover_flow.png" width="96">               | Calibre original icon |
 | cyoa.png                     | <img src="images/cyoa.png" width="96">                     | Calibre original icon |
-| debug.svg                    | <img src="images/debug.svg" width="96">                    | ???                   |
 | default_cover.png            | <img src="images/default_cover.png" width="96">            | Calibre original icon |
-| merge.png                    | <img src="images/merge.png" width="96">                    | Calibre original icon |
-| merge_books.png              | <img src="images/merge_books.png" width="96">              | Calibre original icon |
 | metadata.png                 | <img src="images/metadata.png" width="96">                 | Calibre original icon |
 | modified-for-dark-theme.png  | <img src="images/modified-for-dark-theme.png" width="96">  | Calibre original icon |
 | modified-for-light-theme.png | <img src="images/modified-for-light-theme.png" width="96"> | Calibre original icon |
@@ -249,19 +256,12 @@ The tables below represent the current update status of each icon in the collect
 | random.png                   | <img src="images/random.png" width="96">                   | Calibre original icon |
 | rating.png                   | <img src="images/rating.png" width="96">                   | Yaru-Blue             |
 | reference.png                | <img src="images/reference.png" width="96">                | Calibre original icon |
-| resize.png                   | <img src="images/resize.png" width="96">                   | Calibre original icon |
 | scene-divider.png            | <img src="images/scene-divider.png" width="96">            | Calibre original icon |
 | scroll.png                   | <img src="images/scroll.png" width="96">                   | Calibre original icon |
 | search_copy_saved.png        | <img src="images/search_copy_saved.png" width="96">        | Calibre original icon |
 | send.png                     | <img src="images/send.png" width="96">                     | Calibre original icon |
 | similar.png                  | <img src="images/similar.png" width="96">                  | Calibre original icon |
-| smarten-punctuation.png      | <img src="images/smarten-punctuation.png" width="96">      | Calibre original icon |
-| snippets.png                 | <img src="images/snippets.png" width="96">                 | Calibre original icon |
-| sort.png                     | <img src="images/sort.png" width="96">                     | Calibre original icon |
-| spell-check.png              | <img src="images/spell-check.png" width="96">              | Yaru-Blue             |
-| split.png                    | <img src="images/split.png" width="96">                    | Calibre original icon |
 | subset-fonts.png             | <img src="images/subset-fonts.png" width="96">             | Calibre original icon |
 | swap.png                     | <img src="images/swap.png" width="96">                     | Calibre original icon |
 | toc.png                      | <img src="images/toc.png" width="96">                      | Calibre original icon |
 | unpack-book.png              | <img src="images/unpack-book.png" width="96">              | Calibre original icon |
-| width.png                    | <img src="images/width.png" width="96">                    | Calibre original icon |

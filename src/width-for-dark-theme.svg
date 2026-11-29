@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Width. A double arrow between two bars, as in calibre's icon, drawn like the 256px format-text-* glyphs. Colors inverted for dark mode. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#d5d5d5"/><stop offset="1" stop-color="#f7f7f7"/></linearGradient>
+  </defs>
+  <g fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round">
+    <path d="M32.00 32.00 L56.00 32.00 L56.00 224.00 L32.00 224.00 L32.00 32.00 Z"/>
+    <path d="M200.00 32.00 L224.00 32.00 L224.00 224.00 L200.00 224.00 L200.00 32.00 Z"/>
+    <path d="M68.00 128.00 L108.00 88.00 L108.00 116.00 L148.00 116.00 L148.00 88.00 L188.00 128.00 L148.00 168.00 L148.00 140.00 L108.00 140.00 L108.00 168.00 L68.00 128.00 Z"/>
+  </g>
+  <g fill="url(#glyph)">
+    <path d="M32.00 32.00 L56.00 32.00 L56.00 224.00 L32.00 224.00 L32.00 32.00 Z"/>
+    <path d="M200.00 32.00 L224.00 32.00 L224.00 224.00 L200.00 224.00 L200.00 32.00 Z"/>
+    <path d="M68.00 128.00 L108.00 88.00 L108.00 116.00 L148.00 116.00 L148.00 88.00 L188.00 128.00 L148.00 168.00 L148.00 140.00 L108.00 140.00 L108.00 168.00 L68.00 128.00 Z"/>
+  </g>
+</svg>

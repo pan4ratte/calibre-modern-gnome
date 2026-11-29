@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### New icons drawn in Yaru style
+
+- Debug (a bug), merge (also used for merging books), resize, smarten punctuation (block quotes), snippets, sort (A to Z), spell check, split and width, as neutral glyphs with light versions for dark mode. They replace eight of calibre's original icons, Yaru's colored spell check icon and the debug icon of unknown origin.
+
 ## 1.1.0 (2026-11-04)
 
 The theme now follows one direction: Ubuntu's Yaru icons, and new icons drawn in Yaru style. 152 calibre icons are replaced: 75 from Yaru-Blue, 12 customized Yaru-Blue icons and 65 drawn by me. 52 of them have light versions for dark mode. 37 icons are left to update; the README lists the status and source of each icon.

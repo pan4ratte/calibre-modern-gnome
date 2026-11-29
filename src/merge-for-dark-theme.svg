@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Merge. An up chevron on a stem that bends to the lower left and a stub from the lower right, after the idea of Lucide's merge icon, drawn like the 256px format-text-* glyphs. Colors inverted for dark mode. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#d5d5d5"/><stop offset="1" stop-color="#f7f7f7"/></linearGradient>
+  </defs>
+  <g fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round">
+    <path d="M128.00 32.00 193.90 97.90 174.10 117.70 128.00 71.60 81.90 117.70 62.10 97.90 Z"/>
+    <path d="M114 51.80 H142 V130.9 A54 54 0 0 1 126.18 169.08 L71.27 224.00 L51.47 204.20 L106.38 149.28 A26 26 0 0 0 114 130.9 Z"/>
+    <path d="M144.73 184.00 164.53 164.20 204.53 204.20 184.73 224.00 Z"/>
+  </g>
+  <g fill="url(#glyph)">
+    <path d="M128.00 32.00 193.90 97.90 174.10 117.70 128.00 71.60 81.90 117.70 62.10 97.90 Z"/>
+    <path d="M114 51.80 H142 V130.9 A54 54 0 0 1 126.18 169.08 L71.27 224.00 L51.47 204.20 L106.38 149.28 A26 26 0 0 0 114 130.9 Z"/>
+    <path d="M144.73 184.00 164.53 164.20 204.53 204.20 184.73 224.00 Z"/>
+  </g>
+</svg>
