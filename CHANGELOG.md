@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.2.0 (2026-11-29)
+
+53 more calibre icons are replaced: 45 drawn by me, 7 customized Yaru-Blue icons and 1 from Yaru-Blue. 10 of them have light versions for dark mode. The README now also lists the icons in calibre's subfolders (devices, file types, plugins and cover grid textures), and all of them except the textures are updated. 30 icons are left to update.
 
 ### Customized Yaru icons
 
