@@ -112,6 +112,15 @@ The single book (`book`) and icons built on it (`similar`, `add_book`). Working 
 - **The letter is Yaru's serif A** from `ebook-reader-app` (DejaVu Serif), Yaru's sign for text to read, in place of the dictionary's "a": scaled to the "a"'s height (67 px), right edge at x 217 and baseline at y 245 in Yaru's coordinates. Shade 05 of the cover's family on blue, Slate on white. Not a B: it reads as bold and stands for "book" only in English. B versions are kept in `src/archive/` (`book-b.svg`, `book-b-white.svg`).
 - **Badges** (such as `document-new`'s green plus) go at the bottom right as in Yaru, over the A. The A stays in its place. Add books is the plain blue book, without a badge.
 
+### E-book file types
+
+Mimetype icons for e-book formats, in `images/mimetypes/`. Working examples: `src/mimetypes/`.
+
+- **Yaru's own icon first.** MOBI is Yaru's `application-x-mobipocket-ebook` PNG as it is; EPUB is Yaru's `application-epub+zip`.
+- **Formats Yaru doesn't have** are built like Yaru's colored document icons (`application-pdf`, `application-vnd.ms-word`, `application-epub+zip`): Yaru's PDF page with its folds and folded corner, in a palette family of its own, with one large white pictogram that shows what the format is, not a copy of another icon. Cut-outs in the pictogram are filled with the page's own gradient, so the page shows through.
+- **Page colors**: shade 02 → 03 of one family, as PDF is Red 02 → 03; the folded corner is the same two shades 35% toward white, as PDF's is. Each format has its own family: AZW3 Orange, DjVu Purple, FB2 Blue. Red is PDF's, green EPUB's, turquoise ZIP's.
+- **Pictograms**, about 84..136 px, centered on x 152 below the folded corner (y 108..240 in Yaru's coordinates): AZW3 and FB2 their names in white Ubuntu Bold capitals 34 px tall, centered at 152, 176, as Yaru writes RAR and ZIP on their pages; DjVu a page being scanned (viewfinder corners, a scan beam, the lines above it already white). Lines are 6 px high, white at 70% or less where they sit behind the main shape.
+
 ## Working in Illustrator
 
 Simple icons (letters, lines, badges, basic shapes) are written as SVG code directly. Icons with detailed artwork are made together with the user in Adobe Illustrator 2025, which is installed and can be driven by scripts through its COM interface (`Illustrator.Application`):

@@ -7,6 +7,11 @@
 - Book: Yaru's dictionary icon in Yaru blue, with the serif "A" of Yaru's e-book reader icon. It replaces calibre's original book icon.
 - Similar books: the same book in Yaru's white, replacing calibre's original orange book.
 - Add books: the blue book, instead of Yaru's page with a plus.
+- AZW3, DjVu and FB2 files: colored pages built like Yaru's PDF and Word icons, in a color of their own: "AZW3" (orange) and "FB2" (blue) in white letters, and a page being scanned for DjVu (purple). They replace the Amazon, DjVu and FictionBook logos.
+
+### Yaru icons
+
+- MOBI files use Yaru's MOBI e-book icon instead of the Amazon logo.
 
 ### New icons drawn in Yaru style
 

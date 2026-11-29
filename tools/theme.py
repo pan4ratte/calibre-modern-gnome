@@ -127,9 +127,13 @@ def section(title, items):
 def render():
     from qt.core import QApplication, QImage, QPainter, QRectF, QSvgRenderer, Qt
     app = QApplication.instance() or QApplication([])  # noqa: F841
-    for name in sorted(os.listdir(SRC)):
-        if not name.endswith('.svg'):
-            continue
+    # src/<name>.svg -> images/<name>.png, src/mimetypes/<name>.svg -> images/mimetypes/<name>.png;
+    # src/archive/ holds drafts the theme doesn't use
+    names = []
+    for root, dirs, files in os.walk(SRC):
+        dirs[:] = sorted(d for d in dirs if d != 'archive')
+        names += [os.path.relpath(os.path.join(root, f), SRC).replace(os.sep, '/') for f in sorted(files) if f.endswith('.svg')]
+    for name in names:
         renderer = QSvgRenderer(os.path.join(SRC, name))
         if not renderer.isValid():
             raise SystemExit(f'Cannot read src/{name}')

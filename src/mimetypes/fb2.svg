@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- FB2 e-book. Built like Yaru's application-pdf: the page in Yaru Blue 02-03 with a lighter folded corner, and a white pictogram: the format name in Ubuntu Bold, as Yaru writes RAR and ZIP. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter style="color-interpolation-filters:sRGB" id="p-filter4346" x="-0.013249796" width="1.0264996" y="-0.010965657" height="1.0219313">
+      <feGaussianBlur stdDeviation="2.120027" id="p-feGaussianBlur4348" />
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="p-filter4380" x="-0.052999184" width="1.1059984" y="-0.043862626" height="1.0877253">
+      <feGaussianBlur stdDeviation="8.4801079" id="p-feGaussianBlur4382" />
+    </filter>
+    <linearGradient id="p-linearGradient4246">
+      <stop style="stop-color:#1a7fd4;stop-opacity:1" offset="0" id="p-stop4248" />
+      <stop style="stop-color:#37a6e6;stop-opacity:1" offset="1" id="p-stop4250" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" y2="386.30795" x2="-2.2068965" y1="169.68051" x1="494.34482" id="p-linearGradient4226" xlink:href="#p-linearGradient4246" gradientTransform="matrix(0,-0.453125,0.45311204,0,26.0376,268)" />
+    <linearGradient id="p-linearGradient1750">
+      <stop style="stop-color:#000000;stop-opacity:1" offset="0" id="p-stop1746" />
+      <stop style="stop-color:#000000;stop-opacity:0" offset="1" id="p-stop1748" />
+    </linearGradient>
+    <radialGradient xlink:href="#p-linearGradient1750" id="p-radialGradient1752" cx="179.99261" cy="103.2822" fx="179.99261" fy="103.2822" r="35.068906" gradientTransform="matrix(1.3687341,-2.0954866e-7,2.0316901e-7,1.3528551,-66.362046,-35.725806)" gradientUnits="userSpaceOnUse" />
+    <filter style="color-interpolation-filters:sRGB" id="p-filter2553" x="-0.072" width="1.144" y="-0.072" height="1.144">
+      <feGaussianBlur stdDeviation="1.98" id="p-feGaussianBlur2555" />
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="p-filter8603" x="-0.036" width="1.072" y="-0.036" height="1.072">
+      <feGaussianBlur stdDeviation="0.99" id="p-feGaussianBlur8605" />
+    </filter>
+    <linearGradient id="p-linearGradient5913">
+      <stop id="p-stop5909" offset="0" style="stop-color:#6aace3;stop-opacity:1" />
+      <stop id="p-stop5911" offset="1" style="stop-color:#7dc5ef;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient gradientTransform="translate(0,-4e-6)" xlink:href="#p-linearGradient5913" id="p-linearGradient12719-7" x1="208" y1="76" x2="182.59512" y2="101.92042" gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g transform="translate(-24 -28)">
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;filter:url(#p-filter4346)" d="M 189.84323,74 C 119.24979,74 111.65402,81.250835 112,151.98706 V 298 444.01294 C 111.65402,514.74917 119.24979,522 189.84323,522 H 386.15677 C 456.75021,522 462.16345,514.72616 464,444.01294 V 298 200 L 336,74 Z" id="p-rect4158-9" transform="matrix(0.5,0,0,0.5,8,8)" />
+    <path id="p-path4350" d="M 189.84323,74 C 119.24979,74 111.65402,81.250835 112,151.98706 V 298 444.01294 C 111.65402,514.74917 119.24979,522 189.84323,522 H 386.15677 C 456.75021,522 464,514.75001 464,444.01294 V 298 202 L 336,74 Z" style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;filter:url(#p-filter4380)" transform="matrix(0.5,0,0,0.5,8,8)" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:url(#p-linearGradient4226);fill-opacity:1.0;fill-rule:nonzero;stroke:none;stroke-width:1" d="M 102.92162,44 C 67.624897,44 63.82701,47.625418 64,82.99353 V 156 229.00647 C 63.82701,264.37459 67.624897,268 102.92162,268 h 98.15676 C 236.3751,268 240,264.375 240,229.00647 V 156 108 L 176,44 Z" id="p-rect4158" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.4;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" d="M 102.92188,44 C 67.625152,44 63.82701,47.626029 64,82.994141 v 2 C 63.82701,49.626029 67.625152,46 102.92188,46 H 176 v -2 z" id="p-path931" />
+    <g id="pictogram"><path d="M110.71 193.17V159.17H133.48V165.6H118.37V172.71H131.81V179.14H118.37V193.17ZM150.21 193.61Q147.41 193.61 144.64 193.44Q141.87 193.27 138.88 192.63V159.66Q141.23 159.22 144.03 159Q146.82 158.78 149.23 158.78Q152.47 158.78 155.19 159.25Q157.91 159.71 159.87 160.84Q161.84 161.97 162.94 163.81Q164.04 165.65 164.04 168.35Q164.04 172.42 160.12 174.77Q163.36 176 164.54 178.11Q165.71 180.22 165.71 182.87Q165.71 188.22 161.81 190.91Q157.91 193.61 150.21 193.61ZM146.33 178.35V187.14Q147.17 187.24 148.15 187.28Q149.13 187.33 150.31 187.33Q153.74 187.33 155.85 186.35Q157.96 185.37 157.96 182.72Q157.96 180.37 156.19 179.36Q154.43 178.35 151.14 178.35ZM146.33 172.52H150.06Q153.59 172.52 155.12 171.61Q156.64 170.7 156.64 168.69Q156.64 166.63 155.07 165.8Q153.5 164.96 150.45 164.96Q149.47 164.96 148.34 164.99Q147.22 165.01 146.33 165.11ZM192.26 168.1Q192.26 169.97 191.52 171.68Q190.78 173.4 189.61 174.99Q188.43 176.59 186.96 178.06Q185.48 179.53 184.06 180.86Q183.33 181.54 182.47 182.4Q181.61 183.26 180.82 184.14Q180.04 185.03 179.43 185.79Q178.81 186.55 178.67 187.04H193.29V193.17H170.62Q170.52 192.63 170.52 191.8Q170.52 190.96 170.52 190.62Q170.52 188.27 171.28 186.3Q172.04 184.34 173.27 182.65Q174.49 180.96 176.04 179.48Q177.59 178.01 179.11 176.54Q180.28 175.41 181.31 174.41Q182.34 173.4 183.13 172.44Q183.91 171.49 184.36 170.53Q184.8 169.57 184.8 168.59Q184.8 166.43 183.57 165.55Q182.34 164.67 180.53 164.67Q179.2 164.67 178.05 165.08Q176.9 165.5 175.94 166.06Q174.99 166.63 174.3 167.19Q173.61 167.76 173.27 168.1L169.64 163Q171.8 160.99 174.67 159.69Q177.54 158.39 180.82 158.39Q183.82 158.39 185.98 159.07Q188.13 159.76 189.53 161.01Q190.93 162.26 191.59 164.05Q192.26 165.84 192.26 168.1Z" fill="#fff"/></g>
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.075;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" d="m 152,44 v 224 h 49.07812 C 236.37484,268 239.08173,264.36345 240,229.00683 V 156 108 L 176,44 Z" id="p-path4231" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.075;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" d="m 64,156 v 73.00683 C 63.82701,264.37495 67.625155,268 102.92188,268 h 98.15624 C 236.37484,268 239.08173,264.36345 240,229.00683 V 156 Z" id="p-path4255" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.075;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:7.99999952;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" d="m 180,268 60,-60 v 22.48388 C 239.94765,264.47969 236.19732,268 201.8259,268 Z" id="p-path4254" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.1;fill:url(#p-radialGradient1752);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1;filter:url(#p-filter2553)" d="m 240,110 -64,-66 0.003,24.99857 v 1 0.53711 c 0,35.29429 1.62603,39.63197 36.99414,39.45899 z" id="p-rect4158-0-3-6" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1;filter:url(#p-filter8603)" d="m 240,110 v -2 L 176,44 v 0 24.999094 1 0.53711 C 176,105 180,110 212.99414,109.9952 Z" id="p-rect4158-0-3-2" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:url(#p-linearGradient12719-7);fill-opacity:1.0;fill-rule:nonzero;stroke:none;stroke-width:1" d="M 239.99707,107.99467 176.00293,44.00052 v 22.99805 1 0.53711 c 0,35.29429 3.62603,39.63197 38.99414,39.45899 z" id="p-rect4158-0-3-27" />
+  </g>
+</svg>
