@@ -11,8 +11,8 @@ Never add icons from other themes, websites or icon packs, even if their license
 
 Use one of these values in the README "Source" column:
 
-- `Yaru-Blue`
-- `Yaru-Blue (customized)`
+- `Yaru`
+- `Yaru (customized)`
 - `Mark Ingrem` (drawn for this project)
 
 ## Drawing icons
