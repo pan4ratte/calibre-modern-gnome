@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Full screen and main window. The two arrows to the corners of Yaru's view-fullscreen symbol, as in Lucide's maximize-2, drawn like the 256px format-text-* glyphs. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
+  </defs>
+  <path d="M140 28H228V116H202V72.38L155.19 119.19L136.81 100.81L183.62 54H140Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M116.00 228.00L28.00 228.00L28.00 140.00L54.00 140.00L54.00 183.62L100.81 136.81L119.19 155.19L72.38 202.00L116.00 202.00Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M140 28H228V116H202V72.38L155.19 119.19L136.81 100.81L183.62 54H140Z" fill="url(#glyph)"/>
+  <path d="M116.00 228.00L28.00 228.00L28.00 140.00L54.00 140.00L54.00 183.62L100.81 136.81L119.19 155.19L72.38 202.00L116.00 202.00Z" fill="url(#glyph)"/>
+</svg>

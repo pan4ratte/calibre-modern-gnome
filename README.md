@@ -188,6 +188,7 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 | auto_author_sort.png           | <img src="images/auto_author_sort.png" width="96">           | <img src="images/auto_author_sort-for-dark-theme.png" width="96">          | Mark Ingrem            |
 | back.png                       | <img src="images/back.png" width="96">                       | <img src="images/back-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | bullhorn.png                   | <img src="images/bullhorn.png" width="96">                   | <img src="images/bullhorn-for-dark-theme.png" width="96">                  | Mark Ingrem            |
+| catalog.png                    | <img src="images/catalog.png" width="96">                    | <img src="images/catalog-for-dark-theme.png" width="96">                   | Mark Ingrem            |
 | chapters.png                   | <img src="images/chapters.png" width="96">                   | <img src="images/chapters-for-dark-theme.png" width="96">                  | Mark Ingrem            |
 | clear_left-for-light-theme.png | <img src="images/clear_left-for-light-theme.png" width="96"> | <img src="images/clear_left-for-dark-theme.png" width="96">                | Mark Ingrem            |
 | close-for-light-theme.png      | <img src="images/close-for-light-theme.png" width="96">      | <img src="images/close-for-dark-theme.png" width="96">                     | Mark Ingrem            |
@@ -226,14 +227,17 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 | marked.png                     | <img src="images/marked.png" width="96">                     | <img src="images/marked-for-dark-theme.png" width="96">                    | Mark Ingrem            |
 | merge.png                      | <img src="images/merge.png" width="96">                      | <img src="images/merge-for-dark-theme.png" width="96">                     | Mark Ingrem            |
 | merge_books.png                | <img src="images/merge_books.png" width="96">                | <img src="images/merge_books-for-dark-theme.png" width="96">               | Mark Ingrem            |
+| metadata.png                   | <img src="images/metadata.png" width="96">                   | <img src="images/metadata-for-dark-theme.png" width="96">                  | Mark Ingrem            |
 | minus.png                      | <img src="images/minus.png" width="96">                      | <img src="images/minus-for-dark-theme.png" width="96">                     | Mark Ingrem            |
 | minusminus.png                 | <img src="images/minusminus.png" width="96">                 | <img src="images/minusminus-for-dark-theme.png" width="96">                | Mark Ingrem            |
 | modified-for-light-theme.png   | <img src="images/modified-for-light-theme.png" width="96">   | <img src="images/modified-for-dark-theme.png" width="96">                  | Mark Ingrem            |
 | next.png                       | <img src="images/next.png" width="96">                       | <img src="images/next-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | notes.png                      | <img src="images/notes.png" width="96">                      | <img src="images/notes-for-dark-theme.png" width="96">                     | Mark Ingrem            |
 | ok.png                         | <img src="images/ok.png" width="96">                         | <img src="images/ok-for-dark-theme.png" width="96">                        | Mark Ingrem            |
+| page.png                       | <img src="images/page.png" width="96">                       | <img src="images/page-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | plus.png                       | <img src="images/plus.png" width="96">                       | <img src="images/plus-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | plusplus.png                   | <img src="images/plusplus.png" width="96">                   | <img src="images/plusplus-for-dark-theme.png" width="96">                  | Mark Ingrem            |
+| polish.png                     | <img src="images/polish.png" width="96">                     | <img src="images/polish-for-dark-theme.png" width="96">                    | Mark Ingrem            |
 | previous.png                   | <img src="images/previous.png" width="96">                   | <img src="images/previous-for-dark-theme.png" width="96">                  | Mark Ingrem            |
 | quickview.png                  | <img src="images/quickview.png" width="96">                  | <img src="images/quickview-for-dark-theme.png" width="96">                 | Mark Ingrem            |
 | random.png                     | <img src="images/random.png" width="96">                     | <img src="images/random-for-dark-theme.png" width="96">                    | Mark Ingrem            |
@@ -247,6 +251,7 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 | sort.png                       | <img src="images/sort.png" width="96">                       | <img src="images/sort-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | spell-check.png                | <img src="images/spell-check.png" width="96">                | <img src="images/spell-check-for-dark-theme.png" width="96">               | Mark Ingrem            |
 | split.png                      | <img src="images/split.png" width="96">                      | <img src="images/split-for-dark-theme.png" width="96">                     | Mark Ingrem            |
+| subset-fonts.png               | <img src="images/subset-fonts.png" width="96">               | <img src="images/subset-fonts-for-dark-theme.png" width="96">              | Mark Ingrem            |
 | swap.png                       | <img src="images/swap.png" width="96">                       | <img src="images/swap-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | sync-right.png                 | <img src="images/sync-right.png" width="96">                 | <img src="images/sync-right-for-dark-theme.png" width="96">                | Mark Ingrem            |
 | toc.png                        | <img src="images/toc.png" width="96">                        | <img src="images/toc-for-dark-theme.png" width="96">                       | Mark Ingrem            |
@@ -258,14 +263,9 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 
 | File name                    | Icon                                                       | Source                |
 |------------------------------|:----------------------------------------------------------:|-----------------------|
-| catalog.png                  | <img src="images/catalog.png" width="96">                  | Calibre original icon |
 | cyoa.png                     | <img src="images/cyoa.png" width="96">                     | Calibre original icon |
 | default_cover.png            | <img src="images/default_cover.png" width="96">            | Calibre original icon |
-| metadata.png                 | <img src="images/metadata.png" width="96">                 | Calibre original icon |
-| page.svg                     | <img src="images/page.svg" width="96">                     | ???                   |
-| polish.png                   | <img src="images/polish.png" width="96">                   | Calibre original icon |
 | scene-divider.png            | <img src="images/scene-divider.png" width="96">            | Calibre original icon |
-| subset-fonts.png             | <img src="images/subset-fonts.png" width="96">             | Calibre original icon |
 
 ### Icons in subfolders
 

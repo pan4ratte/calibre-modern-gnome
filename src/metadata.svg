@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Metadata. The information sign, after the idea of Lucide's info, drawn like the 256px format-text-* glyphs. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="92" fill="none" stroke="#ffffff" stroke-width="32"/>
+  <path d="M112 82A16 16 0 1 0 144 82A16 16 0 1 0 112 82Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M112 112H144V184H112Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M24 128A104 104 0 1 0 232 128A104 104 0 1 0 24 128ZM48 128A80 80 0 1 0 208 128A80 80 0 1 0 48 128Z" fill="url(#glyph)" fill-rule="evenodd"/>
+  <path d="M112 82A16 16 0 1 0 144 82A16 16 0 1 0 112 82Z" fill="url(#glyph)"/>
+  <path d="M112 112H144V184H112Z" fill="url(#glyph)"/>
+</svg>
