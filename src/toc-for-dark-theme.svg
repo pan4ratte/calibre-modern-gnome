@@ -1,19 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Table of contents. Lines and a hand pointing at them, as in calibre's icon (the hand of reference), drawn like the 256px format-text-* glyphs. Colors inverted for dark mode. -->
+<!-- Table of contents. Yaru's format-unordered-list symbol, which Yaru also uses for the outline of a document, drawn like the 256px format-text-* glyphs. Colors inverted for dark mode. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#d5d5d5"/><stop offset="1" stop-color="#f7f7f7"/></linearGradient>
   </defs>
-  <path d="M20 28H210V48H20Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M20 72H144V92H20Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M20 116H112V136H20Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M20 160H112V180H20Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M164.88 239.52L164.88 213.60L239.76 213.60L239.76 239.52Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M173.52 204.96C167.76 183.36 156.24 167.52 135.36 158.88A13.32 13.32 0 0 1 145.44 134.40L162.00 140.16L162.00 95.52A11.52 11.52 0 0 1 185.04 95.52L185.04 127.20A9.72 9.72 0 0 1 204.48 127.20L204.48 131.52A9.00 9.00 0 0 1 222.48 131.52L222.48 137.28A8.64 8.64 0 0 1 239.76 137.28L239.76 173.28C239.76 184.80 232.56 190.56 231.12 204.96Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M20 28H210V48H20Z" fill="url(#glyph)"/>
-  <path d="M20 72H144V92H20Z" fill="url(#glyph)"/>
-  <path d="M20 116H112V136H20Z" fill="url(#glyph)"/>
-  <path d="M20 160H112V180H20Z" fill="url(#glyph)"/>
-  <path d="M164.88 239.52L164.88 213.60L239.76 213.60L239.76 239.52Z" fill="url(#glyph)"/>
-  <path d="M173.52 204.96C167.76 183.36 156.24 167.52 135.36 158.88A13.32 13.32 0 0 1 145.44 134.40L162.00 140.16L162.00 95.52A11.52 11.52 0 0 1 185.04 95.52L185.04 127.20A9.72 9.72 0 0 1 204.48 127.20L204.48 131.52A9.00 9.00 0 0 1 222.48 131.52L222.48 137.28A8.64 8.64 0 0 1 239.76 137.28L239.76 173.28C239.76 184.80 232.56 190.56 231.12 204.96Z" fill="url(#glyph)"/>
+  <path d="M26 43L26 94L77 94L77 43ZM43 60L60 60L60 77L43 77ZM94 60L94 77L230 77L230 60ZM26 111L26 162L77 162L77 111ZM43 128L60 128L60 145L43 145ZM94 128L94 145L230 145L230 128ZM26 179L26 230L77 230L77 179ZM43 196L60 196L60 213L43 213ZM94 196L94 213L230 213L230 196Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M26 43L26 94L77 94L77 43ZM43 60L60 60L60 77L43 77ZM94 60L94 77L230 77L230 60ZM26 111L26 162L77 162L77 111ZM43 128L60 128L60 145L43 145ZM94 128L94 145L230 145L230 128ZM26 179L26 230L77 230L77 179ZM43 196L60 196L60 213L43 213ZM94 196L94 213L230 213L230 196Z" fill="url(#glyph)"/>
 </svg>

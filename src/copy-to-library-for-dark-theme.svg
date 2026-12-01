@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Copy to library. An arrow into a row of books, after the idea of Lucide's library, drawn like the 256px format-text-* glyphs. Colors inverted for dark mode. -->
+<!-- Copy to library. An arrow into three of the books of Yaru's ephy-library symbol, drawn like the 256px format-text-* glyphs. Colors inverted for dark mode. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#d5d5d5"/><stop offset="1" stop-color="#f7f7f7"/></linearGradient>
   </defs>
-  <path d="M18 114H56V84L100 128L56 172V142H18Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M114 28H140V228H114Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M150 60H176V228H150Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M210.00 228.00L184.00 80.30L209.60 75.80L235.60 223.50Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M18 114H56V84L100 128L56 172V142H18Z" fill="url(#glyph)"/>
-  <path d="M114 28H140V228H114Z" fill="url(#glyph)"/>
-  <path d="M150 60H176V228H150Z" fill="url(#glyph)"/>
-  <path d="M210.00 228.00L184.00 80.30L209.60 75.80L235.60 223.50Z" fill="url(#glyph)"/>
+  <path d="M14 114H50V84L94 128L50 172V142H14Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M98.22 70L98.22 228L114.02 228L114.02 70Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M137.72 54.2C131.69 54.2 129.82 56.19 129.82 62.1L129.82 133.2L129.82 220.1C129.82 226.01 131.69 228 137.72 228L145.62 228L153.52 228C159.56 228 161.42 226.01 161.42 220.1L161.42 133.2L161.42 62.1C161.42 56.19 159.56 54.2 153.52 54.2L145.62 54.2Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M196.57 30.01C195.51 30.02 194.29 30.24 192.84 30.65L185.22 32.81L177.63 34.97C171.82 36.62 170.58 39.04 172.19 44.73L198.79 138.32L222.56 221.92C224.17 227.61 226.54 229 232.34 227.35L239.93 225.19L247.52 223.03C253.33 221.38 254.57 218.97 252.95 213.28L229.19 129.68L202.59 36.09C201.38 31.82 199.75 29.97 196.57 30.01Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M14 114H50V84L94 128L50 172V142H14Z" fill="url(#glyph)"/>
+  <path d="M98.22 70L98.22 228L114.02 228L114.02 70Z" fill="url(#glyph)"/>
+  <path d="M137.72 54.2C131.69 54.2 129.82 56.19 129.82 62.1L129.82 133.2L129.82 220.1C129.82 226.01 131.69 228 137.72 228L145.62 228L153.52 228C159.56 228 161.42 226.01 161.42 220.1L161.42 133.2L161.42 62.1C161.42 56.19 159.56 54.2 153.52 54.2L145.62 54.2Z" fill="url(#glyph)"/>
+  <path d="M196.57 30.01C195.51 30.02 194.29 30.24 192.84 30.65L185.22 32.81L177.63 34.97C171.82 36.62 170.58 39.04 172.19 44.73L198.79 138.32L222.56 221.92C224.17 227.61 226.54 229 232.34 227.35L239.93 225.19L247.52 223.03C253.33 221.38 254.57 218.97 252.95 213.28L229.19 129.68L202.59 36.09C201.38 31.82 199.75 29.97 196.57 30.01Z" fill="url(#glyph)"/>
 </svg>

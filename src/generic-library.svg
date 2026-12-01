@@ -1,25 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Library. calibre's library building (a pediment, an architrave, four columns and two steps), drawn like the 256px format-text-* glyphs. -->
+<!-- Look up words. Yaru's accessories-dictionary symbol (an open dictionary with a bookmark), its pages light like Yaru's pages, drawn like the 256px format-text-* glyphs. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
     <linearGradient id="surface" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#d5d5d5"/><stop offset="1" stop-color="#f7f7f7"/></linearGradient>
-    <linearGradient id="blue" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1a7fd4"/><stop offset="1" stop-color="#37a6e6"/></linearGradient>
   </defs>
-  <path d="M128 30 L220 80 L36 80 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M44 90 L212 90 L212 106 L44 106 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M55 116 L73 116 L73 184 L55 184 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M98 116 L116 116 L116 184 L98 184 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M141 116 L159 116 L159 184 L141 184 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M184 116 L202 116 L202 184 L184 184 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M44 194 L212 194 L212 208 L44 208 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M32 216 L224 216 L224 230 L32 230 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M128 30 L220 80 L36 80 Z" fill="url(#glyph)"/>
-  <path d="M44 90 L212 90 L212 106 L44 106 Z" fill="url(#glyph)"/>
-  <path d="M55 116 L73 116 L73 184 L55 184 Z" fill="url(#glyph)"/>
-  <path d="M98 116 L116 116 L116 184 L98 184 Z" fill="url(#glyph)"/>
-  <path d="M141 116 L159 116 L159 184 L141 184 Z" fill="url(#glyph)"/>
-  <path d="M184 116 L202 116 L202 184 L184 184 Z" fill="url(#glyph)"/>
-  <path d="M44 194 L212 194 L212 208 L44 208 Z" fill="url(#glyph)"/>
-  <path d="M32 216 L224 216 L224 230 L32 230 Z" fill="url(#glyph)"/>
+  <path d="M20 61.85L20 183.35C20 210.35 33.5 210.35 60.5 210.35L101 210.35C114.16 210.35 122.63 221.15 122.63 221.15L127.89 228.14L133.29 221.26C133.29 221.26 142.09 210.55 155.05 210.35L195.5 210.35C222.5 210.35 236 210.35 236 183.35L236 61.85C236 34.85 222.5 34.85 209 34.85L209 48.35C209 48.35 222.5 48.35 222.5 61.85L222.5 183.35C222.5 196.85 209 196.85 195.5 196.85L154.89 196.85C141.05 197.05 132.97 203.3 128.05 207.97A37.69 37.69 0 0 0 101 196.85L60.5 196.85C47 196.85 33.5 196.85 33.5 183.35L33.5 61.85C33.5 48.35 47 48.35 60.5 48.35L101 48.35C114.27 48.35 122.6 59.14 122.6 59.14L128 66.36L133.4 59.14C133.4 59.14 141.73 48.35 155 48.35L155 142.85L195.5 129.35L195.5 34.85L155 34.85C141.01 34.85 132.93 41.13 128 45.92C123.07 41.13 114.99 34.85 101 34.85L60.5 34.85C33.5 34.85 20 34.85 20 61.85ZM60.5 75.35L60.5 88.85L101 88.85L101 75.35ZM60.5 102.35L60.5 115.85L101 115.85L101 102.35ZM60.5 129.35L60.5 142.85L101 142.85L101 129.35ZM60.5 156.35L60.5 169.85L101 169.85L101 156.35Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M60.5 41.6L101 41.6C114.5 41.6 122.6 47 128 52.4C133.4 47 141.5 41.6 155 41.6L209 41.6C229.25 41.6 229.25 48.35 229.25 61.85L229.25 183.35C229.25 203.6 222.5 203.6 195.5 203.6L155 203.6C141.5 203.6 133.4 209 128 214.4C122.6 209 114.5 203.6 101 203.6L60.5 203.6C33.5 203.6 26.75 203.6 26.75 183.35L26.75 61.85C26.75 48.35 33.5 41.6 60.5 41.6Z" fill="url(#surface)"/>
+  <path d="M20 61.85L20 183.35C20 210.35 33.5 210.35 60.5 210.35L101 210.35C114.16 210.35 122.63 221.15 122.63 221.15L127.89 228.14L133.29 221.26C133.29 221.26 142.09 210.55 155.05 210.35L195.5 210.35C222.5 210.35 236 210.35 236 183.35L236 61.85C236 34.85 222.5 34.85 209 34.85L209 48.35C209 48.35 222.5 48.35 222.5 61.85L222.5 183.35C222.5 196.85 209 196.85 195.5 196.85L154.89 196.85C141.05 197.05 132.97 203.3 128.05 207.97A37.69 37.69 0 0 0 101 196.85L60.5 196.85C47 196.85 33.5 196.85 33.5 183.35L33.5 61.85C33.5 48.35 47 48.35 60.5 48.35L101 48.35C114.27 48.35 122.6 59.14 122.6 59.14L128 66.36L133.4 59.14C133.4 59.14 141.73 48.35 155 48.35L155 142.85L195.5 129.35L195.5 34.85L155 34.85C141.01 34.85 132.93 41.13 128 45.92C123.07 41.13 114.99 34.85 101 34.85L60.5 34.85C33.5 34.85 20 34.85 20 61.85ZM60.5 75.35L60.5 88.85L101 88.85L101 75.35ZM60.5 102.35L60.5 115.85L101 115.85L101 102.35ZM60.5 129.35L60.5 142.85L101 142.85L101 129.35ZM60.5 156.35L60.5 169.85L101 169.85L101 156.35Z" fill="url(#glyph)"/>
 </svg>
