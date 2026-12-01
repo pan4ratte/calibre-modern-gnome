@@ -82,7 +82,9 @@ def readme_rows():
 
 def check():
     from calibre.utils.resources import get_path as P
-    builtin = {canonical(n) for n in list_icons(P('images', allow_user_override=False))}
+    # calibre leaves textures out of icon themes, and the tmp*.png files it ships in its images folder are not real icons
+    builtin = {canonical(n) for n in list_icons(P('images', allow_user_override=False))
+               if not n.startswith('textures/') and not n.split('/')[-1].startswith('tmp')}
     ours = list_icons(IMAGES)
     ours_canonical = {canonical(n) for n in ours}
     errors = []
@@ -103,9 +105,7 @@ def check():
         seen[name] = table
         if name not in ours:
             errors.append(f'README: {name} is listed in "{table}" but the file does not exist')
-    # calibre itself ships a few tmp*.png files in its images folder, they are not real icons
-    icons = sorted(n for n in ours if not n.split('/')[-1].startswith('tmp'))
-    not_in_readme = [n for n in icons if n not in seen]
+    not_in_readme = sorted(n for n in ours if n not in seen)
 
     from calibre.constants import __version__
     print(f'Icons in images/: {len(ours)} files, calibre {__version__} uses {len(builtin)} icons')

@@ -59,7 +59,7 @@ The tables below represent the current update status of each icon in the collect
 
 "Updated" has two tables: icons without a dark mode version, and glyph icons that have one. In the second one, the "Light theme" column shows the icon calibre uses in light mode, and the "Dark theme" column the version it uses in dark mode.
 
-Icons in the subfolders of `images/` (devices, file types, plugins and cover grid textures) are listed in more tables at the end, one per folder, under "Icons in subfolders", which show the status of each icon in their own column.
+Icons in the subfolders of `images/` (devices, file types and plugins) are listed in more tables at the end, one per folder, under "Icons in subfolders". All of them are updated.
 
 ### Updated
 
@@ -264,85 +264,82 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 
 ### Needs an update
 
-No icons are left here. The cover grid textures, listed under "Icons in subfolders", are the only images still to update.
+| File name         | Icon                                               | Source                |
+|-------------------|:--------------------------------------------------:|-----------------------|
+| accessibility.png | <img src="images/accessibility.png" width="96">    | Calibre original icon |
+| grammar-check.png | <img src="images/grammar-check.png" width="96">    | Calibre original icon |
+
+Calibre's cover grid textures are not part of the theme: calibre leaves them out of icon themes.
 
 ### Icons in subfolders
 
-Icons in the `devices`, `mimetypes`, `plugins` and `textures` folders of `images/`, one table per folder, with the status of each in the "Status" column.
+Icons in the `devices`, `mimetypes` and `plugins` folders of `images/`, one table per folder. All of them are updated.
 
-| File name                           | Icon                                                              | Status          | Source                 |
-|-------------------------------------|:-----------------------------------------------------------------:|-----------------|------------------------|
-| devices/bambook.png                 | <img src="images/devices/bambook.png" width="96">                 | Updated         | Mark Ingrem            |
-| devices/boox.png                    | <img src="images/devices/boox.png" width="96">                    | Updated         | Mark Ingrem            |
-| devices/folder.png                  | <img src="images/devices/folder.png" width="96">                  | Updated         | Yaru-Blue              |
-| devices/ipad.png                    | <img src="images/devices/ipad.png" width="96">                    | Updated         | Yaru-Blue              |
-| devices/italica.png                 | <img src="images/devices/italica.png" width="96">                 | Updated         | Mark Ingrem            |
-| devices/itunes.png                  | <img src="images/devices/itunes.png" width="96">                  | Updated         | Yaru-Blue              |
-| devices/kindle.png                  | <img src="images/devices/kindle.png" width="96">                  | Updated         | Mark Ingrem            |
-| devices/nook.png                    | <img src="images/devices/nook.png" width="96">                    | Updated         | Mark Ingrem            |
-| devices/tablet.png                  | <img src="images/devices/tablet.png" width="96">                  | Updated         | Yaru-Blue              |
+| File name                           | Icon                                                              | Source                 |
+|-------------------------------------|:-----------------------------------------------------------------:|------------------------|
+| devices/bambook.png                 | <img src="images/devices/bambook.png" width="96">                 | Mark Ingrem            |
+| devices/boox.png                    | <img src="images/devices/boox.png" width="96">                    | Mark Ingrem            |
+| devices/folder.png                  | <img src="images/devices/folder.png" width="96">                  | Yaru-Blue              |
+| devices/ipad.png                    | <img src="images/devices/ipad.png" width="96">                    | Yaru-Blue              |
+| devices/italica.png                 | <img src="images/devices/italica.png" width="96">                 | Mark Ingrem            |
+| devices/itunes.png                  | <img src="images/devices/itunes.png" width="96">                  | Yaru-Blue              |
+| devices/kindle.png                  | <img src="images/devices/kindle.png" width="96">                  | Mark Ingrem            |
+| devices/nook.png                    | <img src="images/devices/nook.png" width="96">                    | Mark Ingrem            |
+| devices/tablet.png                  | <img src="images/devices/tablet.png" width="96">                  | Yaru-Blue              |
 
-| File name                           | Icon                                                              | Status          | Source                 |
-|-------------------------------------|:-----------------------------------------------------------------:|-----------------|------------------------|
-| mimetypes/azw2.png                  | <img src="images/mimetypes/azw2.png" width="96">                  | Updated         | Mark Ingrem            |
-| mimetypes/azw3.png                  | <img src="images/mimetypes/azw3.png" width="96">                  | Updated         | Mark Ingrem            |
-| mimetypes/bmp.png                   | <img src="images/mimetypes/bmp.png" width="96">                   | Updated         | Mark Ingrem            |
-| mimetypes/cbr.png                   | <img src="images/mimetypes/cbr.png" width="96">                   | Updated         | Yaru-Blue (customized) |
-| mimetypes/cbz.png                   | <img src="images/mimetypes/cbz.png" width="96">                   | Updated         | Yaru-Blue (customized) |
-| mimetypes/computer.png              | <img src="images/mimetypes/computer.png" width="96">              | Updated         | Yaru-Blue              |
-| mimetypes/dir.png                   | <img src="images/mimetypes/dir.png" width="96">                   | Updated         | Yaru-Blue              |
-| mimetypes/djvu.png                  | <img src="images/mimetypes/djvu.png" width="96">                  | Updated         | Mark Ingrem            |
-| mimetypes/doc.png                   | <img src="images/mimetypes/doc.png" width="96">                   | Updated         | Yaru-Blue              |
-| mimetypes/docx.png                  | <img src="images/mimetypes/docx.png" width="96">                  | Updated         | Yaru-Blue              |
-| mimetypes/epub.png                  | <img src="images/mimetypes/epub.png" width="96">                  | Updated         | Yaru-Blue              |
-| mimetypes/fb2.png                   | <img src="images/mimetypes/fb2.png" width="96">                   | Updated         | Mark Ingrem            |
-| mimetypes/gif.png                   | <img src="images/mimetypes/gif.png" width="96">                   | Updated         | Mark Ingrem            |
-| mimetypes/html.png                  | <img src="images/mimetypes/html.png" width="96">                  | Updated         | Yaru-Blue              |
-| mimetypes/jpeg.png                  | <img src="images/mimetypes/jpeg.png" width="96">                  | Updated         | Mark Ingrem            |
-| mimetypes/kepub.png                 | <img src="images/mimetypes/kepub.png" width="96">                 | Updated         | Yaru-Blue (customized) |
-| mimetypes/kfx.png                   | <img src="images/mimetypes/kfx.png" width="96">                   | Updated         | Mark Ingrem            |
-| mimetypes/lit.png                   | <img src="images/mimetypes/lit.png" width="96">                   | Updated         | Mark Ingrem            |
-| mimetypes/lrf.png                   | <img src="images/mimetypes/lrf.png" width="96">                   | Updated         | Mark Ingrem            |
-| mimetypes/lrx.png                   | <img src="images/mimetypes/lrx.png" width="96">                   | Updated         | Mark Ingrem            |
-| mimetypes/md.png                    | <img src="images/mimetypes/md.png" width="96">                    | Updated         | Yaru-Blue              |
-| mimetypes/mobi.png                  | <img src="images/mimetypes/mobi.png" width="96">                  | Updated         | Mark Ingrem            |
-| mimetypes/odt.png                   | <img src="images/mimetypes/odt.png" width="96">                   | Updated         | Yaru-Blue              |
-| mimetypes/opml.png                  | <img src="images/mimetypes/opml.png" width="96">                  | Updated         | Mark Ingrem            |
-| mimetypes/pdf.png                   | <img src="images/mimetypes/pdf.png" width="96">                   | Updated         | Yaru-Blue              |
-| mimetypes/png.png                   | <img src="images/mimetypes/png.png" width="96">                   | Updated         | Mark Ingrem            |
-| mimetypes/ppt.png                   | <img src="images/mimetypes/ppt.png" width="96">                   | Updated         | Yaru-Blue              |
-| mimetypes/pptx.png                  | <img src="images/mimetypes/pptx.png" width="96">                  | Updated         | Yaru-Blue              |
-| mimetypes/rar.png                   | <img src="images/mimetypes/rar.png" width="96">                   | Updated         | Yaru-Blue              |
-| mimetypes/rtf.png                   | <img src="images/mimetypes/rtf.png" width="96">                   | Updated         | Yaru-Blue              |
-| mimetypes/snb.png                   | <img src="images/mimetypes/snb.png" width="96">                   | Updated         | Mark Ingrem            |
-| mimetypes/svg.png                   | <img src="images/mimetypes/svg.png" width="96">                   | Updated         | Yaru-Blue (customized) |
-| mimetypes/tpz.png                   | <img src="images/mimetypes/tpz.png" width="96">                   | Updated         | Mark Ingrem            |
-| mimetypes/txt.png                   | <img src="images/mimetypes/txt.png" width="96">                   | Updated         | Yaru-Blue              |
-| mimetypes/unknown.png               | <img src="images/mimetypes/unknown.png" width="96">               | Updated         | Yaru-Blue              |
-| mimetypes/xps.png                   | <img src="images/mimetypes/xps.png" width="96">                   | Updated         | Mark Ingrem            |
-| mimetypes/zero.png                  | <img src="images/mimetypes/zero.png" width="96">                  | Updated         | Yaru-Blue              |
-| mimetypes/zip.png                   | <img src="images/mimetypes/zip.png" width="96">                   | Updated         | Yaru-Blue              |
+| File name                           | Icon                                                              | Source                 |
+|-------------------------------------|:-----------------------------------------------------------------:|------------------------|
+| mimetypes/azw2.png                  | <img src="images/mimetypes/azw2.png" width="96">                  | Mark Ingrem            |
+| mimetypes/azw3.png                  | <img src="images/mimetypes/azw3.png" width="96">                  | Mark Ingrem            |
+| mimetypes/bmp.png                   | <img src="images/mimetypes/bmp.png" width="96">                   | Mark Ingrem            |
+| mimetypes/cbr.png                   | <img src="images/mimetypes/cbr.png" width="96">                   | Yaru-Blue (customized) |
+| mimetypes/cbz.png                   | <img src="images/mimetypes/cbz.png" width="96">                   | Yaru-Blue (customized) |
+| mimetypes/computer.png              | <img src="images/mimetypes/computer.png" width="96">              | Yaru-Blue              |
+| mimetypes/dir.png                   | <img src="images/mimetypes/dir.png" width="96">                   | Yaru-Blue              |
+| mimetypes/djvu.png                  | <img src="images/mimetypes/djvu.png" width="96">                  | Mark Ingrem            |
+| mimetypes/doc.png                   | <img src="images/mimetypes/doc.png" width="96">                   | Yaru-Blue              |
+| mimetypes/docx.png                  | <img src="images/mimetypes/docx.png" width="96">                  | Yaru-Blue              |
+| mimetypes/epub.png                  | <img src="images/mimetypes/epub.png" width="96">                  | Yaru-Blue              |
+| mimetypes/fb2.png                   | <img src="images/mimetypes/fb2.png" width="96">                   | Mark Ingrem            |
+| mimetypes/gif.png                   | <img src="images/mimetypes/gif.png" width="96">                   | Mark Ingrem            |
+| mimetypes/html.png                  | <img src="images/mimetypes/html.png" width="96">                  | Yaru-Blue              |
+| mimetypes/jpeg.png                  | <img src="images/mimetypes/jpeg.png" width="96">                  | Mark Ingrem            |
+| mimetypes/kepub.png                 | <img src="images/mimetypes/kepub.png" width="96">                 | Yaru-Blue (customized) |
+| mimetypes/kfx.png                   | <img src="images/mimetypes/kfx.png" width="96">                   | Mark Ingrem            |
+| mimetypes/lit.png                   | <img src="images/mimetypes/lit.png" width="96">                   | Mark Ingrem            |
+| mimetypes/lrf.png                   | <img src="images/mimetypes/lrf.png" width="96">                   | Mark Ingrem            |
+| mimetypes/lrx.png                   | <img src="images/mimetypes/lrx.png" width="96">                   | Mark Ingrem            |
+| mimetypes/md.png                    | <img src="images/mimetypes/md.png" width="96">                    | Yaru-Blue              |
+| mimetypes/mobi.png                  | <img src="images/mimetypes/mobi.png" width="96">                  | Mark Ingrem            |
+| mimetypes/odt.png                   | <img src="images/mimetypes/odt.png" width="96">                   | Yaru-Blue              |
+| mimetypes/opml.png                  | <img src="images/mimetypes/opml.png" width="96">                  | Mark Ingrem            |
+| mimetypes/pdf.png                   | <img src="images/mimetypes/pdf.png" width="96">                   | Yaru-Blue              |
+| mimetypes/png.png                   | <img src="images/mimetypes/png.png" width="96">                   | Mark Ingrem            |
+| mimetypes/ppt.png                   | <img src="images/mimetypes/ppt.png" width="96">                   | Yaru-Blue              |
+| mimetypes/pptx.png                  | <img src="images/mimetypes/pptx.png" width="96">                  | Yaru-Blue              |
+| mimetypes/rar.png                   | <img src="images/mimetypes/rar.png" width="96">                   | Yaru-Blue              |
+| mimetypes/rtf.png                   | <img src="images/mimetypes/rtf.png" width="96">                   | Yaru-Blue              |
+| mimetypes/snb.png                   | <img src="images/mimetypes/snb.png" width="96">                   | Mark Ingrem            |
+| mimetypes/svg.png                   | <img src="images/mimetypes/svg.png" width="96">                   | Yaru-Blue (customized) |
+| mimetypes/tpz.png                   | <img src="images/mimetypes/tpz.png" width="96">                   | Mark Ingrem            |
+| mimetypes/txt.png                   | <img src="images/mimetypes/txt.png" width="96">                   | Yaru-Blue              |
+| mimetypes/unknown.png               | <img src="images/mimetypes/unknown.png" width="96">               | Yaru-Blue              |
+| mimetypes/xps.png                   | <img src="images/mimetypes/xps.png" width="96">                   | Mark Ingrem            |
+| mimetypes/zero.png                  | <img src="images/mimetypes/zero.png" width="96">                  | Yaru-Blue              |
+| mimetypes/zip.png                   | <img src="images/mimetypes/zip.png" width="96">                   | Yaru-Blue              |
 
-| File name                           | Icon                                                              | Status          | Source                 |
-|-------------------------------------|:-----------------------------------------------------------------:|-----------------|------------------------|
-| plugins/mobileread.png              | <img src="images/plugins/mobileread.png" width="96">              | Updated         | Mark Ingrem            |
-| plugins/plugin_deprecated.png       | <img src="images/plugins/plugin_deprecated.png" width="96">       | Updated         | Mark Ingrem            |
-| plugins/plugin_disabled_invalid.png | <img src="images/plugins/plugin_disabled_invalid.png" width="96"> | Updated         | Mark Ingrem            |
-| plugins/plugin_disabled_ok.png      | <img src="images/plugins/plugin_disabled_ok.png" width="96">      | Updated         | Mark Ingrem            |
-| plugins/plugin_disabled_valid.png   | <img src="images/plugins/plugin_disabled_valid.png" width="96">   | Updated         | Mark Ingrem            |
-| plugins/plugin_new.png              | <img src="images/plugins/plugin_new.png" width="96">              | Updated         | Mark Ingrem            |
-| plugins/plugin_new_invalid.png      | <img src="images/plugins/plugin_new_invalid.png" width="96">      | Updated         | Mark Ingrem            |
-| plugins/plugin_new_valid.png        | <img src="images/plugins/plugin_new_valid.png" width="96">        | Updated         | Mark Ingrem            |
-| plugins/plugin_updater.png          | <img src="images/plugins/plugin_updater.png" width="96">          | Updated         | Mark Ingrem            |
-| plugins/plugin_updater_updates.png  | <img src="images/plugins/plugin_updater_updates.png" width="96">  | Updated         | Mark Ingrem            |
-| plugins/plugin_upgrade_invalid.png  | <img src="images/plugins/plugin_upgrade_invalid.png" width="96">  | Updated         | Mark Ingrem            |
-| plugins/plugin_upgrade_ok.png       | <img src="images/plugins/plugin_upgrade_ok.png" width="96">       | Updated         | Mark Ingrem            |
-| plugins/plugin_upgrade_valid.png    | <img src="images/plugins/plugin_upgrade_valid.png" width="96">    | Updated         | Mark Ingrem            |
-
-| File name                           | Icon                                                              | Status          | Source                 |
-|-------------------------------------|:-----------------------------------------------------------------:|-----------------|------------------------|
-| textures/dark_cloth.png             | <img src="images/textures/dark_cloth.png" width="96">             | Needs an update | Calibre original icon  |
-| textures/dark_wood.png              | <img src="images/textures/dark_wood.png" width="96">              | Needs an update | Calibre original icon  |
-| textures/grey_wash_wall.png         | <img src="images/textures/grey_wash_wall.png" width="96">         | Needs an update | Calibre original icon  |
-| textures/light_wood.png             | <img src="images/textures/light_wood.png" width="96">             | Needs an update | Calibre original icon  |
-| textures/subtle_wood.png            | <img src="images/textures/subtle_wood.png" width="96">            | Needs an update | Calibre original icon  |
+| File name                           | Icon                                                              | Source                 |
+|-------------------------------------|:-----------------------------------------------------------------:|------------------------|
+| plugins/mobileread.png              | <img src="images/plugins/mobileread.png" width="96">              | Mark Ingrem            |
+| plugins/plugin_deprecated.png       | <img src="images/plugins/plugin_deprecated.png" width="96">       | Mark Ingrem            |
+| plugins/plugin_disabled_invalid.png | <img src="images/plugins/plugin_disabled_invalid.png" width="96"> | Mark Ingrem            |
+| plugins/plugin_disabled_ok.png      | <img src="images/plugins/plugin_disabled_ok.png" width="96">      | Mark Ingrem            |
+| plugins/plugin_disabled_valid.png   | <img src="images/plugins/plugin_disabled_valid.png" width="96">   | Mark Ingrem            |
+| plugins/plugin_new.png              | <img src="images/plugins/plugin_new.png" width="96">              | Mark Ingrem            |
+| plugins/plugin_new_invalid.png      | <img src="images/plugins/plugin_new_invalid.png" width="96">      | Mark Ingrem            |
+| plugins/plugin_new_valid.png        | <img src="images/plugins/plugin_new_valid.png" width="96">        | Mark Ingrem            |
+| plugins/plugin_updater.png          | <img src="images/plugins/plugin_updater.png" width="96">          | Mark Ingrem            |
+| plugins/plugin_updater_updates.png  | <img src="images/plugins/plugin_updater_updates.png" width="96">  | Mark Ingrem            |
+| plugins/plugin_upgrade_invalid.png  | <img src="images/plugins/plugin_upgrade_invalid.png" width="96">  | Mark Ingrem            |
+| plugins/plugin_upgrade_ok.png       | <img src="images/plugins/plugin_upgrade_ok.png" width="96">       | Mark Ingrem            |
+| plugins/plugin_upgrade_valid.png    | <img src="images/plugins/plugin_upgrade_valid.png" width="96">    | Mark Ingrem            |

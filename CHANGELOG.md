@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Removed
+
+- Cover grid textures: they were copies of calibre's own, and calibre leaves textures out of icon themes. Calibre shows its own, which look the same.
+- 12 temporary image files that calibre ships by mistake and that are not icons.
+
+### Calibre's original icons
+
+- Accessibility and grammar check, new in calibre, are added as they are and listed in the README as icons to update.
+
 ### New icons drawn in Yaru style
 
 - Beautify (a tulip), bookmarks (the star of Yaru's symbolic icon), bookshelf (detailed like the books of the app icon), cover browser and scroll (neutral, like a Yaru page), with Yaru's palette and shading. They keep calibre's ideas and replace four of calibre's original icons and the old glossy bookmarks star.
