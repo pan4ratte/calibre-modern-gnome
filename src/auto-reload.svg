@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Auto reload. Yaru's view-refresh symbol, drawn like the 256px format-text-* glyphs. -->
+<!-- Auto reload. Yaru's view-refresh symbol, its line 20 px wide, drawn like the 256px format-text-* glyphs. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
-    <linearGradient id="surface" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#d5d5d5"/><stop offset="1" stop-color="#f7f7f7"/></linearGradient>
-    <linearGradient id="blue" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1a7fd4"/><stop offset="1" stop-color="#37a6e6"/></linearGradient>
   </defs>
-  <path d="M208.3 71.8 A98.0 98.0 0 1 0 208.3 184.2 L185.3 168.2 A70.0 70.0 0 1 1 185.3 87.8 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M231.2 55.7 L162.4 103.9 L231.2 129 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M208.3 71.8 A98.0 98.0 0 1 0 208.3 184.2 L185.3 168.2 A70.0 70.0 0 1 1 185.3 87.8 Z" fill="url(#glyph)"/>
-  <path d="M231.2 55.7 L162.4 103.9 L231.2 129 Z" fill="url(#glyph)"/>
+  <path d="M207.08 70.54A97.75 97.75 0 1 0 207.08 185.46L190.9 173.7A77.75 77.75 0 1 1 190.9 82.3Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M209.32 31.17L156.69 83.85C168.35 88.2 180.59 92.25 193.43 96.02C206.17 99.7 218.79 102.97 231.26 105.77A772.83 772.83 0 0 0 221.37 68.08A641.95 641.95 0 0 0 209.32 31.19Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M207.08 70.54A97.75 97.75 0 1 0 207.08 185.46L190.9 173.7A77.75 77.75 0 1 1 190.9 82.3Z" fill="url(#glyph)"/>
+  <path d="M209.32 31.17L156.69 83.85C168.35 88.2 180.59 92.25 193.43 96.02C206.17 99.7 218.79 102.97 231.26 105.77A772.83 772.83 0 0 0 221.37 68.08A641.95 641.95 0 0 0 209.32 31.19Z" fill="url(#glyph)"/>
 </svg>

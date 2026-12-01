@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Undo. Yaru's edit-undo symbol (a U-turn arrow), drawn like the 256px format-text-* glyphs. -->
+<!-- Undo. Yaru's edit-undo symbol (a U-turn arrow), its line 20 px wide, drawn like the 256px format-text-* glyphs. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
-    <linearGradient id="surface" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#d5d5d5"/><stop offset="1" stop-color="#f7f7f7"/></linearGradient>
-    <linearGradient id="blue" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1a7fd4"/><stop offset="1" stop-color="#37a6e6"/></linearGradient>
   </defs>
-  <path d="M99 91 L163 91 A54 54 0 0 1 163 199 L103 199 L103 171 L163 171 A26 26 0 0 0 163 119 L99 119 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M39 105 L107 57 L107 153 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M99 91 L163 91 A54 54 0 0 1 163 199 L103 199 L103 171 L163 171 A26 26 0 0 0 163 119 L99 119 Z" fill="url(#glyph)"/>
-  <path d="M39 105 L107 57 L107 153 Z" fill="url(#glyph)"/>
+  <path d="M93.65 88L162.35 88A55 55 0 0 1 162.35 198L109.85 198L109.85 178L162.35 178A35 35 0 0 0 162.35 108L93.65 108Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M113.34 54.88L113.34 141.12A637.78 637.78 0 0 1 73.26 121.01A760.55 760.55 0 0 1 34.29 98A899.57 899.57 0 0 1 73.27 75.23A744.85 744.85 0 0 1 113.34 54.88Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M93.65 88L162.35 88A55 55 0 0 1 162.35 198L109.85 198L109.85 178L162.35 178A35 35 0 0 0 162.35 108L93.65 108Z" fill="url(#glyph)"/>
+  <path d="M113.34 54.88L113.34 141.12A637.78 637.78 0 0 1 73.26 121.01A760.55 760.55 0 0 1 34.29 98A899.57 899.57 0 0 1 73.27 75.23A744.85 744.85 0 0 1 113.34 54.88Z" fill="url(#glyph)"/>
 </svg>

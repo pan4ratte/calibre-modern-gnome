@@ -179,7 +179,7 @@ Calibre's cover grid textures are not part of the theme: calibre leaves them out
 |--------------------------------|:------------------------------------------------------------:|:--------------------------------------------------------------------------:|-------------------|
 | arrow-down.png                 | <img src="images/arrow-down.png" width="96">                 | <img src="images/arrow-down-for-dark-theme.png" width="96">                | Mark Ingrem       |
 | arrow-up.png                   | <img src="images/arrow-up.png" width="96">                   | <img src="images/arrow-up-for-dark-theme.png" width="96">                  | Mark Ingrem       |
-| auto-reload.png                | <img src="images/auto-reload.png" width="96">                | <img src="images/auto-reload-for-dark-theme.png" width="96">               | Mark Ingrem       |
+| auto-reload.png                | <img src="images/auto-reload.png" width="96">                | <img src="images/auto-reload-for-dark-theme.png" width="96">               | Yaru (customized) |
 | auto-scroll.png                | <img src="images/auto-scroll.png" width="96">                | <img src="images/auto-scroll-for-dark-theme.png" width="96">               | Mark Ingrem       |
 | auto_author_sort.png           | <img src="images/auto_author_sort.png" width="96">           | <img src="images/auto_author_sort-for-dark-theme.png" width="96">          | Mark Ingrem       |
 | back.png                       | <img src="images/back.png" width="96">                       | <img src="images/back-for-dark-theme.png" width="96">                      | Mark Ingrem       |
@@ -194,8 +194,8 @@ Calibre's cover grid textures are not part of the theme: calibre leaves them out
 | diff.png                       | <img src="images/diff.png" width="96">                       | <img src="images/diff-for-dark-theme.png" width="96">                      | Mark Ingrem       |
 | document-split.png             | <img src="images/document-split.png" width="96">             | <img src="images/document-split-for-dark-theme.png" width="96">            | Mark Ingrem       |
 | edit-clear.png                 | <img src="images/edit-clear.png" width="96">                 | <img src="images/edit-clear-for-dark-theme.png" width="96">                | Mark Ingrem       |
-| edit-redo.png                  | <img src="images/edit-redo.png" width="96">                  | <img src="images/edit-redo-for-dark-theme.png" width="96">                 | Mark Ingrem       |
-| edit-undo.png                  | <img src="images/edit-undo.png" width="96">                  | <img src="images/edit-undo-for-dark-theme.png" width="96">                 | Mark Ingrem       |
+| edit-redo.png                  | <img src="images/edit-redo.png" width="96">                  | <img src="images/edit-redo-for-dark-theme.png" width="96">                 | Yaru (customized) |
+| edit-undo.png                  | <img src="images/edit-undo.png" width="96">                  | <img src="images/edit-undo-for-dark-theme.png" width="96">                 | Yaru (customized) |
 | filter.png                     | <img src="images/filter.png" width="96">                     | <img src="images/filter-for-dark-theme.png" width="96">                    | Mark Ingrem       |
 | font_size_larger.png           | <img src="images/font_size_larger.png" width="96">           | <img src="images/font_size_larger-for-dark-theme.png" width="96">          | Yaru (customized) |
 | font_size_smaller.png          | <img src="images/font_size_smaller.png" width="96">          | <img src="images/font_size_smaller-for-dark-theme.png" width="96">         | Yaru (customized) |
@@ -231,7 +231,7 @@ Calibre's cover grid textures are not part of the theme: calibre leaves them out
 | next.png                       | <img src="images/next.png" width="96">                       | <img src="images/next-for-dark-theme.png" width="96">                      | Mark Ingrem       |
 | notes.png                      | <img src="images/notes.png" width="96">                      | <img src="images/notes-for-dark-theme.png" width="96">                     | Yaru (customized) |
 | ok.png                         | <img src="images/ok.png" width="96">                         | <img src="images/ok-for-dark-theme.png" width="96">                        | Mark Ingrem       |
-| page.png                       | <img src="images/page.png" width="96">                       | <img src="images/page-for-dark-theme.png" width="96">                      | Mark Ingrem       |
+| page.png                       | <img src="images/page.png" width="96">                       | <img src="images/page-for-dark-theme.png" width="96">                      | Yaru (customized) |
 | plus.png                       | <img src="images/plus.png" width="96">                       | <img src="images/plus-for-dark-theme.png" width="96">                      | Mark Ingrem       |
 | plusplus.png                   | <img src="images/plusplus.png" width="96">                   | <img src="images/plusplus-for-dark-theme.png" width="96">                  | Mark Ingrem       |
 | polish.png                     | <img src="images/polish.png" width="96">                     | <img src="images/polish-for-dark-theme.png" width="96">                    | Mark Ingrem       |
@@ -240,7 +240,7 @@ Calibre's cover grid textures are not part of the theme: calibre leaves them out
 | random.png                     | <img src="images/random.png" width="96">                     | <img src="images/random-for-dark-theme.png" width="96">                    | Yaru (customized) |
 | reference.png                  | <img src="images/reference.png" width="96">                  | <img src="images/reference-for-dark-theme.png" width="96">                 | Mark Ingrem       |
 | resize.png                     | <img src="images/resize.png" width="96">                     | <img src="images/resize-for-dark-theme.png" width="96">                    | Mark Ingrem       |
-| rotate-right.png               | <img src="images/rotate-right.png" width="96">               | <img src="images/rotate-right-for-dark-theme.png" width="96">              | Mark Ingrem       |
+| rotate-right.png               | <img src="images/rotate-right.png" width="96">               | <img src="images/rotate-right-for-dark-theme.png" width="96">              | Yaru (customized) |
 | search_copy_saved.png          | <img src="images/search_copy_saved.png" width="96">          | <img src="images/search_copy_saved-for-dark-theme.png" width="96">         | Mark Ingrem       |
 | send.png                       | <img src="images/send.png" width="96">                       | <img src="images/send-for-dark-theme.png" width="96">                      | Yaru (customized) |
 | smarten-punctuation.png        | <img src="images/smarten-punctuation.png" width="96">        | <img src="images/smarten-punctuation-for-dark-theme.png" width="96">       | Mark Ingrem       |
@@ -253,7 +253,7 @@ Calibre's cover grid textures are not part of the theme: calibre leaves them out
 | sync-right.png                 | <img src="images/sync-right.png" width="96">                 | <img src="images/sync-right-for-dark-theme.png" width="96">                | Mark Ingrem       |
 | toc.png                        | <img src="images/toc.png" width="96">                        | <img src="images/toc-for-dark-theme.png" width="96">                       | Yaru (customized) |
 | unpack-book.png                | <img src="images/unpack-book.png" width="96">                | <img src="images/unpack-book-for-dark-theme.png" width="96">               | Mark Ingrem       |
-| view-refresh.png               | <img src="images/view-refresh.png" width="96">               | <img src="images/view-refresh-for-dark-theme.png" width="96">              | Mark Ingrem       |
+| view-refresh.png               | <img src="images/view-refresh.png" width="96">               | <img src="images/view-refresh-for-dark-theme.png" width="96">              | Yaru (customized) |
 | width.png                      | <img src="images/width.png" width="96">                      | <img src="images/width-for-dark-theme.png" width="96">                     | Mark Ingrem       |
 
 ### Icons in subfolders

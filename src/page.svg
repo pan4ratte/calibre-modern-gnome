@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Full screen and main window. The two arrows to the corners of Yaru's view-fullscreen symbol, as in Lucide's maximize-2, drawn like the 256px format-text-* glyphs. -->
+<!-- Full screen and main window. Yaru's view-fullscreen symbol (two arrows to the corners), its lines 20 px wide and cut flat, drawn like the 256px format-text-* glyphs. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
   </defs>
-  <path d="M140 28H228V116H202V72.38L155.19 119.19L136.81 100.81L183.62 54H140Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M116.00 228.00L28.00 228.00L28.00 140.00L54.00 140.00L54.00 183.62L100.81 136.81L119.19 155.19L72.38 202.00L116.00 202.00Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M140 28H228V116H202V72.38L155.19 119.19L136.81 100.81L183.62 54H140Z" fill="url(#glyph)"/>
-  <path d="M116.00 228.00L28.00 228.00L28.00 140.00L54.00 140.00L54.00 183.62L100.81 136.81L119.19 155.19L72.38 202.00L116.00 202.00Z" fill="url(#glyph)"/>
+  <path d="M154 30H226V102H206V64.14L150.07 120.07L135.93 105.93L191.86 50H154Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M102 226L30 226L30 154L50 154L50 191.86L105.93 135.93L120.07 150.07L64.14 206L102 206Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M154 30H226V102H206V64.14L150.07 120.07L135.93 105.93L191.86 50H154Z" fill="url(#glyph)"/>
+  <path d="M102 226L30 226L30 154L50 154L50 191.86L105.93 135.93L120.07 150.07L64.14 206L102 206Z" fill="url(#glyph)"/>
 </svg>
