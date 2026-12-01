@@ -70,9 +70,12 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 | add_book.png              | <img src="images/add_book.png" width="96">              | Yaru-Blue (customized) |
 | ai.png                    | <img src="images/ai.png" width="96">                    | Mark Ingrem            |
 | apple-touch-icon.png      | <img src="images/apple-touch-icon.png" width="96">      | Mark Ingrem            |
+| beautify.png              | <img src="images/beautify.png" width="96">              | Mark Ingrem            |
 | blank.png                 | <img src="images/blank.png" width="96">                 | Calibre original icon  |
 | book.png                  | <img src="images/book.png" width="96">                  | Yaru-Blue (customized) |
+| bookmarks.png             | <img src="images/bookmarks.png" width="96">             | Mark Ingrem            |
 | books_in_series.png       | <img src="images/books_in_series.png" width="96">       | Mark Ingrem            |
+| bookshelf.png             | <img src="images/bookshelf.png" width="96">             | Mark Ingrem            |
 | calibre.png               | <img src="images/calibre.png" width="96">               | Mark Ingrem            |
 | character-set.png         | <img src="images/character-set.png" width="96">         | Yaru-Blue              |
 | code.png                  | <img src="images/code.png" width="96">                  | Yaru-Blue              |
@@ -82,6 +85,7 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 | connect_share_on.png      | <img src="images/connect_share_on.png" width="96">      | Yaru-Blue              |
 | context_menu.png          | <img src="images/context_menu.png" width="96">          | Yaru-Blue              |
 | convert.png               | <img src="images/convert.png" width="96">               | Yaru-Blue              |
+| cover_flow.png            | <img src="images/cover_flow.png" width="96">            | Mark Ingrem            |
 | dialog_error.png          | <img src="images/dialog_error.png" width="96">          | Yaru-Blue              |
 | dialog_information.png    | <img src="images/dialog_information.png" width="96">    | Yaru-Blue              |
 | dialog_question.png       | <img src="images/dialog_question.png" width="96">       | Yaru-Blue              |
@@ -141,12 +145,14 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 | print-preview.png         | <img src="images/print-preview.png" width="96">         | Yaru-Blue              |
 | print.png                 | <img src="images/print.png" width="96">                 | Yaru-Blue              |
 | publisher.png             | <img src="images/publisher.png" width="96">             | Mark Ingrem            |
+| rating.png                | <img src="images/rating.png" width="96">                | Mark Ingrem            |
 | reader.png                | <img src="images/reader.png" width="96">                | Yaru-Blue              |
 | remove_books.png          | <img src="images/remove_books.png" width="96">          | Yaru-Blue              |
 | reports.png               | <img src="images/reports.png" width="96">               | Yaru-Blue              |
 | restart.png               | <img src="images/restart.png" width="96">               | Yaru-Blue              |
 | save.png                  | <img src="images/save.png" width="96">                  | Yaru-Blue              |
 | scheduler.png             | <img src="images/scheduler.png" width="96">             | Yaru-Blue              |
+| scroll.png                | <img src="images/scroll.png" width="96">                | Mark Ingrem            |
 | sd.png                    | <img src="images/sd.png" width="96">                    | Yaru-Blue              |
 | search.png                | <img src="images/search.png" width="96">                | Yaru-Blue              |
 | search_add_saved.png      | <img src="images/search_add_saved.png" width="96">      | Yaru-Blue              |
@@ -242,13 +248,9 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 
 | File name                    | Icon                                                       | Source                |
 |------------------------------|:----------------------------------------------------------:|-----------------------|
-| beautify.png                 | <img src="images/beautify.png" width="96">                 | Calibre original icon |
-| bookmarks.svg                | <img src="images/bookmarks.svg" width="96">                | Yaru-Blue             |
-| bookshelf.png                | <img src="images/bookshelf.png" width="96">                | Calibre original icon |
 | catalog.png                  | <img src="images/catalog.png" width="96">                  | Calibre original icon |
 | compress-image.png           | <img src="images/compress-image.png" width="96">           | Calibre original icon |
 | copy-to-library.png          | <img src="images/copy-to-library.png" width="96">          | Calibre original icon |
-| cover_flow.png               | <img src="images/cover_flow.png" width="96">               | Calibre original icon |
 | cyoa.png                     | <img src="images/cyoa.png" width="96">                     | Calibre original icon |
 | default_cover.png            | <img src="images/default_cover.png" width="96">            | Calibre original icon |
 | metadata.png                 | <img src="images/metadata.png" width="96">                 | Calibre original icon |
@@ -257,10 +259,8 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 | page.svg                     | <img src="images/page.svg" width="96">                     | ???                   |
 | polish.png                   | <img src="images/polish.png" width="96">                   | Calibre original icon |
 | random.png                   | <img src="images/random.png" width="96">                   | Calibre original icon |
-| rating.png                   | <img src="images/rating.png" width="96">                   | Yaru-Blue             |
 | reference.png                | <img src="images/reference.png" width="96">                | Calibre original icon |
 | scene-divider.png            | <img src="images/scene-divider.png" width="96">            | Calibre original icon |
-| scroll.png                   | <img src="images/scroll.png" width="96">                   | Calibre original icon |
 | search_copy_saved.png        | <img src="images/search_copy_saved.png" width="96">        | Calibre original icon |
 | send.png                     | <img src="images/send.png" width="96">                     | Calibre original icon |
 | subset-fonts.png             | <img src="images/subset-fonts.png" width="96">             | Calibre original icon |

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Beautify. calibre's tulip in Yaru Orange 02-04 and Green 01-03, built like Yaru's app icons: each petal and leaf has its own shadows and rims. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="ys1" x="-0.1" y="-0.1" width="1.2" height="1.2"><feGaussianBlur stdDeviation="1.12"/></filter>
+    <filter id="ys2" x="-0.3" y="-0.3" width="1.6" height="1.6"><feGaussianBlur stdDeviation="4.48"/></filter>
+    <linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="0" y1="150" x2="0" y2="248"><stop offset="0" stop-color="#28851e"/><stop offset="1" stop-color="#46a926"/></linearGradient>
+    <linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="0" y1="150" x2="0" y2="246"><stop offset="0" stop-color="#46a926"/><stop offset="1" stop-color="#76c22b"/></linearGradient>
+    <linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="0" y1="12" x2="0" y2="120"><stop offset="0" stop-color="#fb7c38"/><stop offset="1" stop-color="#fda463"/></linearGradient>
+    <linearGradient id="g4" gradientUnits="userSpaceOnUse" x1="0" y1="26" x2="0" y2="156"><stop offset="0" stop-color="#f34f17"/><stop offset="1" stop-color="#fb7c38"/></linearGradient>
+    <mask id="mt5" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M128 140H128A7 7 0 0 1 135 147V241A7 7 0 0 1 128 248H128A7 7 0 0 1 121 241V147A7 7 0 0 1 128 140Z" fill="#fff"/><path d="M128 140H128A7 7 0 0 1 135 147V241A7 7 0 0 1 128 248H128A7 7 0 0 1 121 241V147A7 7 0 0 1 128 140Z" transform="translate(0 2)" fill="#000"/></mask>
+    <mask id="mb5" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M128 140H128A7 7 0 0 1 135 147V241A7 7 0 0 1 128 248H128A7 7 0 0 1 121 241V147A7 7 0 0 1 128 140Z" fill="#fff"/><path d="M128 140H128A7 7 0 0 1 135 147V241A7 7 0 0 1 128 248H128A7 7 0 0 1 121 241V147A7 7 0 0 1 128 140Z" transform="translate(0 -2)" fill="#000"/></mask>
+    <mask id="mt6" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M128 248C98 246 64 228 46 180C90 186 122 210 128 248Z" fill="#fff"/><path d="M128 248C98 246 64 228 46 180C90 186 122 210 128 248Z" transform="translate(0 2)" fill="#000"/></mask>
+    <mask id="mb6" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M128 248C98 246 64 228 46 180C90 186 122 210 128 248Z" fill="#fff"/><path d="M128 248C98 246 64 228 46 180C90 186 122 210 128 248Z" transform="translate(0 -2)" fill="#000"/></mask>
+    <mask id="mt7" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M128 248C128 206 162 168 214 152C214 200 182 244 128 248Z" fill="#fff"/><path d="M128 248C128 206 162 168 214 152C214 200 182 244 128 248Z" transform="translate(0 2)" fill="#000"/></mask>
+    <mask id="mb7" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M128 248C128 206 162 168 214 152C214 200 182 244 128 248Z" fill="#fff"/><path d="M128 248C128 206 162 168 214 152C214 200 182 244 128 248Z" transform="translate(0 -2)" fill="#000"/></mask>
+    <mask id="mt8" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M128 10C158 32 174 62 174 100L128 132L82 100C82 62 98 32 128 10Z" fill="#fff"/><path d="M128 10C158 32 174 62 174 100L128 132L82 100C82 62 98 32 128 10Z" transform="translate(0 2)" fill="#000"/></mask>
+    <mask id="mb8" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M128 10C158 32 174 62 174 100L128 132L82 100C82 62 98 32 128 10Z" fill="#fff"/><path d="M128 10C158 32 174 62 174 100L128 132L82 100C82 62 98 32 128 10Z" transform="translate(0 -2)" fill="#000"/></mask>
+    <mask id="mt9" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M74 24C108 40 142 76 142 120C142 142 136 158 128 158C86 158 54 132 54 94C54 66 62 44 74 24Z" fill="#fff"/><path d="M74 24C108 40 142 76 142 120C142 142 136 158 128 158C86 158 54 132 54 94C54 66 62 44 74 24Z" transform="translate(0 2)" fill="#000"/></mask>
+    <mask id="mb9" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M74 24C108 40 142 76 142 120C142 142 136 158 128 158C86 158 54 132 54 94C54 66 62 44 74 24Z" fill="#fff"/><path d="M74 24C108 40 142 76 142 120C142 142 136 158 128 158C86 158 54 132 54 94C54 66 62 44 74 24Z" transform="translate(0 -2)" fill="#000"/></mask>
+    <mask id="mt10" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M182 24C148 40 114 76 114 120C114 142 120 158 128 158C170 158 202 132 202 94C202 66 194 44 182 24Z" fill="#fff"/><path d="M182 24C148 40 114 76 114 120C114 142 120 158 128 158C170 158 202 132 202 94C202 66 194 44 182 24Z" transform="translate(0 2)" fill="#000"/></mask>
+    <mask id="mb10" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M182 24C148 40 114 76 114 120C114 142 120 158 128 158C170 158 202 132 202 94C202 66 194 44 182 24Z" fill="#fff"/><path d="M182 24C148 40 114 76 114 120C114 142 120 158 128 158C170 158 202 132 202 94C202 66 194 44 182 24Z" transform="translate(0 -2)" fill="#000"/></mask>
+  </defs>
+  <path d="M128 140H128A7 7 0 0 1 135 147V241A7 7 0 0 1 128 248H128A7 7 0 0 1 121 241V147A7 7 0 0 1 128 140Z" transform="translate(0 1)" fill="#000" opacity="0.1" filter="url(#ys1)"/>
+  <path d="M128 140H128A7 7 0 0 1 135 147V241A7 7 0 0 1 128 248H128A7 7 0 0 1 121 241V147A7 7 0 0 1 128 140Z" transform="translate(0 1)" fill="#000" opacity="0.2" filter="url(#ys2)"/>
+  <path d="M128 140H128A7 7 0 0 1 135 147V241A7 7 0 0 1 128 248H128A7 7 0 0 1 121 241V147A7 7 0 0 1 128 140Z" fill="url(#g1)"/>
+  <g mask="url(#mt5)"><path d="M128 140H128A7 7 0 0 1 135 147V241A7 7 0 0 1 128 248H128A7 7 0 0 1 121 241V147A7 7 0 0 1 128 140Z" fill="#fff" opacity="0.3"/></g>
+  <g mask="url(#mb5)"><path d="M128 140H128A7 7 0 0 1 135 147V241A7 7 0 0 1 128 248H128A7 7 0 0 1 121 241V147A7 7 0 0 1 128 140Z" fill="#000" opacity="0.2"/></g>
+  <path d="M128 248C98 246 64 228 46 180C90 186 122 210 128 248Z" transform="translate(0 1)" fill="#000" opacity="0.1" filter="url(#ys1)"/>
+  <path d="M128 248C98 246 64 228 46 180C90 186 122 210 128 248Z" transform="translate(0 1)" fill="#000" opacity="0.2" filter="url(#ys2)"/>
+  <path d="M128 248C98 246 64 228 46 180C90 186 122 210 128 248Z" fill="url(#g2)"/>
+  <path d="M128 248C98 246 64 228 46 180C70 200 100 222 128 248Z" fill="#000" fill-opacity="0.1"/>
+  <g mask="url(#mt6)"><path d="M128 248C98 246 64 228 46 180C90 186 122 210 128 248Z" fill="#fff" opacity="0.3"/></g>
+  <g mask="url(#mb6)"><path d="M128 248C98 246 64 228 46 180C90 186 122 210 128 248Z" fill="#000" opacity="0.2"/></g>
+  <path d="M128 248C128 206 162 168 214 152C214 200 182 244 128 248Z" transform="translate(0 1)" fill="#000" opacity="0.1" filter="url(#ys1)"/>
+  <path d="M128 248C128 206 162 168 214 152C214 200 182 244 128 248Z" transform="translate(0 1)" fill="#000" opacity="0.2" filter="url(#ys2)"/>
+  <path d="M128 248C128 206 162 168 214 152C214 200 182 244 128 248Z" fill="url(#g2)"/>
+  <path d="M128 248C150 214 178 180 214 152C214 200 182 244 128 248Z" fill="#000" fill-opacity="0.1"/>
+  <g mask="url(#mt7)"><path d="M128 248C128 206 162 168 214 152C214 200 182 244 128 248Z" fill="#fff" opacity="0.3"/></g>
+  <g mask="url(#mb7)"><path d="M128 248C128 206 162 168 214 152C214 200 182 244 128 248Z" fill="#000" opacity="0.2"/></g>
+  <path d="M128 10C158 32 174 62 174 100L128 132L82 100C82 62 98 32 128 10Z" transform="translate(0 1)" fill="#000" opacity="0.1" filter="url(#ys1)"/>
+  <path d="M128 10C158 32 174 62 174 100L128 132L82 100C82 62 98 32 128 10Z" transform="translate(0 1)" fill="#000" opacity="0.2" filter="url(#ys2)"/>
+  <path d="M128 10C158 32 174 62 174 100L128 132L82 100C82 62 98 32 128 10Z" fill="url(#g3)"/>
+  <g mask="url(#mt8)"><path d="M128 10C158 32 174 62 174 100L128 132L82 100C82 62 98 32 128 10Z" fill="#fff" opacity="0.3"/></g>
+  <g mask="url(#mb8)"><path d="M128 10C158 32 174 62 174 100L128 132L82 100C82 62 98 32 128 10Z" fill="#000" opacity="0.2"/></g>
+  <path d="M74 24C108 40 142 76 142 120C142 142 136 158 128 158C86 158 54 132 54 94C54 66 62 44 74 24Z" transform="translate(0 1)" fill="#000" opacity="0.1" filter="url(#ys1)"/>
+  <path d="M74 24C108 40 142 76 142 120C142 142 136 158 128 158C86 158 54 132 54 94C54 66 62 44 74 24Z" transform="translate(0 1)" fill="#000" opacity="0.2" filter="url(#ys2)"/>
+  <path d="M74 24C108 40 142 76 142 120C142 142 136 158 128 158C86 158 54 132 54 94C54 66 62 44 74 24Z" fill="url(#g4)"/>
+  <g mask="url(#mt9)"><path d="M74 24C108 40 142 76 142 120C142 142 136 158 128 158C86 158 54 132 54 94C54 66 62 44 74 24Z" fill="#fff" opacity="0.3"/></g>
+  <g mask="url(#mb9)"><path d="M74 24C108 40 142 76 142 120C142 142 136 158 128 158C86 158 54 132 54 94C54 66 62 44 74 24Z" fill="#000" opacity="0.2"/></g>
+  <path d="M182 24C148 40 114 76 114 120C114 142 120 158 128 158C170 158 202 132 202 94C202 66 194 44 182 24Z" transform="translate(0 1)" fill="#000" opacity="0.1" filter="url(#ys1)"/>
+  <path d="M182 24C148 40 114 76 114 120C114 142 120 158 128 158C170 158 202 132 202 94C202 66 194 44 182 24Z" transform="translate(0 1)" fill="#000" opacity="0.2" filter="url(#ys2)"/>
+  <path d="M182 24C148 40 114 76 114 120C114 142 120 158 128 158C170 158 202 132 202 94C202 66 194 44 182 24Z" fill="url(#g4)"/>
+  <g mask="url(#mt10)"><path d="M182 24C148 40 114 76 114 120C114 142 120 158 128 158C170 158 202 132 202 94C202 66 194 44 182 24Z" fill="#fff" opacity="0.3"/></g>
+  <g mask="url(#mb10)"><path d="M182 24C148 40 114 76 114 120C114 142 120 158 128 158C170 158 202 132 202 94C202 66 194 44 182 24Z" fill="#000" opacity="0.2"/></g>
+</svg>

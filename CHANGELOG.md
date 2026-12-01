@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### New icons drawn in Yaru style
+
+- Beautify (a tulip), bookmarks (the star of Yaru's symbolic icon), bookshelf (detailed like the books of the app icon), cover browser and scroll (neutral, like a Yaru page), with Yaru's palette and shading. They keep calibre's ideas and replace four of calibre's original icons and the old glossy bookmarks star.
+- Rating: the same star as bookmarks, instead of another glossy star.
+
 ## 1.2.0 (2026-11-29)
 
 53 more calibre icons are replaced: 45 drawn by me, 7 customized Yaru-Blue icons and 1 from Yaru-Blue. 10 of them have light versions for dark mode. The README now also lists the icons in calibre's subfolders (devices, file types, plugins and cover grid textures), and all of them except the textures are updated. 30 icons are left to update.

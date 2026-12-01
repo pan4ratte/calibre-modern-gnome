@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Cover browser. calibre's row of covers: the theme's blue book (Yaru's accessories-dictionary with the serif A) between two books turned to it, in Yaru Orange 02-03 and Green 01-02; their spine, title and lines follow the perspective of the covers; shadows and rims as in Yaru's app icons. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="ys1" x="-0.3" y="-0.3" width="1.6" height="1.6"><feGaussianBlur stdDeviation="1.12"/></filter>
+    <filter id="ys2" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="4.48"/></filter>
+    <linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="0" y1="52" x2="0" y2="204"><stop offset="0" stop-color="#f34f17"/><stop offset="1" stop-color="#fb7c38"/></linearGradient>
+    <mask id="mt2" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M10.00 59.92Q10.00 54.00 16.07 55.40L88.00 71.98L88.00 184.02L16.07 200.60Q10.00 202.00 10.00 196.08Z" fill="#fff"/><path d="M10.00 59.92Q10.00 54.00 16.07 55.40L88.00 71.98L88.00 184.02L16.07 200.60Q10.00 202.00 10.00 196.08Z" transform="translate(0 2)" fill="#000"/></mask>
+    <mask id="mb2" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M10.00 59.92Q10.00 54.00 16.07 55.40L88.00 71.98L88.00 184.02L16.07 200.60Q10.00 202.00 10.00 196.08Z" fill="#fff"/><path d="M10.00 59.92Q10.00 54.00 16.07 55.40L88.00 71.98L88.00 184.02L16.07 200.60Q10.00 202.00 10.00 196.08Z" transform="translate(0 -2)" fill="#000"/></mask>
+    <linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="0" y1="52" x2="0" y2="204"><stop offset="0" stop-color="#28851e"/><stop offset="1" stop-color="#46a926"/></linearGradient>
+    <mask id="mt4" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M246.00 59.92Q246.00 54.00 239.93 55.40L168.00 71.98L168.00 184.02L239.93 200.60Q246.00 202.00 246.00 196.08Z" fill="#fff"/><path d="M246.00 59.92Q246.00 54.00 239.93 55.40L168.00 71.98L168.00 184.02L239.93 200.60Q246.00 202.00 246.00 196.08Z" transform="translate(0 2)" fill="#000"/></mask>
+    <mask id="mb4" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M246.00 59.92Q246.00 54.00 239.93 55.40L168.00 71.98L168.00 184.02L239.93 200.60Q246.00 202.00 246.00 196.08Z" fill="#fff"/><path d="M246.00 59.92Q246.00 54.00 239.93 55.40L168.00 71.98L168.00 184.02L239.93 200.60Q246.00 202.00 246.00 196.08Z" transform="translate(0 -2)" fill="#000"/></mask>
+    <filter style="color-interpolation-filters:sRGB" id="p-filter4346" x="-0.014454287" width="1.0289086" y="-0.011357288" height="1.0227146">
+      <feGaussianBlur stdDeviation="2.120027" id="p-feGaussianBlur4348" />
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="p-filter4380" x="-0.057817147" width="1.1156343" y="-0.045429151" height="1.0908583">
+      <feGaussianBlur stdDeviation="8.4801079" id="p-feGaussianBlur4382" />
+    </filter>
+    <linearGradient id="p-linearGradient13996">
+      <stop style="stop-color:#1463a5;stop-opacity:1" offset="0" id="p-stop13992" />
+      <stop style="stop-color:#1a7fd4;stop-opacity:1" offset="1" id="p-stop13994" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" y2="169.65668" x2="4.4137931" y1="386.29544" x1="494.34482" id="p-linearGradient4226" xlink:href="#p-linearGradient13996" gradientTransform="matrix(0,-0.453125,-0.45311204,0,277.957,268)" />
+  </defs>
+  <path d="M10.00 59.92Q10.00 54.00 16.07 55.40L88.00 71.98L88.00 184.02L16.07 200.60Q10.00 202.00 10.00 196.08Z" transform="translate(0 1)" fill="#000" opacity="0.1" filter="url(#ys1)"/>
+  <path d="M10.00 59.92Q10.00 54.00 16.07 55.40L88.00 71.98L88.00 184.02L16.07 200.60Q10.00 202.00 10.00 196.08Z" transform="translate(0 1)" fill="#000" opacity="0.2" filter="url(#ys2)"/>
+  <path d="M10.00 59.92Q10.00 54.00 16.07 55.40L88.00 71.98L88.00 184.02L16.07 200.60Q10.00 202.00 10.00 196.08Z" fill="url(#g1)"/>
+  <path d="M10.00 59.92Q10.00 54.00 16.07 55.40L23.80 57.18L23.80 198.82L16.07 200.60Q10.00 202.00 10.00 196.08Z" fill="#000" fill-opacity="0.15"/>
+  <path d="M33.85 81.42L81.33 88.86L81.33 100.37L33.85 95.12Z" fill="#fff" fill-opacity="0.75"/>
+  <path d="M44.08 104.19L73.62 106.64L73.62 112.57L44.08 110.80Z" fill="#fff" fill-opacity="0.5"/>
+  <path d="M44.08 170.33L73.62 165.97L73.62 171.91L44.08 176.95Z" fill="#fff" fill-opacity="0.5"/>
+  <g mask="url(#mt2)"><path d="M10.00 59.92Q10.00 54.00 16.07 55.40L88.00 71.98L88.00 184.02L16.07 200.60Q10.00 202.00 10.00 196.08Z" fill="#fff" opacity="0.3"/></g>
+  <g mask="url(#mb2)"><path d="M10.00 59.92Q10.00 54.00 16.07 55.40L88.00 71.98L88.00 184.02L16.07 200.60Q10.00 202.00 10.00 196.08Z" fill="#000" opacity="0.2"/></g>
+  <path d="M246.00 59.92Q246.00 54.00 239.93 55.40L168.00 71.98L168.00 184.02L239.93 200.60Q246.00 202.00 246.00 196.08Z" transform="translate(0 1)" fill="#000" opacity="0.1" filter="url(#ys1)"/>
+  <path d="M246.00 59.92Q246.00 54.00 239.93 55.40L168.00 71.98L168.00 184.02L239.93 200.60Q246.00 202.00 246.00 196.08Z" transform="translate(0 1)" fill="#000" opacity="0.2" filter="url(#ys2)"/>
+  <path d="M246.00 59.92Q246.00 54.00 239.93 55.40L168.00 71.98L168.00 184.02L239.93 200.60Q246.00 202.00 246.00 196.08Z" fill="url(#g3)"/>
+  <path d="M235.05 79.40L183.72 87.44L183.72 99.37L235.05 93.69Z" fill="#fff" fill-opacity="0.75"/>
+  <path d="M223.93 103.19L192.01 105.84L192.01 112.00L223.93 110.08Z" fill="#fff" fill-opacity="0.5"/>
+  <path d="M223.93 172.10L192.01 167.39L192.01 173.55L223.93 179.00Z" fill="#fff" fill-opacity="0.5"/>
+  <g mask="url(#mt4)"><path d="M246.00 59.92Q246.00 54.00 239.93 55.40L168.00 71.98L168.00 184.02L239.93 200.60Q246.00 202.00 246.00 196.08Z" fill="#fff" opacity="0.3"/></g>
+  <g mask="url(#mb4)"><path d="M246.00 59.92Q246.00 54.00 239.93 55.40L168.00 71.98L168.00 184.02L239.93 200.60Q246.00 202.00 246.00 196.08Z" fill="#000" opacity="0.2"/></g>
+  <g transform="translate(128 128) scale(0.75) translate(-128 -128)"><g transform="translate(-24 -28)">
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;filter:url(#p-filter4346)" d="M 189.84323,74 C 119.24979,74 111.65402,81.250835 112,151.98706 V 298 444.01294 C 111.65402,514.74917 119.24979,522 189.84323,522 H 386.15677 C 456.75021,522 462.16345,514.72616 464,444.01294 V 298 151.98706 C 464,81.249993 456.75021,74 386.15677,74 Z" id="p-rect4158-9" transform="matrix(0.5,0,0,0.5,8,8)" />
+    <path id="p-path4350" d="M 189.84323,74 C 119.24979,74 111.65402,81.250835 112,151.98706 V 298 444.01294 C 111.65402,514.74917 119.24979,522 189.84323,522 H 386.15677 C 456.75021,522 464,514.75001 464,444.01294 V 298 151.98706 C 464,81.249993 456.75021,74 386.15677,74 Z" style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;filter:url(#p-filter4380)" transform="matrix(0.5,0,0,0.5,8,8)" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:url(#p-linearGradient4226);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" d="m 201.07298,44 c 35.29673,0 39.09461,3.625418 38.92162,38.99353 V 156 229.00647 C 240.16759,264.37459 236.36971,268 201.07298,268 H 102.91622 C 67.619504,268 63.994604,264.375 63.994604,229.00647 V 156 82.99353 C 63.994604,47.624997 67.619504,44 102.91622,44 Z" id="p-rect4158" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.03;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" d="M 239.99414,216.00586 188,268 h 13.07227 c 35.29673,0 39.09486,-3.62602 38.92187,-38.99414 z" id="p-rect4158-6" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.3;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" d="M 102.92188,44 C 67.625152,44 63.82701,47.626029 64,82.994141 v 2 C 63.82701,49.626029 67.625152,46 102.92188,46 h 98.15624 C 236.37485,46 240,49.625608 240,84.994141 v -2 C 240,47.625608 236.37485,44 201.07812,44 Z" id="p-path931" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.2;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" d="m 102.92728,268 c -35.296731,0 -39.094875,-3.62603 -38.921885,-38.99414 v -2 C 63.832405,262.37397 67.630549,266 102.92728,266 h 98.15624 c 35.29673,0 38.92188,-3.62561 38.92188,-38.99414 v 2 C 240.0054,264.37439 236.38025,268 201.08352,268 Z" id="p-path931-8" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.03;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" d="m 152,44 v 224 h 49.07227 c 35.29673,0 39.09486,-3.62602 38.92187,-38.99414 V 156 82.994141 C 240.16713,47.626029 236.369,44 201.07227,44 Z" id="p-rect4158-3" />
+    <path style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.03;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" d="m 63.994141,156 v 73.00586 C 63.994141,264.37439 67.6193,268 102.91602,268 h 98.15625 c 35.29673,0 39.09486,-3.62602 38.92187,-38.99414 V 156 Z" id="p-rect4158-8" />
+    <path style="opacity:0.15;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" d="M 96 44.070312 C 67.165835 44.669962 63.994141 50.099732 63.994141 82.994141 L 63.994141 156 L 63.994141 229.00586 C 63.994141 261.90027 67.165835 267.33004 96 267.92969 L 96 44.070312 z " id="p-rect17355" />
+    <path id="letter" d="M 112.58098,112.07311 92.8475,164.07338 H 88 v 3.99999 h 13.99986 v -3.99999 h -4.48214 l 4.67576,-12.00839 H 125.395 l 4.67022,12.00839 H 124.01 v 3.99999 h 20.0825 v -3.99999 h -5.54 l -19.73902,-52.00027 z m 1.21326,9.0025 10.21576,27.00612 h -20.25978 z" transform="matrix(1.19643 0 0 1.19643 44.716 43.613)" fill="#aee3f8"/>
+  </g></g>
+</svg>
