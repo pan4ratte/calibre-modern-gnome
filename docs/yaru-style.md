@@ -116,9 +116,10 @@ The single book (`book`) and icons built on it (`similar`, `add_book`). Working 
 
 Mimetype icons for e-book formats, in `images/mimetypes/`. Working examples: `src/mimetypes/`.
 
-- **Yaru's own icon first.** EPUB is Yaru's `application-epub+zip`. The one exception is MOBI, which the user chose to draw with the other Amazon formats.
+- **Yaru's own icon first.** The one exception is MOBI, which the user chose to draw with the other Amazon formats.
+- **Every page has the folded corner**, agreed with the user; only archives (RAR, ZIP, CBR, CBZ) keep Yaru's plain card. Yaru draws `application-epub+zip` without it, so EPUB is Yaru's drawing with the corner of `application-pdf` (its shapes, folds and shadows), and the e 18 px lower, clear of the fold.
 - **Amazon formats** (AZW2, AZW3, KFX, MOBI, TPZ) share one design in Amazon's colors, agreed with the user: Yaru's PDF page in Jet → Inkstone (#111111 → #3b3b3b; its folded corner 35% toward white, as for the colored pages), the format name in white Ubuntu Bold capitals 34 px tall centered at 152, 164, and under it an orange curved underline (Orange 03 → 04 from left to right, a crescent tapered at both ends from 102, 192 to 202, 192, 10 px thick in the middle). It evokes Amazon's smile without copying its logo: no arrowhead.
-- **Variants of a Yaru format** keep its icon and change its color: KEPUB (Kobo's EPUB) is Yaru's EPUB recolored from Green 03 → 04 to Deep Blue 03 → 04 (#5884f4 → #80a3fa), with the same white e.
+- **Variants of a Yaru format** keep its icon and change its color: KEPUB (Kobo's EPUB) is Yaru's EPUB recolored from Green 03 → 04 to Deep Blue 03 → 04 (#5884f4 → #80a3fa), with the same white e and fold.
 - **Feed formats** build on Yaru's `application-x-rss+xml` page: OPML, a list of feeds, turns its feed sign into an outline, four rows of small Ubuntu orange feed signs with #999999 text lines (as in `text-x-generic`), the middle two indented under a tree line.
 - **Vertical pages only.** Yaru draws some file types as landscape cards (`image-svg+xml`, `image-x-generic`); here every file type is a vertical page. SVG is Yaru's `image-svg+xml` pictogram as it is on Yaru's white `x-office-document` page, moved 16 px down and 4 px left to clear the fold.
 - **Formats Yaru has under another name** use Yaru's PNG: ODT is Yaru's `libreoffice-oasis-text`.

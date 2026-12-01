@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Customized Yaru icons
+
+- EPUB and KEPUB files: the page now has a folded corner, like the other file types.
+
 ## 1.3.0 (2026-12-01)
 
 Every icon in the theme now comes from Yaru or is drawn in Yaru style, so all of it is licensed under CC BY-SA 4.0. 26 icons are new in this release: 25 drawn by me and 1 from Yaru-Blue. 16 of them have light versions for dark mode. Two of them, accessibility and grammar check, are new in calibre. The README no longer lists the status of each icon, only its source.

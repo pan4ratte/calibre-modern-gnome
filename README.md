@@ -284,7 +284,7 @@ Icons in the `devices`, `mimetypes` and `plugins` folders of `images/`, one tabl
 | mimetypes/djvu.png                  | <img src="images/mimetypes/djvu.png" width="96">                  | Mark Ingrem       |
 | mimetypes/doc.png                   | <img src="images/mimetypes/doc.png" width="96">                   | Yaru              |
 | mimetypes/docx.png                  | <img src="images/mimetypes/docx.png" width="96">                  | Yaru              |
-| mimetypes/epub.png                  | <img src="images/mimetypes/epub.png" width="96">                  | Yaru              |
+| mimetypes/epub.png                  | <img src="images/mimetypes/epub.png" width="96">                  | Yaru (customized) |
 | mimetypes/fb2.png                   | <img src="images/mimetypes/fb2.png" width="96">                   | Mark Ingrem       |
 | mimetypes/gif.png                   | <img src="images/mimetypes/gif.png" width="96">                   | Mark Ingrem       |
 | mimetypes/html.png                  | <img src="images/mimetypes/html.png" width="96">                  | Yaru              |
