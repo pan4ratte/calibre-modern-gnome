@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Align center. Yaru's 256px format-justify-center without the white copies below its lines. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <path fill="#232629" d="M32 36h192v8h-192z M48 60h160v8h-160z M64 84h128v8h-128z M32 108h192v8h-192z M48 132h160v8h-160z M32 156h192v8h-192z M48 180h160v8h-160z M64 204h128v8h-128z"/>
+</svg>

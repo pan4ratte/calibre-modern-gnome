@@ -58,120 +58,114 @@ Calibre's cover grid textures are not part of the theme: calibre leaves them out
 
 ### Icons without dark mode versions
 
-| File name                 | Icon                                                    | Source            |
-|---------------------------|:-------------------------------------------------------:|-------------------|
-| accessibility.png         | <img src="images/accessibility.png" width="96">         | Yaru              |
-| add_book.png              | <img src="images/add_book.png" width="96">              | Yaru (customized) |
-| ai.png                    | <img src="images/ai.png" width="96">                    | Mark Ingrem       |
-| apple-touch-icon.png      | <img src="images/apple-touch-icon.png" width="96">      | Mark Ingrem       |
-| beautify.png              | <img src="images/beautify.png" width="96">              | Mark Ingrem       |
-| book.png                  | <img src="images/book.png" width="96">                  | Yaru (customized) |
-| bookmarks.png             | <img src="images/bookmarks.png" width="96">             | Mark Ingrem       |
-| books_in_series.png       | <img src="images/books_in_series.png" width="96">       | Mark Ingrem       |
-| bookshelf.png             | <img src="images/bookshelf.png" width="96">             | Mark Ingrem       |
-| calibre.png               | <img src="images/calibre.png" width="96">               | Mark Ingrem       |
-| character-set.png         | <img src="images/character-set.png" width="96">         | Yaru              |
-| code.png                  | <img src="images/code.png" width="96">                  | Yaru              |
-| column.png                | <img src="images/column.png" width="96">                | Mark Ingrem       |
-| config.png                | <img src="images/config.png" width="96">                | Yaru              |
-| connect_share.png         | <img src="images/connect_share.png" width="96">         | Yaru (customized) |
-| connect_share_on.png      | <img src="images/connect_share_on.png" width="96">      | Yaru              |
-| context_menu.png          | <img src="images/context_menu.png" width="96">          | Yaru              |
-| convert.png               | <img src="images/convert.png" width="96">               | Yaru              |
-| cover_flow.png            | <img src="images/cover_flow.png" width="96">            | Mark Ingrem       |
-| cyoa.png                  | <img src="images/cyoa.png" width="96">                  | Mark Ingrem       |
-| default_cover.png         | <img src="images/default_cover.png" width="96">         | Mark Ingrem       |
-| dialog_error.png          | <img src="images/dialog_error.png" width="96">          | Yaru              |
-| dialog_information.png    | <img src="images/dialog_information.png" width="96">    | Yaru              |
-| dialog_question.png       | <img src="images/dialog_question.png" width="96">       | Yaru              |
-| dialog_warning.png        | <img src="images/dialog_warning.png" width="96">        | Yaru              |
-| dictionary.png            | <img src="images/dictionary.png" width="96">            | Yaru              |
-| document-encrypt.png      | <img src="images/document-encrypt.png" width="96">      | Yaru              |
-| document-import.png       | <img src="images/document-import.png" width="96">       | Yaru              |
-| document-new.png          | <img src="images/document-new.png" width="96">          | Yaru              |
-| document_open.png         | <img src="images/document_open.png" width="96">         | Yaru              |
-| donate.png                | <img src="images/donate.png" width="96">                | Mark Ingrem       |
-| dot_green.png             | <img src="images/dot_green.png" width="96">             | Yaru (customized) |
-| dot_red.png               | <img src="images/dot_red.png" width="96">               | Yaru (customized) |
-| download-metadata.png     | <img src="images/download-metadata.png" width="96">     | Yaru              |
-| drm-locked.png            | <img src="images/drm-locked.png" width="96">            | Yaru (customized) |
-| drm-unlocked.png          | <img src="images/drm-unlocked.png" width="96">          | Yaru (customized) |
-| edit-copy.png             | <img src="images/edit-copy.png" width="96">             | Yaru              |
-| edit-cut.png              | <img src="images/edit-cut.png" width="96">              | Yaru              |
-| edit-paste.png            | <img src="images/edit-paste.png" width="96">            | Yaru              |
-| edit-select-all.png       | <img src="images/edit-select-all.png" width="96">       | Yaru              |
-| edit_book.png             | <img src="images/edit_book.png" width="96">             | Yaru              |
-| edit_input.png            | <img src="images/edit_input.png" width="96">            | Yaru              |
-| eject.png                 | <img src="images/eject.png" width="96">                 | Yaru              |
-| embed-fonts.png           | <img src="images/embed-fonts.png" width="96">           | Yaru              |
-| exec.png                  | <img src="images/exec.png" width="96">                  | Yaru              |
-| external-link.png         | <img src="images/external-link.png" width="96">         | Yaru              |
-| favicon-192.png           | <img src="images/favicon-192.png" width="96">           | Mark Ingrem       |
-| favicon-512.png           | <img src="images/favicon-512.png" width="96">           | Mark Ingrem       |
-| folder_saved_search.png   | <img src="images/folder_saved_search.png" width="96">   | Yaru              |
-| font.png                  | <img src="images/font.png" width="96">                  | Yaru              |
-| format-indent-less.png    | <img src="images/format-indent-less.png" width="96">    | Yaru              |
-| format-indent-more.png    | <img src="images/format-indent-more.png" width="96">    | Yaru              |
-| format-justify-center.png | <img src="images/format-justify-center.png" width="96"> | Yaru              |
-| format-justify-fill.png   | <img src="images/format-justify-fill.png" width="96">   | Yaru              |
-| format-justify-left.png   | <img src="images/format-justify-left.png" width="96">   | Yaru              |
-| format-justify-right.png  | <img src="images/format-justify-right.png" width="96">  | Yaru              |
-| fts.png                   | <img src="images/fts.png" width="96">                   | Yaru (customized) |
-| gmail_logo.png            | <img src="images/gmail_logo.png" width="96">            | Mark Ingrem       |
-| grid.png                  | <img src="images/grid.png" width="96">                  | Yaru              |
-| h-ellipsis.png            | <img src="images/h-ellipsis.png" width="96">            | Yaru              |
-| help.png                  | <img src="images/help.png" width="96">                  | Yaru              |
-| heuristics.png            | <img src="images/heuristics.png" width="96">            | Yaru (customized) |
-| hotmail.png               | <img src="images/hotmail.png" width="96">               | Mark Ingrem       |
-| html-fix.png              | <img src="images/html-fix.png" width="96">              | Yaru (customized) |
-| icon_choose.png           | <img src="images/icon_choose.png" width="96">           | Yaru              |
-| identifiers.png           | <img src="images/identifiers.png" width="96">           | Mark Ingrem       |
-| keyboard-prefs.png        | <img src="images/keyboard-prefs.png" width="96">        | Yaru              |
-| languages.png             | <img src="images/languages.png" width="96">             | Yaru              |
-| layout.png                | <img src="images/layout.png" width="96">                | Yaru              |
-| library.png               | <img src="images/library.png" width="96">               | Mark Ingrem       |
-| lookfeel.png              | <img src="images/lookfeel.png" width="96">              | Yaru              |
-| lt.png                    | <img src="images/lt.png" width="96">                    | Mark Ingrem       |
-| mail.png                  | <img src="images/mail.png" width="96">                  | Yaru              |
-| network-server.png        | <img src="images/network-server.png" width="96">        | Yaru              |
-| news.png                  | <img src="images/news.png" width="96">                  | Yaru              |
-| plugboard.png             | <img src="images/plugboard.png" width="96">             | Yaru              |
-| plugins.png               | <img src="images/plugins.png" width="96">               | Yaru              |
-| print-preview.png         | <img src="images/print-preview.png" width="96">         | Yaru              |
-| print.png                 | <img src="images/print.png" width="96">                 | Yaru              |
-| publisher.png             | <img src="images/publisher.png" width="96">             | Mark Ingrem       |
-| rating.png                | <img src="images/rating.png" width="96">                | Mark Ingrem       |
-| reader.png                | <img src="images/reader.png" width="96">                | Yaru              |
-| remove_books.png          | <img src="images/remove_books.png" width="96">          | Yaru              |
-| reports.png               | <img src="images/reports.png" width="96">               | Yaru              |
-| restart.png               | <img src="images/restart.png" width="96">               | Yaru              |
-| save.png                  | <img src="images/save.png" width="96">                  | Yaru              |
-| scene-divider.png         | <img src="images/scene-divider.png" width="96">         | Mark Ingrem       |
-| scheduler.png             | <img src="images/scheduler.png" width="96">             | Yaru              |
-| scroll.png                | <img src="images/scroll.png" width="96">                | Mark Ingrem       |
-| sd.png                    | <img src="images/sd.png" width="96">                    | Yaru              |
-| search.png                | <img src="images/search.png" width="96">                | Yaru              |
-| search_add_saved.png      | <img src="images/search_add_saved.png" width="96">      | Yaru              |
-| search_delete_saved.png   | <img src="images/search_delete_saved.png" width="96">   | Yaru              |
-| series.png                | <img src="images/series.png" width="96">                | Mark Ingrem       |
-| similar.png               | <img src="images/similar.png" width="96">               | Yaru (customized) |
-| store.png                 | <img src="images/store.png" width="96">                 | Yaru              |
-| sync.png                  | <img src="images/sync.png" width="96">                  | Yaru              |
-| tags.png                  | <img src="images/tags.png" width="96">                  | Mark Ingrem       |
-| tb_folder.png             | <img src="images/tb_folder.png" width="96">             | Yaru              |
-| template_funcs.png        | <img src="images/template_funcs.png" width="96">        | Yaru              |
-| trash.png                 | <img src="images/trash.png" width="96">                 | Yaru              |
-| trim.png                  | <img src="images/trim.png" width="96">                  | Yaru              |
-| tweak.png                 | <img src="images/tweak.png" width="96">                 | Yaru              |
-| tweaks.png                | <img src="images/tweaks.png" width="96">                | Yaru              |
-| user_profile.png          | <img src="images/user_profile.png" width="96">          | Yaru              |
-| v-ellipsis.png            | <img src="images/v-ellipsis.png" width="96">            | Yaru              |
-| view-image.png            | <img src="images/view-image.png" width="96">            | Yaru              |
-| view.png                  | <img src="images/view.png" width="96">                  | Yaru              |
-| viewer.png                | <img src="images/viewer.png" width="96">                | Yaru              |
-| vl.png                    | <img src="images/vl.png" width="96">                    | Mark Ingrem       |
-| window-close.png          | <img src="images/window-close.png" width="96">          | Yaru              |
-| wizard.png                | <img src="images/wizard.png" width="96">                | Yaru              |
+| File name               |                          Icon                         | Source            |
+|-------------------------|:-----------------------------------------------------:|-------------------|
+| accessibility.png       | <img src="images/accessibility.png" width="96">       | Yaru              |
+| add_book.png            | <img src="images/add_book.png" width="96">            | Yaru (customized) |
+| ai.png                  | <img src="images/ai.png" width="96">                  | Mark Ingrem       |
+| apple-touch-icon.png    | <img src="images/apple-touch-icon.png" width="96">    | Mark Ingrem       |
+| beautify.png            | <img src="images/beautify.png" width="96">            | Mark Ingrem       |
+| book.png                | <img src="images/book.png" width="96">                | Yaru (customized) |
+| bookmarks.png           | <img src="images/bookmarks.png" width="96">           | Mark Ingrem       |
+| books_in_series.png     | <img src="images/books_in_series.png" width="96">     | Mark Ingrem       |
+| bookshelf.png           | <img src="images/bookshelf.png" width="96">           | Mark Ingrem       |
+| calibre.png             | <img src="images/calibre.png" width="96">             | Mark Ingrem       |
+| character-set.png       | <img src="images/character-set.png" width="96">       | Yaru              |
+| code.png                | <img src="images/code.png" width="96">                | Yaru              |
+| column.png              | <img src="images/column.png" width="96">              | Mark Ingrem       |
+| config.png              | <img src="images/config.png" width="96">              | Yaru              |
+| connect_share.png       | <img src="images/connect_share.png" width="96">       | Yaru (customized) |
+| connect_share_on.png    | <img src="images/connect_share_on.png" width="96">    | Yaru              |
+| context_menu.png        | <img src="images/context_menu.png" width="96">        | Yaru              |
+| convert.png             | <img src="images/convert.png" width="96">             | Yaru              |
+| cover_flow.png          | <img src="images/cover_flow.png" width="96">          | Mark Ingrem       |
+| cyoa.png                | <img src="images/cyoa.png" width="96">                | Mark Ingrem       |
+| default_cover.png       | <img src="images/default_cover.png" width="96">       | Mark Ingrem       |
+| dialog_error.png        | <img src="images/dialog_error.png" width="96">        | Yaru              |
+| dialog_information.png  | <img src="images/dialog_information.png" width="96">  | Yaru              |
+| dialog_question.png     | <img src="images/dialog_question.png" width="96">     | Yaru              |
+| dialog_warning.png      | <img src="images/dialog_warning.png" width="96">      | Yaru              |
+| dictionary.png          | <img src="images/dictionary.png" width="96">          | Yaru              |
+| document-encrypt.png    | <img src="images/document-encrypt.png" width="96">    | Yaru              |
+| document-import.png     | <img src="images/document-import.png" width="96">     | Yaru              |
+| document-new.png        | <img src="images/document-new.png" width="96">        | Yaru              |
+| document_open.png       | <img src="images/document_open.png" width="96">       | Yaru              |
+| donate.png              | <img src="images/donate.png" width="96">              | Mark Ingrem       |
+| dot_green.png           | <img src="images/dot_green.png" width="96">           | Yaru (customized) |
+| dot_red.png             | <img src="images/dot_red.png" width="96">             | Yaru (customized) |
+| download-metadata.png   | <img src="images/download-metadata.png" width="96">   | Yaru              |
+| drm-locked.png          | <img src="images/drm-locked.png" width="96">          | Yaru (customized) |
+| drm-unlocked.png        | <img src="images/drm-unlocked.png" width="96">        | Yaru (customized) |
+| edit-copy.png           | <img src="images/edit-copy.png" width="96">           | Yaru              |
+| edit-cut.png            | <img src="images/edit-cut.png" width="96">            | Yaru              |
+| edit-paste.png          | <img src="images/edit-paste.png" width="96">          | Yaru              |
+| edit-select-all.png     | <img src="images/edit-select-all.png" width="96">     | Yaru              |
+| edit_book.png           | <img src="images/edit_book.png" width="96">           | Yaru              |
+| edit_input.png          | <img src="images/edit_input.png" width="96">          | Yaru              |
+| eject.png               | <img src="images/eject.png" width="96">               | Yaru              |
+| embed-fonts.png         | <img src="images/embed-fonts.png" width="96">         | Yaru              |
+| exec.png                | <img src="images/exec.png" width="96">                | Yaru              |
+| external-link.png       | <img src="images/external-link.png" width="96">       | Yaru              |
+| favicon-192.png         | <img src="images/favicon-192.png" width="96">         | Mark Ingrem       |
+| favicon-512.png         | <img src="images/favicon-512.png" width="96">         | Mark Ingrem       |
+| folder_saved_search.png | <img src="images/folder_saved_search.png" width="96"> | Yaru              |
+| font.png                | <img src="images/font.png" width="96">                | Yaru              |
+| fts.png                 | <img src="images/fts.png" width="96">                 | Yaru (customized) |
+| gmail_logo.png          | <img src="images/gmail_logo.png" width="96">          | Mark Ingrem       |
+| grid.png                | <img src="images/grid.png" width="96">                | Yaru              |
+| h-ellipsis.png          | <img src="images/h-ellipsis.png" width="96">          | Yaru              |
+| help.png                | <img src="images/help.png" width="96">                | Yaru              |
+| heuristics.png          | <img src="images/heuristics.png" width="96">          | Yaru (customized) |
+| hotmail.png             | <img src="images/hotmail.png" width="96">             | Mark Ingrem       |
+| html-fix.png            | <img src="images/html-fix.png" width="96">            | Yaru (customized) |
+| icon_choose.png         | <img src="images/icon_choose.png" width="96">         | Yaru              |
+| identifiers.png         | <img src="images/identifiers.png" width="96">         | Mark Ingrem       |
+| keyboard-prefs.png      | <img src="images/keyboard-prefs.png" width="96">      | Yaru              |
+| languages.png           | <img src="images/languages.png" width="96">           | Yaru              |
+| layout.png              | <img src="images/layout.png" width="96">              | Yaru              |
+| library.png             | <img src="images/library.png" width="96">             | Mark Ingrem       |
+| lookfeel.png            | <img src="images/lookfeel.png" width="96">            | Yaru              |
+| lt.png                  | <img src="images/lt.png" width="96">                  | Mark Ingrem       |
+| mail.png                | <img src="images/mail.png" width="96">                | Yaru              |
+| network-server.png      | <img src="images/network-server.png" width="96">      | Yaru              |
+| news.png                | <img src="images/news.png" width="96">                | Yaru              |
+| plugboard.png           | <img src="images/plugboard.png" width="96">           | Yaru              |
+| plugins.png             | <img src="images/plugins.png" width="96">             | Yaru              |
+| print-preview.png       | <img src="images/print-preview.png" width="96">       | Yaru              |
+| print.png               | <img src="images/print.png" width="96">               | Yaru              |
+| publisher.png           | <img src="images/publisher.png" width="96">           | Mark Ingrem       |
+| rating.png              | <img src="images/rating.png" width="96">              | Mark Ingrem       |
+| reader.png              | <img src="images/reader.png" width="96">              | Yaru              |
+| remove_books.png        | <img src="images/remove_books.png" width="96">        | Yaru              |
+| reports.png             | <img src="images/reports.png" width="96">             | Yaru              |
+| restart.png             | <img src="images/restart.png" width="96">             | Yaru              |
+| save.png                | <img src="images/save.png" width="96">                | Yaru              |
+| scene-divider.png       | <img src="images/scene-divider.png" width="96">       | Mark Ingrem       |
+| scheduler.png           | <img src="images/scheduler.png" width="96">           | Yaru              |
+| scroll.png              | <img src="images/scroll.png" width="96">              | Mark Ingrem       |
+| sd.png                  | <img src="images/sd.png" width="96">                  | Yaru              |
+| search.png              | <img src="images/search.png" width="96">              | Yaru              |
+| search_add_saved.png    | <img src="images/search_add_saved.png" width="96">    | Yaru              |
+| search_delete_saved.png | <img src="images/search_delete_saved.png" width="96"> | Yaru              |
+| series.png              | <img src="images/series.png" width="96">              | Mark Ingrem       |
+| similar.png             | <img src="images/similar.png" width="96">             | Yaru (customized) |
+| store.png               | <img src="images/store.png" width="96">               | Yaru              |
+| sync.png                | <img src="images/sync.png" width="96">                | Yaru              |
+| tags.png                | <img src="images/tags.png" width="96">                | Mark Ingrem       |
+| tb_folder.png           | <img src="images/tb_folder.png" width="96">           | Yaru              |
+| template_funcs.png      | <img src="images/template_funcs.png" width="96">      | Yaru              |
+| trash.png               | <img src="images/trash.png" width="96">               | Yaru              |
+| trim.png                | <img src="images/trim.png" width="96">                | Yaru              |
+| tweak.png               | <img src="images/tweak.png" width="96">               | Yaru              |
+| tweaks.png              | <img src="images/tweaks.png" width="96">              | Yaru              |
+| user_profile.png        | <img src="images/user_profile.png" width="96">        | Yaru              |
+| v-ellipsis.png          | <img src="images/v-ellipsis.png" width="96">          | Yaru              |
+| view-image.png          | <img src="images/view-image.png" width="96">          | Yaru              |
+| view.png                | <img src="images/view.png" width="96">                | Yaru              |
+| viewer.png              | <img src="images/viewer.png" width="96">              | Yaru              |
+| vl.png                  | <img src="images/vl.png" width="96">                  | Mark Ingrem       |
+| window-close.png        | <img src="images/window-close.png" width="96">        | Yaru              |
+| wizard.png              | <img src="images/wizard.png" width="96">              | Yaru              |
 
 ### Glyph icons with dark mode versions
 
@@ -200,6 +194,12 @@ Calibre's cover grid textures are not part of the theme: calibre leaves them out
 | font_size_larger.png           | <img src="images/font_size_larger.png" width="96">           | <img src="images/font_size_larger-for-dark-theme.png" width="96">          | Yaru (customized) |
 | font_size_smaller.png          | <img src="images/font_size_smaller.png" width="96">          | <img src="images/font_size_smaller-for-dark-theme.png" width="96">         | Yaru (customized) |
 | format-fill-color.png          | <img src="images/format-fill-color.png" width="96">          | <img src="images/format-fill-color-for-dark-theme.png" width="96">         | Mark Ingrem       |
+| format-indent-less.png         | <img src="images/format-indent-less.png" width="96">         | <img src="images/format-indent-less-for-dark-theme.png" width="96">        | Yaru (customized) |
+| format-indent-more.png         | <img src="images/format-indent-more.png" width="96">         | <img src="images/format-indent-more-for-dark-theme.png" width="96">        | Yaru (customized) |
+| format-justify-center.png      | <img src="images/format-justify-center.png" width="96">      | <img src="images/format-justify-center-for-dark-theme.png" width="96">     | Yaru (customized) |
+| format-justify-fill.png        | <img src="images/format-justify-fill.png" width="96">        | <img src="images/format-justify-fill-for-dark-theme.png" width="96">       | Yaru (customized) |
+| format-justify-left.png        | <img src="images/format-justify-left.png" width="96">        | <img src="images/format-justify-left-for-dark-theme.png" width="96">       | Yaru (customized) |
+| format-justify-right.png       | <img src="images/format-justify-right.png" width="96">       | <img src="images/format-justify-right-for-dark-theme.png" width="96">      | Yaru (customized) |
 | format-list-ordered.png        | <img src="images/format-list-ordered.png" width="96">        | <img src="images/format-list-ordered-for-dark-theme.png" width="96">       | Mark Ingrem       |
 | format-list-unordered.png      | <img src="images/format-list-unordered.png" width="96">      | <img src="images/format-list-unordered-for-dark-theme.png" width="96">     | Mark Ingrem       |
 | format-text-bold.png           | <img src="images/format-text-bold.png" width="96">           | <img src="images/format-text-bold-for-dark-theme.png" width="96">          | Yaru (customized) |

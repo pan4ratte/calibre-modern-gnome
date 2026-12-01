@@ -9,6 +9,7 @@
 - Highlight (with its on and off versions), mark books, Quickview, jobs and metadata are redrawn from Yaru's symbolic icons.
 - Auto reload, refresh, rotate, undo, redo and full screen have lighter lines and Yaru's arrowheads.
 - All glyph icons, including bold, italic, underline and strikethrough, lose their white (in dark mode, dark) outlines, like Yaru's symbolic icons. Overlapping parts, such as badges, are separated by real gaps instead.
+- Alignment and indent have light versions for dark mode, and lose the white copies below their lines.
 
 ### Sources
 

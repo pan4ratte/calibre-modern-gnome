@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Justify. Yaru's 256px format-justify-fill without the white copies below its lines. Colors inverted for dark mode. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <path fill="#e5e5e5" d="M32 36h192v8h-192z M32 60h192v8h-192z M32 84h192v8h-192z M32 108h192v8h-192z M32 132h192v8h-192z M32 156h192v8h-192z M32 180h192v8h-192z M32 204h192v8h-192z"/>
+</svg>
