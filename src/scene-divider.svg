@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Scene divider of the Create Your Own Adventure game: a 600x30 strip shown at half size between scenes, on light and dark backgrounds alike, so it is one flat Ash (#888888) with no outline. calibre's diamond between two lines, with Yaru's sharp corners: the lines taper to their ends instead of fading, the dots are small diamonds. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="30" viewBox="0 0 600 30">
+  <g fill="#888888">
+    <path d="M16 15L252 13.25V16.75Z"/>
+    <path d="M584 15L348 13.25V16.75Z"/>
+    <path d="M265 15L268 12L271 15L268 18ZM329 15L332 12L335 15L332 18Z"/>
+    <path d="M275.5 15L280 10.5L284.5 15L280 19.5ZM315.5 15L320 10.5L324.5 15L320 19.5Z"/>
+    <path d="M287 15L300 2L313 15L300 28ZM291.5 15L300 6.5L308.5 15L300 23.5Z" fill-rule="evenodd"/>
+    <path d="M295.5 15L300 10.5L304.5 15L300 19.5Z"/>
+  </g>
+</svg>

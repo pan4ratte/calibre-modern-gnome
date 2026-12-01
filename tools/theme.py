@@ -6,7 +6,8 @@ Run it with calibre's Python:
 
 Commands:
     check     Compare images/ with the icons calibre uses and with the README tables.
-    render    Render the icons drawn for this project (src/*.svg) to 256px PNGs in images/.
+    render    Render the icons drawn for this project (src/*.svg) to 256px PNGs in images/
+              (a source that isn't square keeps its own size).
     build    Package the theme as a calibre icon theme .zip in dist/.
     preview   Close calibre, build and install the theme, then start calibre again.
 """
@@ -137,11 +138,14 @@ def render():
         renderer = QSvgRenderer(os.path.join(SRC, name))
         if not renderer.isValid():
             raise SystemExit(f'Cannot read src/{name}')
-        img = QImage(ICON_SIZE, ICON_SIZE, QImage.Format.Format_ARGB32_Premultiplied)
+        # icons are square; a source that isn't (scene-divider.svg, default_cover.svg) keeps its own size
+        size = renderer.defaultSize()
+        w, h = (ICON_SIZE, ICON_SIZE) if size.width() == size.height() else (size.width(), size.height())
+        img = QImage(w, h, QImage.Format.Format_ARGB32_Premultiplied)
         img.fill(Qt.GlobalColor.transparent)
         p = QPainter(img)
         p.setRenderHint(QPainter.RenderHint.Antialiasing)
-        renderer.render(p, QRectF(0, 0, ICON_SIZE, ICON_SIZE))
+        renderer.render(p, QRectF(0, 0, w, h))
         p.end()
         out = name[:-4] + '.png'
         if not img.save(os.path.join(IMAGES, out)):

@@ -86,6 +86,8 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 | context_menu.png          | <img src="images/context_menu.png" width="96">          | Yaru-Blue              |
 | convert.png               | <img src="images/convert.png" width="96">               | Yaru-Blue              |
 | cover_flow.png            | <img src="images/cover_flow.png" width="96">            | Mark Ingrem            |
+| cyoa.png                  | <img src="images/cyoa.png" width="96">                  | Mark Ingrem            |
+| default_cover.png         | <img src="images/default_cover.png" width="96">         | Mark Ingrem            |
 | dialog_error.png          | <img src="images/dialog_error.png" width="96">          | Yaru-Blue              |
 | dialog_information.png    | <img src="images/dialog_information.png" width="96">    | Yaru-Blue              |
 | dialog_question.png       | <img src="images/dialog_question.png" width="96">       | Yaru-Blue              |
@@ -151,6 +153,7 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 | reports.png               | <img src="images/reports.png" width="96">               | Yaru-Blue              |
 | restart.png               | <img src="images/restart.png" width="96">               | Yaru-Blue              |
 | save.png                  | <img src="images/save.png" width="96">                  | Yaru-Blue              |
+| scene-divider.png         | <img src="images/scene-divider.png" width="96">         | Mark Ingrem            |
 | scheduler.png             | <img src="images/scheduler.png" width="96">             | Yaru-Blue              |
 | scroll.png                | <img src="images/scroll.png" width="96">                | Mark Ingrem            |
 | sd.png                    | <img src="images/sd.png" width="96">                    | Yaru-Blue              |
@@ -261,11 +264,7 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 
 ### Needs an update
 
-| File name                    | Icon                                                       | Source                |
-|------------------------------|:----------------------------------------------------------:|-----------------------|
-| cyoa.png                     | <img src="images/cyoa.png" width="96">                     | Calibre original icon |
-| default_cover.png            | <img src="images/default_cover.png" width="96">            | Calibre original icon |
-| scene-divider.png            | <img src="images/scene-divider.png" width="96">            | Calibre original icon |
+No icons are left here. The cover grid textures, listed under "Icons in subfolders", are the only images still to update.
 
 ### Icons in subfolders
 

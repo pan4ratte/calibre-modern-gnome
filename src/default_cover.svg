@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Default cover, 1200x1600: the cover of books without one, and a small icon (add cover, generate cover). The theme's blue book (Yaru's accessories-dictionary in Blue 01-02 with the serif A in Blue 05) filling the whole cover, its facets as folded paper in Blue 03-04, like Suru's and Ubuntu's wallpapers. No shadow: calibre draws its own around covers. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+  <defs>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="1600"><path d="M16 0H1184A16 16 0 0 1 1200 16V1584A16 16 0 0 1 1184 1600H16A16 16 0 0 1 0 1584V16A16 16 0 0 1 16 0Z" fill="#fff"/></mask>
+    <linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="900" y2="1600"><stop offset="0" stop-color="#1463a5" stop-opacity="1"/><stop offset="1" stop-color="#1a7fd4" stop-opacity="1"/></linearGradient>
+    <linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="168" y1="1180" x2="700" y2="1180"><stop offset="0" stop-color="#37a6e6" stop-opacity="0.1"/><stop offset="1" stop-color="#37a6e6" stop-opacity="0.34"/></linearGradient>
+    <linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="168" y1="1180" x2="793" y2="1462"><stop offset="0" stop-color="#37a6e6" stop-opacity="0.05"/><stop offset="1" stop-color="#37a6e6" stop-opacity="0.42"/></linearGradient>
+    <linearGradient id="g4" gradientUnits="userSpaceOnUse" x1="168" y1="1180" x2="415" y2="1591"><stop offset="0" stop-color="#000" stop-opacity="0.16"/><stop offset="1" stop-color="#000" stop-opacity="0.01"/></linearGradient>
+    <linearGradient id="g5" gradientUnits="userSpaceOnUse" x1="168" y1="1180" x2="196" y2="1658"><stop offset="0" stop-color="#37a6e6" stop-opacity="0.26"/><stop offset="1" stop-color="#37a6e6" stop-opacity="0.02"/></linearGradient>
+    <linearGradient id="g6" gradientUnits="userSpaceOnUse" x1="168" y1="1180" x2="-30" y2="1459"><stop offset="0" stop-color="#000" stop-opacity="0.11"/><stop offset="1" stop-color="#000" stop-opacity="0.01"/></linearGradient>
+    <linearGradient id="g7" gradientUnits="userSpaceOnUse" x1="700" y1="0" x2="978" y2="-248"><stop offset="0" stop-color="#6dc7f1" stop-opacity="0.42"/><stop offset="1" stop-color="#6dc7f1" stop-opacity="0.06"/></linearGradient>
+    <linearGradient id="g8" gradientUnits="userSpaceOnUse" x1="168" y1="0" x2="194" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0.16"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g mask="url(#m)">
+    <path d="M0 0H1200V1600H0Z" fill="url(#g1)"/>
+    <path d="M168 1180L168 0L700 0Z" fill="url(#g2)"/>
+    <path d="M168 1180L700 0L1200 0L1200 560Z" fill="url(#g3)"/>
+    <path d="M168 1180L1200 560L1200 1120Z" fill="url(#g4)"/>
+    <path d="M168 1180L1200 1120L1200 1600L760 1600Z" fill="url(#g5)"/>
+    <path d="M168 1180L760 1600L168 1600Z" fill="url(#g6)"/>
+    <path d="M1200 0L700 0L1200 560Z" fill="url(#g7)"/>
+    <path d="M0 0H168V1600H0Z" fill="#000" fill-opacity="0.2"/>
+    <path d="M168 0H194V1600H168Z" fill="url(#g8)"/>
+    <path d="M112.58098,112.07311 92.8475,164.07338 H 88 v 3.99999 h 13.99986 v -3.99999 h -4.48214 l 4.67576,-12.00839 H 125.395 l 4.67022,12.00839 H 124.01 v 3.99999 h 20.0825 v -3.99999 h -5.54 l -19.73902,-52.00027 z m 1.21326,9.0025 10.21576,27.00612 h -20.25978 z" transform="translate(-262.4 -101.9) scale(9.4)" fill="#aee3f8"/>
+    <path d="M0 0H1200V9H0Z" fill="#fff" fill-opacity="0.3"/>
+    <path d="M0 1591H1200V1600H0Z" fill="#000" fill-opacity="0.2"/>
+  </g>
+</svg>
