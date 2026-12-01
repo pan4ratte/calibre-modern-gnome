@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Modified. A pencil and the line it writes, after the idea of Lucide's pen-line, drawn like the 256px format-text-* glyphs. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
+  </defs>
+  <path d="M36.00 220.00L52.26 165.55L161.16 56.66L199.34 94.84L90.45 203.74Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M168.94 48.88L193.68 24.13L231.87 62.32L207.12 87.06Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M128 198H228V222H128Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M36.00 220.00L52.26 165.55L161.16 56.66L199.34 94.84L90.45 203.74Z" fill="url(#glyph)"/>
+  <path d="M168.94 48.88L193.68 24.13L231.87 62.32L207.12 87.06Z" fill="url(#glyph)"/>
+  <path d="M128 198H228V222H128Z" fill="url(#glyph)"/>
+</svg>

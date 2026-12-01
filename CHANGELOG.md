@@ -6,6 +6,7 @@
 
 - Beautify (a tulip), bookmarks (the star of Yaru's symbolic icon), bookshelf (detailed like the books of the app icon), cover browser and scroll (neutral, like a Yaru page), with Yaru's palette and shading. They keep calibre's ideas and replace four of calibre's original icons and the old glossy bookmarks star.
 - Rating: the same star as bookmarks, instead of another glossy star.
+- Compress images, copy to library (an arrow into a row of books), modified and edit (a pencil) and swap, as neutral glyphs with light versions for dark mode. They have new, clearer ideas and replace calibre's original icons.
 - Copy saved search, random (dice), reference mode (a pointing hand), send (Yaru's paper plane), table of contents and unpack book, as neutral glyphs with light versions for dark mode. They replace calibre's original icons.
 
 ## 1.2.0 (2026-11-29)

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Swap. Two opposite arrows, after the idea of Lucide's arrow-left-right, drawn like the 256px format-text-* glyphs. Colors inverted for dark mode. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#d5d5d5"/><stop offset="1" stop-color="#f7f7f7"/></linearGradient>
+  </defs>
+  <path d="M28 68H156V36L228 80L156 124V92H28Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M228.00 188.00L100.00 188.00L100.00 220.00L28.00 176.00L100.00 132.00L100.00 164.00L228.00 164.00Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M28 68H156V36L228 80L156 124V92H28Z" fill="url(#glyph)"/>
+  <path d="M228.00 188.00L100.00 188.00L100.00 220.00L28.00 176.00L100.00 132.00L100.00 164.00L228.00 164.00Z" fill="url(#glyph)"/>
+</svg>
