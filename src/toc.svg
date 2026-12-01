@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Table of contents. Lines and a hand pointing at them, as in calibre's icon (the hand of reference), drawn like the 256px format-text-* glyphs. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
+  </defs>
+  <path d="M20 28H210V48H20Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M20 72H144V92H20Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M20 116H112V136H20Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M20 160H112V180H20Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M164.88 239.52L164.88 213.60L239.76 213.60L239.76 239.52Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M173.52 204.96C167.76 183.36 156.24 167.52 135.36 158.88A13.32 13.32 0 0 1 145.44 134.40L162.00 140.16L162.00 95.52A11.52 11.52 0 0 1 185.04 95.52L185.04 127.20A9.72 9.72 0 0 1 204.48 127.20L204.48 131.52A9.00 9.00 0 0 1 222.48 131.52L222.48 137.28A8.64 8.64 0 0 1 239.76 137.28L239.76 173.28C239.76 184.80 232.56 190.56 231.12 204.96Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M20 28H210V48H20Z" fill="url(#glyph)"/>
+  <path d="M20 72H144V92H20Z" fill="url(#glyph)"/>
+  <path d="M20 116H112V136H20Z" fill="url(#glyph)"/>
+  <path d="M20 160H112V180H20Z" fill="url(#glyph)"/>
+  <path d="M164.88 239.52L164.88 213.60L239.76 213.60L239.76 239.52Z" fill="url(#glyph)"/>
+  <path d="M173.52 204.96C167.76 183.36 156.24 167.52 135.36 158.88A13.32 13.32 0 0 1 145.44 134.40L162.00 140.16L162.00 95.52A11.52 11.52 0 0 1 185.04 95.52L185.04 127.20A9.72 9.72 0 0 1 204.48 127.20L204.48 131.52A9.00 9.00 0 0 1 222.48 131.52L222.48 137.28A8.64 8.64 0 0 1 239.76 137.28L239.76 173.28C239.76 184.80 232.56 190.56 231.12 204.96Z" fill="url(#glyph)"/>
+</svg>

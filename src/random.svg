@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Random. Two dice, as in calibre's icon, drawn like the 256px format-text-* glyphs. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
+  </defs>
+  <path d="M179.31 24.36L231.64 76.69A16.00 16.00 0 0 1 231.64 99.31L179.31 151.64A16.00 16.00 0 0 1 156.69 151.64L104.36 99.31A16.00 16.00 0 0 1 104.36 76.69L156.69 24.36A16.00 16.00 0 0 1 179.31 24.36Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M36 130H110A16 16 0 0 1 126 146V220A16 16 0 0 1 110 236H36A16 16 0 0 1 20 220V146A16 16 0 0 1 36 130Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M179.31 24.36L231.64 76.69A16.00 16.00 0 0 1 231.64 99.31L179.31 151.64A16.00 16.00 0 0 1 156.69 151.64L104.36 99.31A16.00 16.00 0 0 1 104.36 76.69L156.69 24.36A16.00 16.00 0 0 1 179.31 24.36ZM157.5 49.82A10.5 10.5 0 1 0 178.5 49.82A10.5 10.5 0 1 0 157.5 49.82ZM157.5 88A10.5 10.5 0 1 0 178.5 88A10.5 10.5 0 1 0 157.5 88ZM157.5 126.18A10.5 10.5 0 1 0 178.5 126.18A10.5 10.5 0 1 0 157.5 126.18Z" fill="url(#glyph)" fill-rule="evenodd"/>
+  <path d="M36 130H110A16 16 0 0 1 126 146V220A16 16 0 0 1 110 236H36A16 16 0 0 1 20 220V146A16 16 0 0 1 36 130ZM35.5 156A10.5 10.5 0 1 0 56.5 156A10.5 10.5 0 1 0 35.5 156ZM89.5 156A10.5 10.5 0 1 0 110.5 156A10.5 10.5 0 1 0 89.5 156ZM62.5 183A10.5 10.5 0 1 0 83.5 183A10.5 10.5 0 1 0 62.5 183ZM35.5 210A10.5 10.5 0 1 0 56.5 210A10.5 10.5 0 1 0 35.5 210ZM89.5 210A10.5 10.5 0 1 0 110.5 210A10.5 10.5 0 1 0 89.5 210Z" fill="url(#glyph)" fill-rule="evenodd"/>
+</svg>

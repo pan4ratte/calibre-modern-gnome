@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Reference mode. A pointing hand, as in calibre's icon, drawn like the 256px format-text-* glyphs. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
+  </defs>
+  <path d="M20.00 102.00L56.00 102.00L56.00 206.00L20.00 206.00Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M68.00 114.00C98.00 106.00 120.00 90.00 132.00 61.00A18.50 18.50 0 0 1 166.00 75.00L158.00 98.00L220.00 98.00A16.00 16.00 0 0 1 220.00 130.00L176.00 130.00A13.50 13.50 0 0 1 176.00 157.00L170.00 157.00A12.50 12.50 0 0 1 170.00 182.00L162.00 182.00A12.00 12.00 0 0 1 162.00 206.00L112.00 206.00C96.00 206.00 88.00 196.00 68.00 194.00Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M20.00 102.00L56.00 102.00L56.00 206.00L20.00 206.00Z" fill="url(#glyph)"/>
+  <path d="M68.00 114.00C98.00 106.00 120.00 90.00 132.00 61.00A18.50 18.50 0 0 1 166.00 75.00L158.00 98.00L220.00 98.00A16.00 16.00 0 0 1 220.00 130.00L176.00 130.00A13.50 13.50 0 0 1 176.00 157.00L170.00 157.00A12.50 12.50 0 0 1 170.00 182.00L162.00 182.00A12.00 12.00 0 0 1 162.00 206.00L112.00 206.00C96.00 206.00 88.00 196.00 68.00 194.00Z" fill="url(#glyph)"/>
+</svg>

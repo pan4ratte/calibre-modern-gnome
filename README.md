@@ -233,14 +233,20 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 | plusplus.png                   | <img src="images/plusplus.png" width="96">                   | <img src="images/plusplus-for-dark-theme.png" width="96">                  | Mark Ingrem            |
 | previous.png                   | <img src="images/previous.png" width="96">                   | <img src="images/previous-for-dark-theme.png" width="96">                  | Mark Ingrem            |
 | quickview.png                  | <img src="images/quickview.png" width="96">                  | <img src="images/quickview-for-dark-theme.png" width="96">                 | Mark Ingrem            |
+| random.png                     | <img src="images/random.png" width="96">                     | <img src="images/random-for-dark-theme.png" width="96">                    | Mark Ingrem            |
+| reference.png                  | <img src="images/reference.png" width="96">                  | <img src="images/reference-for-dark-theme.png" width="96">                 | Mark Ingrem            |
 | resize.png                     | <img src="images/resize.png" width="96">                     | <img src="images/resize-for-dark-theme.png" width="96">                    | Mark Ingrem            |
 | rotate-right.png               | <img src="images/rotate-right.png" width="96">               | <img src="images/rotate-right-for-dark-theme.png" width="96">              | Mark Ingrem            |
+| search_copy_saved.png          | <img src="images/search_copy_saved.png" width="96">          | <img src="images/search_copy_saved-for-dark-theme.png" width="96">         | Mark Ingrem            |
+| send.png                       | <img src="images/send.png" width="96">                       | <img src="images/send-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | smarten-punctuation.png        | <img src="images/smarten-punctuation.png" width="96">        | <img src="images/smarten-punctuation-for-dark-theme.png" width="96">       | Mark Ingrem            |
 | snippets.png                   | <img src="images/snippets.png" width="96">                   | <img src="images/snippets-for-dark-theme.png" width="96">                  | Mark Ingrem            |
 | sort.png                       | <img src="images/sort.png" width="96">                       | <img src="images/sort-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | spell-check.png                | <img src="images/spell-check.png" width="96">                | <img src="images/spell-check-for-dark-theme.png" width="96">               | Mark Ingrem            |
 | split.png                      | <img src="images/split.png" width="96">                      | <img src="images/split-for-dark-theme.png" width="96">                     | Mark Ingrem            |
 | sync-right.png                 | <img src="images/sync-right.png" width="96">                 | <img src="images/sync-right-for-dark-theme.png" width="96">                | Mark Ingrem            |
+| toc.png                        | <img src="images/toc.png" width="96">                        | <img src="images/toc-for-dark-theme.png" width="96">                       | Mark Ingrem            |
+| unpack-book.png                | <img src="images/unpack-book.png" width="96">                | <img src="images/unpack-book-for-dark-theme.png" width="96">               | Mark Ingrem            |
 | view-refresh.png               | <img src="images/view-refresh.png" width="96">               | <img src="images/view-refresh-for-dark-theme.png" width="96">              | Mark Ingrem            |
 | width.png                      | <img src="images/width.png" width="96">                      | <img src="images/width-for-dark-theme.png" width="96">                     | Mark Ingrem            |
 
@@ -258,15 +264,9 @@ Icons in the subfolders of `images/` (devices, file types, plugins and cover gri
 | modified-for-light-theme.png | <img src="images/modified-for-light-theme.png" width="96"> | Calibre original icon |
 | page.svg                     | <img src="images/page.svg" width="96">                     | ???                   |
 | polish.png                   | <img src="images/polish.png" width="96">                   | Calibre original icon |
-| random.png                   | <img src="images/random.png" width="96">                   | Calibre original icon |
-| reference.png                | <img src="images/reference.png" width="96">                | Calibre original icon |
 | scene-divider.png            | <img src="images/scene-divider.png" width="96">            | Calibre original icon |
-| search_copy_saved.png        | <img src="images/search_copy_saved.png" width="96">        | Calibre original icon |
-| send.png                     | <img src="images/send.png" width="96">                     | Calibre original icon |
 | subset-fonts.png             | <img src="images/subset-fonts.png" width="96">             | Calibre original icon |
 | swap.png                     | <img src="images/swap.png" width="96">                     | Calibre original icon |
-| toc.png                      | <img src="images/toc.png" width="96">                      | Calibre original icon |
-| unpack-book.png              | <img src="images/unpack-book.png" width="96">              | Calibre original icon |
 
 ### Icons in subfolders
 

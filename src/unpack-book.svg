@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Unpack book. An open box with an arrow out of it, as in calibre's icon, drawn like the 256px format-text-* glyphs. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
+  </defs>
+  <path d="M44 138L122 170V242L44 210Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M212.00 138.00L134.00 170.00L134.00 242.00L212.00 210.00Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M44 124L10 94L70 68L102 98Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M212.00 124.00L246.00 94.00L186.00 68.00L154.00 98.00Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M128 14L176 64H143V150H113V64H80Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M44 138L122 170V242L44 210Z" fill="url(#glyph)"/>
+  <path d="M212.00 138.00L134.00 170.00L134.00 242.00L212.00 210.00Z" fill="url(#glyph)"/>
+  <path d="M44 124L10 94L70 68L102 98Z" fill="url(#glyph)"/>
+  <path d="M212.00 124.00L246.00 94.00L186.00 68.00L154.00 98.00Z" fill="url(#glyph)"/>
+  <path d="M128 14L176 64H143V150H113V64H80Z" fill="url(#glyph)"/>
+</svg>
