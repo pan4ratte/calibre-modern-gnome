@@ -26,14 +26,23 @@ The screenshots use the light and dark colors of [Lectrix themes](https://github
 
 ## Installation
 
-The theme is not in calibre's icon theme list yet, so for now it is installed by hand:
+The theme is in calibre's icon theme list:
+
+1. In calibre, open Preferences → Look & feel → Main interface → Change icon theme.
+2. Pick Modern GNOME and click OK, then Apply.
+
+Calibre does not tell you about new versions. To update the theme, pick it there again: calibre downloads the newest version in its list. For questions and suggestions, see the theme's [thread on the MobileRead forum](https://www.mobileread.com/forums/showthread.php?t=376583).
+
+### Installing by hand
+
+This gets you changes that are not in calibre's list yet:
 
 1. Download this repository (Code → Download ZIP) and unpack it.
-2. In calibre, open Preferences → Advanced → Miscellaneous → Open calibre configuration directory.
+2. In calibre, open Preferences → Advanced → Miscellaneous → Open calibre configuration folder.
 3. Copy the `images` folder from the download into the `resources` folder there (create `resources` if it does not exist).
 4. Restart calibre.
 
-Icons in that folder are used instead of any icon theme chosen in calibre. To go back to the default icons, delete `resources/images` and restart calibre.
+Icons in that folder are used instead of any icon theme chosen in calibre. To go back to the icon theme chosen in calibre, delete `resources/images` and restart calibre.
 
 ## Development
 
@@ -42,7 +51,16 @@ This repository is meant to be cloned as calibre's `resources` folder, so calibr
 - `tools\theme.cmd check` lists calibre icons the theme does not have, icons calibre no longer uses, broken images and README tables that do not match the `images` folder.
 - `tools\theme.cmd render` turns the icons drawn for this project, kept as SVG files in `src/`, into the 256×256 PNG files in `images/` that calibre uses (`src/mimetypes/` goes to `images/mimetypes/`). Edit the SVG, never the PNG. `src/archive/` keeps drafts that the theme doesn't use but might later; `render` skips them.
 - `tools\theme.cmd preview` closes calibre, builds the theme, installs it in calibre and starts calibre again, so you see exactly what a release would look like. Close calibre jobs first, the restart stops them.
-- `tools\theme.cmd build` saves the theme as a calibre icon theme `.zip` in `dist/`, named after the newest version in [CHANGELOG.md](CHANGELOG.md). This is the file to send for inclusion in calibre's icon theme list.
+- `tools\theme.cmd build` saves the theme as a calibre icon theme `.zip` in `dist/`, named after the newest version in [CHANGELOG.md](CHANGELOG.md). This is the file to send for calibre's icon theme list.
+
+### Updating the theme in calibre's list
+
+Calibre's developer, Kovid Goyal, adds new versions to the list:
+
+1. Release the new version: give its heading in [CHANGELOG.md](CHANGELOG.md) the version and date. The version number in calibre's list is the number of releases there (1.3.0 is version 4).
+2. Run `tools\theme.cmd build`. Keep the title in `images/metadata.json`, "Modern GNOME", so the new version replaces the old one in the list, where the theme has that name.
+3. Reply in the theme's [forum thread](https://www.mobileread.com/forums/showthread.php?t=376583) with the new `.zip` attached. Ask Kovid to update the theme, name its version, list the changes, and remind users to pick the theme again to get them. Replace the `.zip` in the first post too.
+4. When it is updated, check in Change icon theme that the theme's version went up.
 
 ## Key Principles
 
