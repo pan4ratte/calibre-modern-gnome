@@ -4,8 +4,6 @@
   <defs>
     <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
   </defs>
-  <path d="M81.75 24.76L100.25 39.26L100.25 97.26L63.25 126.26L192.75 126.26L155.75 97.26L155.75 39.26L174.25 24.76Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M118.75 140.76L118.75 209.63L128 231.38L137.25 209.63L137.25 140.76Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
   <path d="M81.75 24.76L100.25 39.26L100.25 97.26L63.25 126.26L192.75 126.26L155.75 97.26L155.75 39.26L174.25 24.76Z" fill="url(#glyph)"/>
   <path d="M118.75 140.76L118.75 209.63L128 231.38L137.25 209.63L137.25 140.76Z" fill="url(#glyph)"/>
 </svg>

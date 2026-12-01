@@ -4,10 +4,6 @@
   <defs>
     <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
   </defs>
-  <g fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round">
-    <path d="M46 46 H102 A14 14 0 0 1 116 60 V150 A60 60 0 0 1 56 210 H44 V186 H56 A36 36 0 0 0 92 150 V126 H46 A14 14 0 0 1 32 112 V60 A14 14 0 0 1 46 46 Z"/>
-    <path d="M154 46 H210 A14 14 0 0 1 224 60 V150 A60 60 0 0 1 164 210 H152 V186 H164 A36 36 0 0 0 200 150 V126 H154 A14 14 0 0 1 140 112 V60 A14 14 0 0 1 154 46 Z"/>
-  </g>
   <g fill="url(#glyph)">
     <path d="M46 46 H102 A14 14 0 0 1 116 60 V150 A60 60 0 0 1 56 210 H44 V186 H56 A36 36 0 0 0 92 150 V126 H46 A14 14 0 0 1 32 112 V60 A14 14 0 0 1 46 46 Z"/>
     <path d="M154 46 H210 A14 14 0 0 1 224 60 V150 A60 60 0 0 1 164 210 H152 V186 H164 A36 36 0 0 0 200 150 V126 H154 A14 14 0 0 1 140 112 V60 A14 14 0 0 1 154 46 Z"/>

@@ -5,14 +5,10 @@
     <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
     <linearGradient id="surface" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#d5d5d5"/><stop offset="1" stop-color="#f7f7f7"/></linearGradient>
   </defs>
-  <circle cx="108" cy="108" r="82" fill="none" stroke="#ffffff" stroke-width="28"/>
-  <path d="M180.83 156.79L245.89 221.84L221.84 245.89L156.79 180.83Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
   <path d="M180.83 156.79L245.89 221.84L221.84 245.89L156.79 180.83Z" fill="url(#glyph)"/>
   <path d="M16 108A92 92 0 1 0 200 108A92 92 0 1 0 16 108ZM36 108A72 72 0 1 0 180 108A72 72 0 1 0 36 108Z" fill="url(#glyph)" fill-rule="evenodd"/>
-  <path d="M77 62H102L116 76V113A5 5 0 0 1 111 118H77A5 5 0 0 1 72 113V67A5 5 0 0 1 77 62Z" fill="#ffffff" stroke="#ffffff" stroke-width="18" stroke-linejoin="round"/>
   <path d="M77 62H102L116 76V113A5 5 0 0 1 111 118H77A5 5 0 0 1 72 113V67A5 5 0 0 1 77 62Z" fill="url(#surface)" stroke="url(#glyph)" stroke-width="10" stroke-linejoin="round"/>
   <path d="M102 62L116 76H102Z" fill="url(#glyph)" stroke="url(#glyph)" stroke-width="10" stroke-linejoin="round"/>
-  <path d="M105 90H130L144 104V143A5 5 0 0 1 139 148H105A5 5 0 0 1 100 143V95A5 5 0 0 1 105 90Z" fill="#ffffff" stroke="#ffffff" stroke-width="20" stroke-linejoin="round"/>
   <path d="M105 90H130L144 104V143A5 5 0 0 1 139 148H105A5 5 0 0 1 100 143V95A5 5 0 0 1 105 90Z" fill="url(#surface)" stroke="url(#glyph)" stroke-width="10" stroke-linejoin="round"/>
   <path d="M130 90L144 104H130Z" fill="url(#glyph)" stroke="url(#glyph)" stroke-width="10" stroke-linejoin="round"/>
 </svg>

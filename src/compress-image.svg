@@ -5,12 +5,9 @@
     <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
     <linearGradient id="surface" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#d5d5d5"/><stop offset="1" stop-color="#f7f7f7"/></linearGradient>
   </defs>
-  <path d="M38 80H218A6 6 0 0 1 224 86V170A6 6 0 0 1 218 176H38A6 6 0 0 1 32 170V86A6 6 0 0 1 38 80Z" fill="#ffffff" stroke="#ffffff" stroke-width="24" stroke-linejoin="round"/>
   <path d="M38 80H218A6 6 0 0 1 224 86V170A6 6 0 0 1 218 176H38A6 6 0 0 1 32 170V86A6 6 0 0 1 38 80Z" fill="url(#surface)" stroke="url(#glyph)" stroke-width="16" stroke-linejoin="round"/>
   <path d="M52 168L98 114L130 146L152 126L196 168Z" fill="url(#glyph)"/>
   <path d="M172 108A12 12 0 1 0 196 108A12 12 0 1 0 172 108Z" fill="url(#glyph)"/>
-  <path d="M114 10H142V28H168L128 62L88 28H114Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M142.00 246.00L114.00 246.00L114.00 228.00L88.00 228.00L128.00 194.00L168.00 228.00L142.00 228.00Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
   <path d="M114 10H142V28H168L128 62L88 28H114Z" fill="url(#glyph)"/>
   <path d="M142.00 246.00L114.00 246.00L114.00 228.00L88.00 228.00L128.00 194.00L168.00 228.00L142.00 228.00Z" fill="url(#glyph)"/>
 </svg>

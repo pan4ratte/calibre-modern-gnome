@@ -4,12 +4,6 @@
   <defs>
     <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#d5d5d5"/><stop offset="1" stop-color="#f7f7f7"/></linearGradient>
   </defs>
-  <path d="M206.33 16.20L224.36 30.28L162.60 109.33L144.57 95.25Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M121.82 88.64L174.52 129.81L161.52 146.46L108.81 105.28Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M103.40 112.22L117.26 123.05Q74.31 158.73 34.61 154.52L19.40 122.53Q54.38 134.22 103.40 112.22Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M123.51 127.93L135.99 137.68Q107.08 184.33 62.00 193.78L39.68 165.18Q89.57 161.72 123.51 127.93Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M142.23 142.56L156.10 153.39Q142.27 211.83 101.14 226.59L69.24 201.67Q118.00 192.86 142.23 142.56Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M208 146Q215 177 246 184Q215 191 208 222Q201 191 170 184Q201 177 208 146Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
   <path d="M206.33 16.20L224.36 30.28L162.60 109.33L144.57 95.25Z" fill="url(#glyph)"/>
   <path d="M121.82 88.64L174.52 129.81L161.52 146.46L108.81 105.28Z" fill="url(#glyph)"/>
   <path d="M103.40 112.22L117.26 123.05Q74.31 158.73 34.61 154.52L19.40 122.53Q54.38 134.22 103.40 112.22Z" fill="url(#glyph)"/>

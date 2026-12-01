@@ -4,9 +4,6 @@
   <defs>
     <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
   </defs>
-  <path d="M24 128A104 104 0 1 0 232 128A104 104 0 1 0 24 128ZM48 128A80 80 0 1 0 208 128A80 80 0 1 0 48 128Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" fill-rule="evenodd"/>
-  <path d="M128 72.75C122.98 72.75 119.03 74.36 116.12 77.6A16.51 16.51 0 0 0 111.75 89C111.75 93.37 113.21 97.16 116.12 100.4C119.03 103.64 122.98 105.25 128 105.25C133.02 105.25 136.97 103.64 139.88 100.4A16.51 16.51 0 0 0 144.25 89A16.51 16.51 0 0 0 139.88 77.6C136.97 74.36 133.02 72.75 128 72.75Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M115 115L115 180L141 180L141 115Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
   <path d="M24 128A104 104 0 1 0 232 128A104 104 0 1 0 24 128ZM48 128A80 80 0 1 0 208 128A80 80 0 1 0 48 128Z" fill="url(#glyph)" fill-rule="evenodd"/>
   <path d="M128 72.75C122.98 72.75 119.03 74.36 116.12 77.6A16.51 16.51 0 0 0 111.75 89C111.75 93.37 113.21 97.16 116.12 100.4C119.03 103.64 122.98 105.25 128 105.25C133.02 105.25 136.97 103.64 139.88 100.4A16.51 16.51 0 0 0 144.25 89A16.51 16.51 0 0 0 139.88 77.6C136.97 74.36 133.02 72.75 128 72.75Z" fill="url(#glyph)"/>
   <path d="M115 115L115 180L141 180L141 115Z" fill="url(#glyph)"/>

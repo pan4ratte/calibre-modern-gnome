@@ -8,6 +8,7 @@
 - Modified and edit, notes, catalog, table of contents, look up words, random and copy to library now use Yaru's symbolic icons: a pencil with the lines it writes, a notebook, a row of books (copy to library keeps its arrow), a list, an open dictionary and a die. They replace icons drawn for this theme.
 - Highlight (with its on and off versions), mark books, Quickview, jobs and metadata are redrawn from Yaru's symbolic icons.
 - Auto reload, refresh, rotate, undo, redo and full screen have lighter lines and Yaru's arrowheads.
+- All glyph icons, including bold, italic, underline and strikethrough, lose their white (in dark mode, dark) outlines, like Yaru's symbolic icons. Overlapping parts, such as badges, are separated by real gaps instead.
 
 ### Sources
 

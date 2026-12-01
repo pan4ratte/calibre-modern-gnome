@@ -6,6 +6,5 @@
     <linearGradient id="surface" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
     <linearGradient id="blue" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1a7fd4"/><stop offset="1" stop-color="#37a6e6"/></linearGradient>
   </defs>
-  <path d="M32 44 L224 44 L148 136 L148 208 L108 228 L108 136 Z" fill="#232629" stroke="#232629" stroke-width="8" stroke-linejoin="round"/>
   <path d="M32 44 L224 44 L148 136 L148 208 L108 228 L108 136 Z" fill="url(#glyph)"/>
 </svg>

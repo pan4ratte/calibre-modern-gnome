@@ -3,11 +3,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="256" y1="256" x2="0" y2="0"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
+    <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><rect width="256" height="256" fill="#ffffff"/><path d="M17.13 53.9 L202.1 238.87 L238.87 202.1 L53.9 17.13 Z" fill="#000000"/></mask>
   </defs>
-  <path d="M48.7 232L85.47 195.23L103.85 195.23L115.34 183.74L69.38 137.78L57.89 149.27L57.89 167.65L32.54 193Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M119.94 179.14L204.97 94.11C223.36 75.73 213.08 64.99 200.37 52.75C186.59 38.96 177.39 29.77 159.01 48.15L73.98 133.18Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M48.7 232L85.47 195.23L103.85 195.23L115.34 183.74L69.38 137.78L57.89 149.27L57.89 167.65L32.54 193Z" fill="url(#glyph)"/>
-  <path d="M119.94 179.14L204.97 94.11C223.36 75.73 213.08 64.99 200.37 52.75C186.59 38.96 177.39 29.77 159.01 48.15L73.98 133.18Z" fill="url(#glyph)"/>
-  <path d="M17.13 53.9 L202.1 238.87 L238.87 202.1 L53.9 17.13 Z" fill="#ffffff"/>
+  <g mask="url(#gap)">
+    <path d="M48.7 232L85.47 195.23L103.85 195.23L115.34 183.74L69.38 137.78L57.89 149.27L57.89 167.65L32.54 193Z" fill="url(#glyph)"/>
+    <path d="M119.94 179.14L204.97 94.11C223.36 75.73 213.08 64.99 200.37 52.75C186.59 38.96 177.39 29.77 159.01 48.15L73.98 133.18Z" fill="url(#glyph)"/>
+  </g>
   <path d="M34.1 53.9 L202.1 221.9 L221.9 202.1 L53.9 34.1 Z" fill="url(#glyph)"/>
 </svg>
