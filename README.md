@@ -6,6 +6,24 @@
 
 This is a Calibre icon theme, a modern and a clean one. All themes, that are currently available in the Calibre icon store, are morally deprecated and should be replaced with some modern alternative. This is that alternative. See [CHANGELOG.md](CHANGELOG.md) for the changes in each release.
 
+## Screenshots
+
+Main window:
+
+<p align="center">
+  <img src="screenshots/main-light.png" width="49%" alt="calibre's main window with the theme in light mode">
+  <img src="screenshots/main-dark.png" width="49%" alt="calibre's main window with the theme in dark mode">
+</p>
+
+Preferences:
+
+<p align="center">
+  <img src="screenshots/preferences-light.png" width="49%" alt="Preferences with the theme in light mode">
+  <img src="screenshots/preferences-dark.png" width="49%" alt="Preferences with the theme in dark mode">
+</p>
+
+The screenshots use the light and dark colors of [Lectrix themes](https://github.com/pan4ratte/calibre-lectrix-themes), a separate project. The Lectrix themes icon on the toolbar comes from it, not from this theme.
+
 ## Installation
 
 The theme is not in calibre's icon theme list yet, so for now it is installed by hand:

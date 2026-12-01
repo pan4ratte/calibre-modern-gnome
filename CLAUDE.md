@@ -59,6 +59,21 @@ When an icon is replaced, move its row to the table it belongs to. When the last
 - Never run calibre's `read_theme_from_folder` on `images/` itself: it writes `.png` copies of the `.svg` icons into the folder it reads. `tools/theme.py` always works on a temporary copy.
 - `tools\theme.cmd build` writes the release `.zip` to `dist/`, which is not committed. The theme version calibre sees is the number of released versions in `CHANGELOG.md`.
 
+## Screenshots
+
+`screenshots/` holds the README's screenshots: `main-light.png`, `main-dark.png`, `preferences-light.png` and `preferences-dark.png`. They follow the routine of the `calibre-lectrix-themes` repo's screenshots. To retake them:
+
+1. Check that calibre has no running jobs. Back up `gui.json` and `global.py.json` from calibre's configuration folder.
+2. Close calibre (`calibre-debug -s`) and wait until it has closed. Set `"language"` to `"en"` in `global.py.json` and `"color_palette"` to `"light"` in `gui.json`, then start calibre.
+3. Use the user's main library, with the Lectrix themes plugin on. Place the main window with `SetWindowPos` at 160, 70, size 2240×1400 physical pixels (the capture is 2222×1391), select The Oxford Classical Dictionary and expand Tags in the Tag browser.
+4. Bring each window to the front and grab it from the screen at its DWM frame bounds, with the pointer outside the window, so its border is included. Cut the corners to a 12 px radius with transparency. Take the main window and Preferences (its start page, at its own size).
+5. Click Lectrix themes on the toolbar to switch to dark, and take both again.
+6. Post clicks to calibre's window (`PostMessage`) instead of using the real mouse and keyboard, as the user may be working. Compare each grab with a `PrintWindow` capture (flag 2) to be sure no popup covers it; don't use that capture itself, as it draws the border black.
+7. Look at every screenshot, then save it as an optimized PNG under the same name.
+8. Put calibre back: main window maximized, calibre closed, `"language"` and `"color_palette"` as they were, calibre started again.
+
+Tell the user about book titles that weren't in the earlier screenshots, and let them look before committing. Screenshots need no changelog entry.
+
 ## Changelog
 
 Add an entry to `CHANGELOG.md` for every user-visible change (new or replaced icons, license, theme details), under a `## Unreleased` heading at the top. A release renames that heading to the version and date, for example `## 1.1.0 (2026-12-01)`.
