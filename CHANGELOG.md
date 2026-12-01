@@ -1,12 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.3.0 (2026-12-01)
 
-### Removed
-
-- Cover grid textures: they were copies of calibre's own, and calibre leaves textures out of icon themes. Calibre shows its own, which look the same.
-- The empty image `blank.png`: it was a copy of calibre's own, which calibre leaves out of icon themes and uses anyway.
-- 12 temporary image files that calibre ships by mistake and that are not icons.
+Every icon in the theme now comes from Yaru or is drawn in Yaru style, so all of it is licensed under CC BY-SA 4.0. 26 icons are new in this release: 25 drawn by me and 1 from Yaru-Blue. 16 of them have light versions for dark mode. Two of them, accessibility and grammar check, are new in calibre. The README no longer lists the status of each icon, only its source.
 
 ### Yaru icons
 
@@ -23,6 +19,12 @@
 - Compress images, copy to library (an arrow into a row of books), modified and edit (a pencil) and swap, as neutral glyphs with light versions for dark mode. They have new, clearer ideas and replace calibre's original icons.
 - Grammar check (new in calibre): a letter with a wavy underline, as a neutral glyph with a light version for dark mode.
 - Copy saved search, random (dice), reference mode (a pointing hand), send (Yaru's paper plane), table of contents and unpack book, as neutral glyphs with light versions for dark mode. They replace calibre's original icons.
+
+### Removed
+
+- Cover grid textures: they were copies of calibre's own, and calibre leaves textures out of icon themes. Calibre shows its own, which look the same.
+- The empty image `blank.png`: it was a copy of calibre's own, which calibre leaves out of icon themes and uses anyway.
+- 12 temporary image files that calibre ships by mistake and that are not icons.
 
 ## 1.2.0 (2026-11-29)
 

@@ -47,10 +47,10 @@ All of calibre's icons are replaced, so the README has no status info. When a ne
 
 1. Copy calibre's original icons into `images/`, so they can be seen in the README. This is the only exception to the icon sources above, and only until they are replaced.
 2. Put them in a table of their own in the README, under the heading "### Waiting for an update" right after the introduction of "Icons and Their Sources" (add the heading if it isn't there), with columns "File name", "Icon" and "Source", the source being `Calibre original icon`. New icons in subfolders go there too, with their path.
-3. While that table exists, say in the README's License section that the icons in it keep calibre's own license.
+3. While that table exists, say in the README's License section, and in the "license" of `images/metadata.json`, that the icons in it keep calibre's own license.
 4. Tell the user about them.
 
-When an icon is replaced, move its row to the table it belongs to. When the last one is, remove the heading, its table and the license note.
+When an icon is replaced, move its row to the table it belongs to. When the last one is, remove the heading, its table and the license notes.
 
 ## Tools
 
