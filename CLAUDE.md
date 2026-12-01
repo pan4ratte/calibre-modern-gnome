@@ -9,7 +9,7 @@ The theme only uses two kinds of icons:
 
 Never add icons from other themes, websites or icon packs, even if their license allows it. Everything in the theme is licensed CC BY-SA 4.0 (see the License section in `README.md`), so every new icon must be shareable under it.
 
-Use one of these values in the README "Source" column for replaced icons:
+Use one of these values in the README "Source" column:
 
 - `Yaru-Blue`
 - `Yaru-Blue (customized)`
@@ -24,17 +24,33 @@ Use one of these values in the README "Source" column for replaced icons:
 - Simple icons are written as SVG code. Icons with detailed artwork are made with the user in Adobe Illustrator: draft the SVG, open it in Illustrator by script, let the user refine it, then export and clean it (see "Working in Illustrator" in the guide).
 - Check every new icon on light and dark backgrounds and at small sizes (16 to 48 px) before calling it done.
 
-## Icon status tables in README.md
+## Icon tables in README.md
 
-The "Icons Update Status and Source" section of `README.md` has one section per status: "Updated" and "Needs an update". "Updated" has two tables: "Icons without dark mode versions" (with one "Icon" column), then "Glyph icons with dark mode versions" (with "Light theme" and "Dark theme" columns). `blank.png`, calibre's empty transparent image, is not part of the theme (calibre leaves it out of icon themes): don't add it. Icons in subfolders of `images/` (`devices/`, `mimetypes/`, `plugins/`) are in more tables at the end, under "Icons in subfolders": one table per folder, in that order, with no headings or text between them, each with columns "File name" (the path, such as `mimetypes/pdf.png`), "Icon" and "Source". These tables hold only updated icons; one that needs an update goes into the "Needs an update" table instead. Calibre's `textures/` are not part of the theme (calibre leaves them out of icon themes): don't add them.
+The "Icons and Their Sources" section of `README.md` lists every icon in the theme, in these tables:
 
-- When an icon's status changes, move its row from its current table to the table of the new status. Never keep the same icon in two tables.
-- An updated icon goes into "Glyph icons with dark mode versions" if it has a `-for-dark-theme` version, and into "Icons without dark mode versions" if not. Move its row when it gets or loses one.
-- Update the row's "Source" column if the new icon comes from a different source.
-- An icon goes into "Updated" only if its source is one of the values listed above. Icons from any other source belong in "Needs an update".
+- "Icons without dark mode versions", with one "Icon" column;
+- "Glyph icons with dark mode versions", with "Light theme" and "Dark theme" columns, for icons that have a `-for-dark-theme` version;
+- "Icons in subfolders": one table for each subfolder of `images/` (`devices/`, `mimetypes/`, `plugins/`), in that order, with no headings or text between them, each with columns "File name" (the path, such as `mimetypes/pdf.png`), "Icon" and "Source".
+
+Rules for the tables:
+
+- Never keep the same icon in two tables. Move its row when it gets or loses a dark mode version.
+- Update the row's "Source" column if the icon comes from a different source.
 - Keep each table in alphabetical order by file name.
 - Show icons as `<img src="images/<file>" width="96">` in centered columns, so the "Light theme" and "Dark theme" columns have the same width.
-- A new icon goes into the table that matches its status.
+
+Calibre's `textures/` and its empty `blank.png` are not part of the theme (calibre leaves them out of icon themes): don't add them.
+
+### New icons in calibre
+
+All of calibre's icons are replaced, so the README has no status info. When a new calibre version adds icons (`tools\theme.cmd check` lists them as "calibre icons this theme does not have"):
+
+1. Copy calibre's original icons into `images/`, so they can be seen in the README. This is the only exception to the icon sources above, and only until they are replaced.
+2. Put them in a table of their own in the README, under the heading "### Waiting for an update" right after the introduction of "Icons and Their Sources" (add the heading if it isn't there), with columns "File name", "Icon" and "Source", the source being `Calibre original icon`. New icons in subfolders go there too, with their path.
+3. While that table exists, say in the README's License section that the icons in it keep calibre's own license.
+4. Tell the user about them.
+
+When an icon is replaced, move its row to the table it belongs to. When the last one is, remove the heading, its table and the license note.
 
 ## Tools
 

@@ -34,7 +34,7 @@ This repository is meant to be cloned as calibre's `resources` folder, so calibr
 
 3. No icons from other themes, websites or icon packs. Every icon in the theme is either a Yaru icon or drawn for this project, so the whole theme has one style and one license.
 
-The goal is to replace every calibre icon this way. Icons that still come from other sources, including calibre's original icons, are listed under "Needs an update" until they are replaced.
+The goal is to replace every calibre icon this way.
 
 ## About the author
 
@@ -48,22 +48,14 @@ The theme is licensed under the [Creative Commons Attribution-ShareAlike 4.0 Int
 
 - Yaru icons are made by the [Yaru team](https://github.com/ubuntu/yaru) and licensed under CC BY-SA 4.0. Customized Yaru icons are shared under the same license.
 - Icons drawn for this project are licensed under CC BY-SA 4.0.
-- Icons that are not replaced yet (the "Needs an update" table) keep their original licenses. Most of them are calibre's original icons, which come with calibre under its own licenses. Icons with an unknown source ("???") will be replaced first.
 
-## Icons Update Status and Source
+## Icons and Their Sources
 
-The tables below represent the current update status of each icon in the collection and its source. There is one section per status, and the icons in each table are listed in alphabetical order. Status options:
+The tables below list every icon in the theme and its source, in alphabetical order: first the icons without a dark mode version, then the glyph icons that have one, then the icons in the subfolders of `images/`. For glyph icons, the "Light theme" column shows the icon calibre uses in light mode, and the "Dark theme" column the version it uses in dark mode.
 
-1. "Updated": icon was replaced with a Yaru icon or an icon drawn in Yaru style;
-2. "Needs an update": icon should be replaced with a Yaru icon or an icon drawn in Yaru style.
+Calibre's cover grid textures are not part of the theme: calibre leaves them out of icon themes.
 
-"Updated" has two tables: icons without a dark mode version, and glyph icons that have one. In the second one, the "Light theme" column shows the icon calibre uses in light mode, and the "Dark theme" column the version it uses in dark mode.
-
-Icons in the subfolders of `images/` (devices, file types and plugins) are listed in more tables at the end, one per folder, under "Icons in subfolders". All of them are updated.
-
-### Updated
-
-#### Icons without dark mode versions
+### Icons without dark mode versions
 
 | File name                 | Icon                                                    | Source                 |
 |---------------------------|:-------------------------------------------------------:|------------------------|
@@ -180,7 +172,7 @@ Icons in the subfolders of `images/` (devices, file types and plugins) are liste
 | window-close.png          | <img src="images/window-close.png" width="96">          | Yaru-Blue              |
 | wizard.png                | <img src="images/wizard.png" width="96">                | Yaru-Blue              |
 
-#### Glyph icons with dark mode versions
+### Glyph icons with dark mode versions
 
 | File name                      | Light theme                                                  | Dark theme                                                                 | Source                 |
 |--------------------------------|:------------------------------------------------------------:|:--------------------------------------------------------------------------:|------------------------|
@@ -263,13 +255,9 @@ Icons in the subfolders of `images/` (devices, file types and plugins) are liste
 | view-refresh.png               | <img src="images/view-refresh.png" width="96">               | <img src="images/view-refresh-for-dark-theme.png" width="96">              | Mark Ingrem            |
 | width.png                      | <img src="images/width.png" width="96">                      | <img src="images/width-for-dark-theme.png" width="96">                     | Mark Ingrem            |
 
-### Needs an update
-
-No icons are left here. Calibre's cover grid textures are not part of the theme: calibre leaves them out of icon themes.
-
 ### Icons in subfolders
 
-Icons in the `devices`, `mimetypes` and `plugins` folders of `images/`, one table per folder. All of them are updated.
+Icons in the `devices`, `mimetypes` and `plugins` folders of `images/`, one table per folder.
 
 | File name                           | Icon                                                              | Source                 |
 |-------------------------------------|:-----------------------------------------------------------------:|------------------------|
