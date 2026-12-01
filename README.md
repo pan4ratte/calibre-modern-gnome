@@ -48,7 +48,7 @@ The theme is licensed under the [Creative Commons Attribution-ShareAlike 4.0 Int
 
 - Yaru icons are made by the [Yaru team](https://github.com/ubuntu/yaru) and licensed under CC BY-SA 4.0. Customized Yaru icons are shared under the same license.
 - Icons drawn for this project are licensed under CC BY-SA 4.0.
-- Icons that are not replaced yet (the "Needs an update" table, and the empty `blank.png`) keep their original licenses. Most of them are calibre's original icons, which come with calibre under its own licenses. Icons with an unknown source ("???") will be replaced first.
+- Icons that are not replaced yet (the "Needs an update" table) keep their original licenses. Most of them are calibre's original icons, which come with calibre under its own licenses. Icons with an unknown source ("???") will be replaced first.
 
 ## Icons Update Status and Source
 
@@ -67,11 +67,11 @@ Icons in the subfolders of `images/` (devices, file types and plugins) are liste
 
 | File name                 | Icon                                                    | Source                 |
 |---------------------------|:-------------------------------------------------------:|------------------------|
+| accessibility.png         | <img src="images/accessibility.png" width="96">         | Yaru-Blue              |
 | add_book.png              | <img src="images/add_book.png" width="96">              | Yaru-Blue (customized) |
 | ai.png                    | <img src="images/ai.png" width="96">                    | Mark Ingrem            |
 | apple-touch-icon.png      | <img src="images/apple-touch-icon.png" width="96">      | Mark Ingrem            |
 | beautify.png              | <img src="images/beautify.png" width="96">              | Mark Ingrem            |
-| blank.png                 | <img src="images/blank.png" width="96">                 | Calibre original icon  |
 | book.png                  | <img src="images/book.png" width="96">                  | Yaru-Blue (customized) |
 | bookmarks.png             | <img src="images/bookmarks.png" width="96">             | Mark Ingrem            |
 | books_in_series.png       | <img src="images/books_in_series.png" width="96">       | Mark Ingrem            |
@@ -221,6 +221,7 @@ Icons in the subfolders of `images/` (devices, file types and plugins) are liste
 | forward.png                    | <img src="images/forward.png" width="96">                    | <img src="images/forward-for-dark-theme.png" width="96">                   | Mark Ingrem            |
 | gear.png                       | <img src="images/gear.png" width="96">                       | <img src="images/gear-for-dark-theme.png" width="96">                      | Mark Ingrem            |
 | generic-library.png            | <img src="images/generic-library.png" width="96">            | <img src="images/generic-library-for-dark-theme.png" width="96">           | Mark Ingrem            |
+| grammar-check.png              | <img src="images/grammar-check.png" width="96">              | <img src="images/grammar-check-for-dark-theme.png" width="96">             | Mark Ingrem            |
 | highlight.png                  | <img src="images/highlight.png" width="96">                  | <img src="images/highlight-for-dark-theme.png" width="96">                 | Mark Ingrem            |
 | highlight_only_off.png         | <img src="images/highlight_only_off.png" width="96">         | <img src="images/highlight_only_off-for-dark-theme.png" width="96">        | Mark Ingrem            |
 | highlight_only_on.png          | <img src="images/highlight_only_on.png" width="96">          | <img src="images/highlight_only_on-for-dark-theme.png" width="96">         | Mark Ingrem            |
@@ -264,12 +265,7 @@ Icons in the subfolders of `images/` (devices, file types and plugins) are liste
 
 ### Needs an update
 
-| File name         | Icon                                               | Source                |
-|-------------------|:--------------------------------------------------:|-----------------------|
-| accessibility.png | <img src="images/accessibility.png" width="96">    | Calibre original icon |
-| grammar-check.png | <img src="images/grammar-check.png" width="96">    | Calibre original icon |
-
-Calibre's cover grid textures are not part of the theme: calibre leaves them out of icon themes.
+No icons are left here. Calibre's cover grid textures are not part of the theme: calibre leaves them out of icon themes.
 
 ### Icons in subfolders
 

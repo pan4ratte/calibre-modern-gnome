@@ -5,11 +5,12 @@
 ### Removed
 
 - Cover grid textures: they were copies of calibre's own, and calibre leaves textures out of icon themes. Calibre shows its own, which look the same.
+- The empty image `blank.png`: it was a copy of calibre's own, which calibre leaves out of icon themes and uses anyway.
 - 12 temporary image files that calibre ships by mistake and that are not icons.
 
-### Calibre's original icons
+### Yaru icons
 
-- Accessibility and grammar check, new in calibre, are added as they are and listed in the README as icons to update.
+- Accessibility (new in calibre): Yaru's accessibility icon.
 
 ### New icons drawn in Yaru style
 
@@ -20,6 +21,7 @@
 - Rating: the same star as bookmarks, instead of another glossy star.
 - Catalog (a row of books), full screen and main window (Yaru's two arrows to the corners), metadata (the information sign), polish (a sweeping broom and a sparkle) and subset fonts (letters squeezed between two arrows), as neutral glyphs with light versions for dark mode. They replace calibre's original icons and the full screen icon of unknown origin.
 - Compress images, copy to library (an arrow into a row of books), modified and edit (a pencil) and swap, as neutral glyphs with light versions for dark mode. They have new, clearer ideas and replace calibre's original icons.
+- Grammar check (new in calibre): a letter with a wavy underline, as a neutral glyph with a light version for dark mode.
 - Copy saved search, random (dice), reference mode (a pointing hand), send (Yaru's paper plane), table of contents and unpack book, as neutral glyphs with light versions for dark mode. They replace calibre's original icons.
 
 ## 1.2.0 (2026-11-29)

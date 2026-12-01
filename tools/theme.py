@@ -82,9 +82,10 @@ def readme_rows():
 
 def check():
     from calibre.utils.resources import get_path as P
-    # calibre leaves textures out of icon themes, and the tmp*.png files it ships in its images folder are not real icons
+    # calibre leaves textures and blank.png out of icon themes, and the tmp*.png files it ships in its images folder
+    # are not real icons
     builtin = {canonical(n) for n in list_icons(P('images', allow_user_override=False))
-               if not n.startswith('textures/') and not n.split('/')[-1].startswith('tmp')}
+               if n != 'blank.png' and not n.startswith('textures/') and not n.split('/')[-1].startswith('tmp')}
     ours = list_icons(IMAGES)
     ours_canonical = {canonical(n) for n in ours}
     errors = []
