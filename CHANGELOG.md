@@ -10,6 +10,11 @@
 - Auto reload, refresh, rotate, undo, redo and full screen have lighter lines and Yaru's arrowheads.
 - All glyph icons, including bold, italic, underline and strikethrough, lose their white (in dark mode, dark) outlines, like Yaru's symbolic icons. Overlapping parts, such as badges, are separated by real gaps instead.
 - Alignment and indent have light versions for dark mode, and lose the white copies below their lines.
+- Copy to library: the arrow now points at the first, wide book of the catalog icon instead of a thin one.
+
+### Icons drawn in Yaru style
+
+- Series: the books are lettered A and B instead of numbered, as in similar books, with the first book in front, and stand closer together.
 
 ### Sources
 
