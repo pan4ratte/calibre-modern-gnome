@@ -15,6 +15,7 @@
 ### Icons drawn in Yaru style
 
 - Series: the books are lettered A and B instead of numbered, as in similar books, with the first book in front, and stand closer together.
+- Default cover: the blue book of add books over the whole cover, with square corners, no rims along the edges and a smaller A, instead of folded paper facets.
 
 ### Sources
 
