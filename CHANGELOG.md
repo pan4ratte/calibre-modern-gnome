@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 2.0.0 (2026-12-02)
+
+The glyph icons now follow Yaru's symbolic icons: they lose their outlines, and many of them are redrawn from Yaru's own shapes, with lighter lines and Yaru's arrowheads. 88 icons are updated in this release, and alignment and indent get light versions for dark mode.
 
 ### Customized Yaru icons
 
